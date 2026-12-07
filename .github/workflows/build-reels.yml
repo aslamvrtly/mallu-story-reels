@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths: ["reels/**/reel.json", "config.json"]
   workflow_dispatch:
+  schedule:
+    - cron: "20 8 * * *"     # just after the free Gemini voice quota resets (midnight Pacific): voices deferred episodes
 
 permissions:
   contents: write
@@ -42,6 +44,14 @@ jobs:
           pip install -q -r requirements.txt
           python -m playwright install --with-deps chromium
 
+      - name: Restore voice cache
+        if: steps.check.outputs.ok == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: .tts-cache
+          key: tts-${{ github.run_id }}
+          restore-keys: tts-
+
       - name: Backgrounds, voice, render, post
         if: steps.check.outputs.ok == 'true'
         env:
@@ -51,6 +61,13 @@ jobs:
           GEMINI_TTS_MODEL: ${{ vars.GEMINI_TTS_MODEL }}
           YKW_API_TOKEN: ${{ secrets.YKW_API_TOKEN }}
         run: python -u scripts/process_reels.py
+
+      - name: Save voice cache
+        if: always() && steps.check.outputs.ok == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .tts-cache
+          key: tts-${{ github.run_id }}
 
       - name: Keep the videos as a download (7 days)
         if: always() && steps.check.outputs.ok == 'true'

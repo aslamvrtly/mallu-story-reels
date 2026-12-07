@@ -3,6 +3,8 @@
 Needs voice.wav + timings.json from tts.py. Usage: python scripts/render.py reels/<dir>
 """
 import json, os, shutil, subprocess, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
@@ -43,6 +45,10 @@ def mix_audio(reel_dir, cuts, total):
                    "-f", "lavfi", "-t", str(total), "-i", "anoisesrc=c=brown:r=24000:a=0.3"]
         parts.append(f"[{idx}:a]tremolo=f=0.25:d=0.5,volume=0.10,afade=t=in:d=1.5,afade=t=out:st={max(0, total - 2)}:d=2[m1]")
         parts.append(f"[{idx+1}:a]lowpass=f=400,volume=0.07,afade=t=in:d=1.5[m2]"); labels += ["[m1]", "[m2]"]
+    sfx = reel_dir / "sfx.wav"
+    if sfx.exists():                      # sound effects (scripts/sfx.py), already levelled and ducked under the voice
+        inputs += ["-i", str(sfx)]; k = inputs.count("-i") - 1
+        parts.append(f"[{k}:a]volume=1.0[fx]"); labels.append("[fx]")
     parts.append("".join(labels) + f"amix=inputs={len(labels)}:normalize=0:duration=first[a]")
     subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *inputs,
                     "-filter_complex", ";".join(parts), "-map", "[a]", "-t", str(total), str(out)], check=True)
@@ -77,6 +83,11 @@ def main():
         out = reel_dir / "reel.mp4"
         # keep the file under ~4.5 MB (studio uploads above 5 MB are refused)
         vk = max(200, min(900, int(4.3 * 8 * 1000 / total) - 110))
+        try:
+            import sfx as sfxmod
+            sfxmod.make(reel_dir)
+        except Exception as e:
+            print("sound effects skipped:", e, flush=True)
         audio = mix_audio(reel_dir, [s["start"] for s in tim["scenes"]][1:], total)
         ff = subprocess.Popen([
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",

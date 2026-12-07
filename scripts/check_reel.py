@@ -11,6 +11,7 @@ PROPS = {"lantern", "torch", "phone", "letter", "ticket", "umbrella", "bag", "fi
 FX = {"rain", "fog", "fireflies", "dust", "flash", "shake", "police", "norays"}
 SHOTS = {"wide", "medium", "close", "extreme"}
 TRANS = {"fade", "cut", "flash", "black"}
+SFX_CUES = {"thunder", "thunder_far", "door", "brake", "hiss", "clunk", "click", "paper", "heartbeat", "boom", "hit", "tick", "beep", "scrape", "buzz", "step", "steps"}
 MOODS = {"night", "rain", "dusk", "day", "indoor", "dark"}
 
 
@@ -62,6 +63,9 @@ def check(d):
         if ins and s.get("chars"): errs.append(f"scene {i}: an insert scene should have no characters (the object fills the frame)")
         if s.get("count") and not (s.get("crowd") or (s.get("seats") or {}).get("count")): pass
         if (s.get("seats") or {}).get("count") and not ((s.get("seats") or {}).get("filled") or seated): errs.append(f"scene {i}: nothing to count")
+        for cue in s.get("sfx", []):
+            nm = cue if isinstance(cue, str) else (cue or {}).get("name")
+            if nm not in SFX_CUES: errs.append(f"scene {i}: sfx '{nm}' must be one of {sorted(SFX_CUES)}")
         if s.get("mood") and s["mood"] not in MOODS: errs.append(f"scene {i}: mood must be one of {sorted(MOODS)}")
         for f in s.get("fx", []):
             if f not in FX: errs.append(f"scene {i}: fx '{f}' must be one of {sorted(FX)}")

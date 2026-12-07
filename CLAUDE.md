@@ -60,7 +60,19 @@ scene's `delivery` as the style, then adds the studio finish (slightly deeper pi
 even loudness). Every shot therefore starts exactly when its line starts. Inside a `voiceover` you may add a few inline
 sound tags where they really help: `<short pause>`, `<long pause>`, `<gasp>`, `<sigh>`, `<whispers>`, `<breath>`
 (max 1–2 per line; they are not spoken). Keep `delivery` short and concrete (one line, under ~25 words).
+The free voice quota is small: finished lines are cached, and when the quota runs out an episode that posts more than
+2.5 h later is deferred to the daily 08:20 UTC run (just after the quota resets) instead of using the weaker fallback voice.
 Voice auditions: run the "Voice samples" workflow; it writes `samples/voices/<Voice>.mp3`.
+
+## Sound effects (automatic)
+`scripts/sfx.py` builds a sound-effects track for every episode from the scene data (all sounds made in code, no licences):
+rain bed (muffled indoors) and distant thunder, lightning crack + thunder on `flash`, bus engine that swells as the bus passes,
+air-brake hiss on `stop`, door hiss, light-failure clunk on `blackout`, engine rumble inside the bus, room tone indoors,
+crickets on dry nights, siren on `police`, footsteps for `enter`/`exit` and each `crowd` person + crowd murmur, torch click,
+a tick for every counted badge, paper rustle / monitor beeps / metal scrape for ticket / cctv / latch inserts, a low hit on
+`cut` and heartbeat + deep boom on `black`. Effects duck under the voice. Add extra cues per scene with
+`"sfx": ["thunder", {"name": "heartbeat", "at": 1.2}]` (seconds from the scene start; `"frac": true` = fraction of the scene).
+Cue names: thunder, thunder_far, door, brake, hiss, clunk, click, paper, heartbeat, boom, hit, tick, beep, scrape, buzz, step, steps.
 
 ## Scenes
 There are **no subtitles**: the visuals carry the story, so every scene must *show* what the narrator says.

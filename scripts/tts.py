@@ -109,8 +109,26 @@ def _to_pcm(raw):
     return raw
 
 
+CACHE = Path(os.environ.get("TTS_CACHE", str(ROOT / ".tts-cache")))
+
+
+def cached(kind, *parts):
+    import hashlib
+    return CACHE / (kind + "-" + hashlib.sha1("\x1f".join(parts).encode()).hexdigest()[:20] + ".pcm")
+
+
 def tts_line(text, style, voice, model, key):
-    """One line with its own style, via the Interactions API (Gemini 3.8 TTS: per-line style + inline <tags>)."""
+    """One line with its own style, via the Interactions API (Gemini 3.8 TTS: per-line style + inline <tags>).
+    Finished lines are cached, so a run that hits the free quota half-way keeps them for the next run."""
+    cf = cached("l", model, voice, style, text)
+    if cf.exists():
+        return cf.read_bytes()
+    pcm = _tts_line(text, style, voice, model, key)
+    CACHE.mkdir(parents=True, exist_ok=True); cf.write_bytes(pcm)
+    return pcm
+
+
+def _tts_line(text, style, voice, model, key):
     url = "https://generativelanguage.googleapis.com/v1beta/interactions"
     body = {"model": model,
             "input": [{"type": "user_input", "content": [{"type": "text", "text": text,
@@ -158,6 +176,26 @@ def polish(pcm, vcfg):
             return p.stdout
         print("voice fx chain failed, trying a simpler one:", p.stderr[:200].decode(errors="ignore"), flush=True)
     return pcm
+
+
+def per_line_voice_25(reel, vcfg, key):
+    """Fallback: the older model, still one line at a time with its own direction (separate free quota)."""
+    model = vcfg.get("fallback_model", "gemini-2.5-flash-preview-tts"); voice = vcfg.get("fallback_name", vcfg["name"])
+    out = []
+    for i, s in enumerate(reel["scenes"]):
+        text = TAG_RE.sub("", s["voiceover"]).strip()
+        prompt = (f"{vcfg.get('line_style', 'Malayalam storyteller')}. Say this Malayalam line, {s.get('delivery', 'expressively')}:\n{text}")
+        cf = cached("o", model, voice, prompt)
+        if cf.exists():
+            pcm = cf.read_bytes()
+        else:
+            if i:
+                time.sleep(float(vcfg.get("line_spacing", 7)))
+            pcm = gemini_tts(prompt, voice, model, key, min_len=len(text) * 0.04)
+            CACHE.mkdir(parents=True, exist_ok=True); cf.write_bytes(pcm)
+        print(f"line {i} (fallback model): {len(pcm) / 2 / RATE:.1f}s", flush=True)
+        out.append(pcm)
+    return out
 
 
 def per_line_voice(reel, vcfg, key):
@@ -263,6 +301,17 @@ def per_line_main(reel_dir, cfg, reel, parts):
     print(f"voice {voice_len:.1f}s (per line), total {total:.1f}s, {len(parts)} scenes", flush=True)
 
 
+DEFERRED = 75
+
+
+def hours_to_publish(reel):
+    from datetime import datetime, timezone
+    try:
+        return (datetime.fromisoformat(reel["publish_at"]) - datetime.now(timezone.utc)).total_seconds() / 3600
+    except Exception:
+        return 0.0
+
+
 def main():
     reel_dir = Path(sys.argv[1]); dry = "--dry" in sys.argv
     cfg = load_config(); reel = json.loads((reel_dir / "reel.json").read_text(encoding="utf-8"))
@@ -271,12 +320,21 @@ def main():
 
     v = cfg["voice"]
     if not dry and v.get("engine") == "interactions":
+        key = os.environ["GEMINI_API_KEY"]
         try:
-            return per_line_main(reel_dir, cfg, reel, per_line_voice(reel, v, os.environ["GEMINI_API_KEY"]))
+            return per_line_main(reel_dir, cfg, reel, per_line_voice(reel, v, key))
         except Exception as e:
-            print("per-line TTS failed, falling back to the single-call voice:", e, flush=True)
-            v = dict(v, model=v.get("fallback_model", "gemini-2.5-flash-preview-tts"))
-            cfg = dict(cfg, voice=v)
+            print("per-line TTS (new model) failed:", e, flush=True)
+            hours = hours_to_publish(reel)
+            if hours > float(v.get("defer_if_hours", 2.5)) and not os.environ.get("FORCE_TTS"):
+                print(f"episode posts in {hours:.1f} h: deferring until the free voice quota resets (finished lines are cached)", flush=True)
+                sys.exit(DEFERRED)
+        try:
+            return per_line_main(reel_dir, cfg, reel, per_line_voice_25(reel, v, key))
+        except Exception as e:
+            print("per-line TTS (older model) failed, using one take of the whole script:", e, flush=True)
+        v = dict(v, model=v.get("fallback_model", "gemini-2.5-flash-preview-tts"))
+        cfg = dict(cfg, voice=v)
     if dry:
         voice_len = sum(chars) * 0.085
         pcm = b"\x00\x00" * int(voice_len * RATE)

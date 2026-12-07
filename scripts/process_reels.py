@@ -40,7 +40,11 @@ def main():
         status = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         try:
             subprocess.run([PY, str(ROOT / "scripts/backgrounds.py"), str(d)] + (["--dry"] if dry else []), check=True)
-            subprocess.run([PY, str(ROOT / "scripts/tts.py"), str(d)] + (["--dry"] if dry else []), check=True)
+            r = subprocess.run([PY, str(ROOT / "scripts/tts.py"), str(d)] + (["--dry"] if dry else []))
+            if r.returncode == 75:      # voice quota used up and the episode isn't due soon: try again on the next run
+                print("deferred (voice quota); no status written", flush=True); continue
+            if r.returncode:
+                raise subprocess.CalledProcessError(r.returncode, "tts.py")
             subprocess.run([PY, str(ROOT / "scripts/render.py"), str(d)], check=True)
             status.update({"status": "rendered"} if (no_post or dry) else post(d))
         except Exception as e:

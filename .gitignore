@@ -6,3 +6,5 @@ reels/**/thumbnail.png
 __pycache__/
 reels/**/mix.wav
 reels/**/thumbnail.jpg
+.tts-cache/
+reels/*/sfx.wav
