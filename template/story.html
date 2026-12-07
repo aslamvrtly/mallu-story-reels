@@ -398,7 +398,8 @@ window.renderAt=function(t){
       const vx=v.from+(v.to-v.from)*p, bounce=Math.sin(lt*14)*(v.from!==v.to?2:0.6);
       sc.vehEl.setAttribute('transform',`translate(${vx} ${v.y+bounce}) scale(${v.s*(v.dir||1)} ${v.s})`);
       sc.vehEl.querySelectorAll('.wheel').forEach(w=>w.setAttribute('transform',`rotate(${(vx-v.from)/68*57.3})`));
-      sc.vehEl.querySelectorAll('.led').forEach((l,k)=>l.setAttribute('opacity',((Math.floor(lt*6)+k)%3)?1:.35));}
+      sc.vehEl.querySelectorAll('.led').forEach((l,k)=>l.setAttribute('opacity',((Math.floor(lt*6)+k)%3)?1:.35));
+      if(v.blackout){const b0=sc.dur*0.4,b1=sc.dur*0.72; const off=lt>b0&&lt<b1&&!(lt>b0+0.15&&lt<b0+0.25); sc.vehEl.querySelectorAll('.winoff').forEach(w=>w.setAttribute('opacity',off?0.95:0));}}
     if(sc.SET&&sc.SET.inside){sc.world.setAttribute('transform',`rotate(${Math.sin(lt*1.6)*0.45} 540 1400) translate(0 ${Math.sin(lt*11)*1.4})`);
       const o=sc.el.querySelector('.outside'); if(o){o.querySelector('.lights').setAttribute('transform',`translate(${-((lt*620)%360)} 0)`);
         o.querySelector('.trees').setAttribute('transform',`translate(${-((lt*1300)%260)} 0)`); o.querySelector('.far').setAttribute('transform',`translate(${-((lt*90)%300)} 0)`);

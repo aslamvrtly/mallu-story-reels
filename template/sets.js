@@ -119,7 +119,7 @@ function busSvg(o){ // side view, facing right, local x -500..520, y -420..0 (0 
   const door=o.door==='open';
   let win='';
   for(let k=0;k<7;k++){const x=-450+k*112; const filled=(o.heads??7)>k && k!==o.gap;
-    win+=`<rect x="${x}" y="-330" width="96" height="120" rx="10" fill="#ffd98a"/>${filled?`<circle cx="${x+48}" cy="-252" r="24" fill="#3b2a20" opacity=".85"/><rect x="${x+26}" y="-232" width="44" height="22" rx="8" fill="#3b2a20" opacity=".85"/>`:''}<rect x="${x}" y="-330" width="96" height="120" rx="10" fill="none" stroke="${INK}" stroke-width="5"/>`;}
+    win+=`<g class="win"><rect x="${x}" y="-330" width="96" height="120" rx="10" fill="#ffd98a"/>${filled?`<circle cx="${x+48}" cy="-252" r="24" fill="#3b2a20" opacity=".85"/><rect x="${x+26}" y="-232" width="44" height="22" rx="8" fill="#3b2a20" opacity=".85"/>`:''}</g><rect x="${x}" y="-330" width="96" height="120" rx="10" fill="#0c1220" class="winoff" opacity="0"/><rect x="${x}" y="-330" width="96" height="120" rx="10" fill="none" stroke="${INK}" stroke-width="5"/>`;}
   return `<g class="bus">
    <path class="beam" d="M512 -110 L1400 -230 L1400 60Z" fill="url(#beamR)" style="mix-blend-mode:screen"/>
    <ellipse cx="0" cy="6" rx="540" ry="26" fill="rgba(0,0,0,.55)"/>

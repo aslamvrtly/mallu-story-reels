@@ -108,14 +108,21 @@ def main():
     edges = [0.0] + cuts + [voice_len]
     timings = [{"start": round(LEAD + edges[i], 3), "end": round(LEAD + edges[i + 1], 3)} for i in range(n)]
     timings[0]["start"] = 0.0
-    total = round(LEAD + voice_len + TAIL + END_CARD, 3)
-    timings[-1]["end"] = round(LEAD + voice_len + TAIL, 3)
+    min_total = float(cfg.get("min_seconds", 0) or 0)
+    tail = TAIL
+    if LEAD + voice_len + TAIL + END_CARD < min_total:   # hold the last (cliffhanger) shot a little longer
+        tail = TAIL + min(6.0, min_total - (LEAD + voice_len + TAIL + END_CARD))
+        timings[-1]["end"] = round(LEAD + voice_len + tail, 3)
+    if LEAD + voice_len + tail + END_CARD < min_total:
+        print(f"WARNING: episode is {LEAD + voice_len + tail + END_CARD:.1f}s, shorter than {min_total}s: write a longer script")
+    total = round(LEAD + voice_len + tail + END_CARD, 3)
+    timings[-1]["end"] = round(LEAD + voice_len + tail, 3)
 
     with wave.open(str(reel_dir / "voice.wav"), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)
-        w.writeframes(pad(LEAD) + pcm + pad(TAIL + END_CARD))
+        w.writeframes(pad(LEAD) + pcm + pad(tail + END_CARD))
     raw_path.unlink()
-    full = pad(LEAD) + pcm + pad(TAIL + END_CARD)
+    full = pad(LEAD) + pcm + pad(tail + END_CARD)
     amp = envelope(full) if not dry else fake_envelope(total, timings)
     (reel_dir / "timings.json").write_text(json.dumps(
         {"total": total, "end_card": END_CARD, "scenes": timings, "amp_fps": AMP_FPS, "amp": amp}))

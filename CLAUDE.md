@@ -1,8 +1,8 @@
 # Malayalam story-series page: how to make the daily episode
 
 This repo runs Aslam's Malayalam Instagram page of **episodic thriller / crime-mystery stories**.
-One story ("series") runs for `episodes_per_series` (10) daily episodes of 45–60 s; every episode ends on a cliffhanger,
-then the next story starts. Claude writes one episode a day as `reels/<YYYY-MM-DD>-<series>-epNN/reel.json` and pushes it.
+One story ("series") runs for exactly `episodes_per_series` (10) daily episodes of **at least 1 minute (60–75 s)**; every
+episode ends on a cliffhanger, then the next day starts a brand-new story. Claude writes one episode a day as `reels/<YYYY-MM-DD>-<series>-epNN/reel.json` and pushes it.
 GitHub Actions then makes the backgrounds (Cloudflare Workers AI, free daily quota), the Gemini voiceover, renders the
 cartoon video from `template/story.html` and schedules it on Aslam's studio API (studio.youknowwhy.co, posting only).
 Never call any paid AI API from this repo.
@@ -29,13 +29,15 @@ Never call any paid AI API from this repo.
 ## Writing rules (every episode)
 - **Natural spoken Kerala Malayalam**, the way a good storyteller talks: short sentences, simple words, suspense.
   Not bookish, not Manglish. English words only where Malayalis really say them (bus, ticket, CCTV, phone).
-- Length: **70–100 words, 6–8 scenes** (the voice reads ~1.6 words/s, plus pauses → 45–60 s). Numbers as words in `voiceover`.
+- Length: **9–12 scenes, ~95–120 Malayalam words → 60–75 s** (check_reel.py estimates the seconds and needs ≥ 62) (never under 60 s; `min_seconds` in config.json holds the last shot if the
+  voice comes out a little short, but write enough story). Use the extra time for real story beats (a new detail, a reaction,
+  a clue), not filler. Numbers as words in `voiceover`.
 - **Hook in the first 3 seconds.** Episode 1: a strange, specific situation. Episodes 2+: scene 0 is a one-line recap
   ("കഴിഞ്ഞ ഭാഗത്തിൽ…" — max ~12 words) that ends in the open question, then straight into new events.
 - One new clue or turn per episode; the last scene lands the cliffhanger as a short, punchy reveal with "…" pauses.
 - The mystery must be **fair**: clues shown earlier must add up to the solution in `solution_en`. Never reveal the
   solution before the final episode. Final episode: solve it clearly, then tease the next story.
-- Story length/plot: about 10 episodes, 4–8 characters, 5–8 locations reused across episodes.
+- Story length/plot: exactly 10 episodes per story (episode 10 solves it), 4–8 characters, 5–8 locations reused across episodes.
 
 ## Safety rules (Instagram/Meta + Indian law), no exceptions
 - Always **original fiction**; the screen shows "സാങ്കൽപ്പിക കഥ" automatically and the caption ends with "(സാങ്കൽപ്പിക കഥ)".
@@ -62,7 +64,8 @@ Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, optional `shot`, `tran
   the bus, its seats, the door, a ticket — must come from a set, `vehicle`, `seats`, `crowd` or `insert`, never from
   the AI picture (AI images can't be trusted to show a specific object).
 - `vehicle` (sets `ghat_road`, `bus_stop`): `{"type":"bus","from":-760,"to":540,"s":0.9,"y":1640,"door":"closed|open","stop":true,"heads":7}`
-  drives the bus from x `from` to `to` (its centre) during the scene; `stop` eases it to a halt; `heads` = lit passenger silhouettes.
+  drives the bus from x `from` to `to` (its centre) during the scene; `stop` eases it to a halt; `heads` = lit passenger silhouettes;
+  `"blackout": true` makes the bus's lights go out for a moment in the middle of the scene.
 - `seats` (set `bus_inside`, seats numbered 10–19 left to right): `{"filled":[10,11,…], "cast":{"14":{"id":"rajan","face":"hidden","prop":"umbrella"}},
   "items":{"14":["umbrella","ticket"]}, "highlight":14, "count":true}` — generic passengers in `filled`, story characters in `cast`,
   objects left on a seat in `items`, `highlight` lights that seat's number plate, `count` pops numbered badges over every seated person in order.

@@ -21,5 +21,6 @@
   "timezone_offset": "+05:30",
   "accounts": [],
   "episodes_per_series": 10,
-  "subtitles": false
+  "subtitles": false,
+  "min_seconds": 60
 }

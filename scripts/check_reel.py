@@ -36,7 +36,7 @@ def check(d):
     for k in ("title", "title_en", "episodes", "solution_en"):
         if not ser.get(k): errs.append(f"series.json missing '{k}'")
     sc = r.get("scenes", [])
-    if not 5 <= len(sc) <= 10: errs.append(f"{len(sc)} scenes (want 6-9)")
+    if not 8 <= len(sc) <= 13: errs.append(f"{len(sc)} scenes (want 9-12 for a 60-75 s episode)")
     words = 0
     for i, s in enumerate(sc):
         if s.get("loc") not in locs: errs.append(f"scene {i}: loc '{s.get('loc')}' is not in series.json locations")
@@ -84,7 +84,9 @@ def check(d):
         if art and (not art.strip().startswith("<svg") or 'viewBox="0 0 1080 1920"' not in art
                     or re.search(r"<script|<image|href=|<text|<foreignObject", art, re.I)):
             errs.append(f"scene {i}: art must be a plain <svg viewBox=\"0 0 1080 1920\"> without script/image/links/text")
-    if not 60 <= words <= 115: errs.append(f"voiceover is {words} words (want ~70-100 for a 45-60 s episode)")
+    chars = sum(max(1, len(s.get("voiceover", "").strip())) for s in sc)
+    est = 0.4 + chars * 0.085 + 0.6 + 2.6   # same estimate as tts.py --dry (lead + voice + tail + end card)
+    if not 62 <= est <= 80: errs.append(f"estimated length {est:.0f}s (want 62-78 s: every episode must be over 1 minute) - {words} words")
     if not 4 <= len(r.get("hashtags", [])) <= 10: errs.append("use 5-8 hashtags")
     if not (r.get("compliance") or {}).get("checked"): errs.append("compliance.checked must be true")
     ep = r.get("episode", 0)
