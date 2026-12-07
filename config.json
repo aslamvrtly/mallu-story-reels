@@ -14,7 +14,8 @@
     "fallback_name": "Orus",
     "line_style": "Malayalam radio-drama storyteller, natural Kerala accent, expressive and cinematic",
     "gap": 0.35,
-    "pitch_semitones": -1.0
+    "pitch_semitones": -1.0,
+    "line_spacing": 30
   },
   "images": {
     "model": "@cf/black-forest-labs/flux-2-klein-4b",

@@ -123,7 +123,7 @@ def tts_line(text, style, voice, model, key):
             body["response_format"] = {"type": "audio"}
         r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=300)
         if r.status_code in (429, 500, 503):
-            if r.status_code == 429 and attempt >= 3:
+            if r.status_code == 429 and attempt >= 5:
                 raise RuntimeError("TTS quota exhausted (429)")
             wait = 15 * (attempt + 1); print(f"TTS {r.status_code}, retrying in {wait}s", flush=True); time.sleep(wait); continue
         if r.status_code != 200:
