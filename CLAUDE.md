@@ -55,8 +55,12 @@ The narrator is a radio-drama storyteller: the voice must rise and fall, never o
 (English acting note for that line: emotion, pace, volume, the word to stress, and for a character's words which voice:
 e.g. "near-whisper, slow, dread on 'ഒരക്ഷരം മിണ്ടാതെ'", "Babu's voice: trembling, words tumbling faster",
 "count slowly, long pause, then 'പത്ത്!' hits hard"). Vary it scene to scene: calm → tense → whisper → shock.
-`tts.py` sends the whole episode as a director's script (profile, scene, per-line notes, transcript) and lines each shot up
-with the pause at the end of its line, so the picture changes exactly when the narrator moves to the next line.
+`tts.py` voices **each scene's line on its own** with Gemini 3.8 Flash TTS (voice and model in `config.json`), using that
+scene's `delivery` as the style, then adds the studio finish (slightly deeper pitch, warmth, compression, a little room,
+even loudness). Every shot therefore starts exactly when its line starts. Inside a `voiceover` you may add a few inline
+sound tags where they really help: `<short pause>`, `<long pause>`, `<gasp>`, `<sigh>`, `<whispers>`, `<breath>`
+(max 1–2 per line; they are not spoken). Keep `delivery` short and concrete (one line, under ~25 words).
+Voice auditions: run the "Voice samples" workflow; it writes `samples/voices/<Voice>.mp3`.
 
 ## Scenes
 There are **no subtitles**: the visuals carry the story, so every scene must *show* what the narrator says.

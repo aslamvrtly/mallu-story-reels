@@ -93,7 +93,7 @@
     },
     "highlight": 14
    },
-   "voiceover": "പതിനാലാം സീറ്റിൽ ഒരാൾ. മുഖം മറച്ച്, കറുത്ത കുടയും പിടിച്ച്… ഒരക്ഷരം മിണ്ടാതെ.",
+   "voiceover": "പതിനാലാം സീറ്റിൽ ഒരാൾ. മുഖം മറച്ച്, കറുത്ത കുടയും പിടിച്ച്… <long pause> ഒരക്ഷരം മിണ്ടാതെ.",
    "voiceover_en": "In seat fourteen, a man. Face covered, holding a black umbrella… without saying a word.",
    "delivery": "drop to a near-whisper, eerie and slow; 'ഒരക്ഷരം മിണ്ടാതെ' almost breathed"
   },
@@ -300,7 +300,7 @@
      ]
     ]
    },
-   "voiceover": "ടിക്കറ്റിലെ തീയതി… നാളെ. യാത്രക്കാരന്റെ പേര്… ബാബു.",
+   "voiceover": "ടിക്കറ്റിലെ തീയതി… നാളെ. യാത്രക്കാരന്റെ പേര്… <long pause> ബാബു.",
    "voiceover_en": "The date on the ticket… tomorrow. The passenger's name… Babu.",
    "delivery": "whispered and slow, long pause at each '…', the name 'ബാബു' landing heavy and shocked"
   },
@@ -347,7 +347,9 @@
   "checked": true,
   "notes": "Original fiction, labelled as fiction on screen and in the caption. No real people, places named only generically (Lakkidi is a real public place name, used neutrally). No violence, weapons, blood or crime method shown; no brands, politics or religion."
  },
- "replace_refs": [
-  "2026-12-08-avasana-bus-ep01"
- ]
+ "replace_post_ids": [
+  "680000c51f",
+  "b6a9e78c5e"
+ ],
+ "ref_suffix": "v2"
 }

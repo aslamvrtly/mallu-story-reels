@@ -266,7 +266,7 @@
      9
     ]
    },
-   "voiceover": "ഏഴാം വളവ്… വീണ്ടും എണ്ണി. ഒമ്പത്… പത്ത്! ഒരാൾ കൂടുതൽ!",
+   "voiceover": "ഏഴാം വളവ്… വീണ്ടും എണ്ണി. ഒമ്പത്… <short pause> പത്ത്! <gasp> ഒരാൾ കൂടുതൽ!",
    "voiceover_en": "Bend seven… she counted again. Nine… ten! One person too many!",
    "delivery": "slow, rising suspense: count slowly, a long pause, then 'പത്ത്!' hits hard; 'ഒരാൾ കൂടുതൽ!' shocked whisper-shout"
   }
@@ -291,7 +291,9 @@
   "checked": true,
   "notes": "Original fiction, labelled as fiction on screen and in the caption. No real people, cases or companies; the police station and highway camera are generic. The SI is shown as calm and competent, the investigation is respectful. No violence, weapons, blood or crime method: the 'forced' window latch is shown only as scratch marks, with no how-to. No brands, politics, religion or community references."
  },
- "replace_refs": [
-  "2026-12-09-avasana-bus-ep02"
- ]
+ "replace_post_ids": [
+  "e64bfe247b",
+  "6ee854d04a"
+ ],
+ "ref_suffix": "v2"
 }

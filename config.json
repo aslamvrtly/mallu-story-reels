@@ -7,7 +7,7 @@
   },
   "voice": {
     "model": "gemini-3.8-flash-tts",
-    "name": "Charon",
+    "name": "Orus",
     "style": "a gripping Malayalam radio-drama storyteller with strong, natural modulation: low and slow for suspense, near-whispers for eerie moments, faster and tense in action, a sharp lift on every reveal, warm and clear otherwise, different voices for characters; natural Kerala Malayalam; never flat, never robotic, never shouting",
     "engine": "interactions",
     "fallback_model": "gemini-2.5-flash-preview-tts",
