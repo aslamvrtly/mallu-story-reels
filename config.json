@@ -1,7 +1,7 @@
 {
   "brand": {
-    "name": "കഥ രാത്രി",
-    "handle": "",
+    "name": "ഒരു കഥ പറയട്ടെ",
+    "handle": "@oru.katha.parayatte_",
     "color": "#e0242b",
     "fiction_label": "സാങ്കൽപ്പിക കഥ"
   },
@@ -19,7 +19,10 @@
   },
   "post_time": "16:00",
   "timezone_offset": "+05:30",
-  "accounts": [],
+  "accounts": [
+    "instagram:@oru.katha.parayatte_",
+    "youtube:Oru Kadha Parayatte"
+  ],
   "episodes_per_series": 10,
   "subtitles": false,
   "min_seconds": 60
