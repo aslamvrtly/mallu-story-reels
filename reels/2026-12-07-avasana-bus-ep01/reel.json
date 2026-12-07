@@ -347,9 +347,5 @@
   "checked": true,
   "notes": "Original fiction, labelled as fiction on screen and in the caption. No real people, places named only generically (Lakkidi is a real public place name, used neutrally). No violence, weapons, blood or crime method shown; no brands, politics or religion."
  },
- "replace_post_ids": [
-  "680000c51f",
-  "b6a9e78c5e"
- ],
- "ref_suffix": "v2"
+ "ref_suffix": "v3"
 }

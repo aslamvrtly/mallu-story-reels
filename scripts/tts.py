@@ -123,6 +123,8 @@ def tts_line(text, style, voice, model, key):
             body["response_format"] = {"type": "audio"}
         r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=300)
         if r.status_code in (429, 500, 503):
+            if r.status_code == 429 and attempt >= 3:
+                raise RuntimeError("TTS quota exhausted (429)")
             wait = 15 * (attempt + 1); print(f"TTS {r.status_code}, retrying in {wait}s", flush=True); time.sleep(wait); continue
         if r.status_code != 200:
             last = f"{r.status_code} {r.text[:400]}"; print("TTS error", last, flush=True); time.sleep(3); continue
@@ -165,6 +167,8 @@ def per_line_voice(reel, vcfg, key):
     out = []
     for i, s in enumerate(reel["scenes"]):
         style = "; ".join(x for x in (base, s.get("delivery", "").strip()) if x)
+        if i:
+            time.sleep(float(vcfg.get("line_spacing", 7)))   # stay under the free per-minute limit
         pcm = tts_line(s["voiceover"].strip(), style, vcfg["name"], model, key)
         print(f"line {i}: {len(pcm) / 2 / RATE:.1f}s", flush=True)
         out.append(pcm)

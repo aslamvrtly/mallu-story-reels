@@ -76,7 +76,7 @@ def main():
 
         out = reel_dir / "reel.mp4"
         # keep the file under ~4.5 MB (studio uploads above 5 MB are refused)
-        vk = max(350, min(900, int(4.5 * 8 * 1000 / total) - 110))
+        vk = max(200, min(900, int(4.3 * 8 * 1000 / total) - 110))
         audio = mix_audio(reel_dir, [s["start"] for s in tim["scenes"]][1:], total)
         ff = subprocess.Popen([
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",

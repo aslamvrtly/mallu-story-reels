@@ -26,6 +26,25 @@ def cover_jpg(reel_dir):
     return jpg
 
 
+MAX_BYTES = 4_900_000   # the studio refuses uploads above ~5 MB (HTTP 413)
+
+
+def shrink(mp4):
+    """Re-encode the video to fit the studio's upload limit if needed."""
+    size = mp4.stat().st_size
+    if size <= MAX_BYTES:
+        return
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
+                               capture_output=True, text=True).stdout.strip() or 60)
+    vk = max(150, int(4.5 * 8000 / dur) - 90)
+    tmp = mp4.with_name("reel_small.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp4), "-c:v", "libx264", "-preset", "veryfast",
+                    "-b:v", f"{vk}k", "-maxrate", f"{vk}k", "-bufsize", f"{vk * 2}k", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "80k", "-movflags", "+faststart", str(tmp)], check=True)
+    print(f"video {size / 1e6:.1f} MB -> {tmp.stat().st_size / 1e6:.1f} MB to fit the upload limit", flush=True)
+    tmp.replace(mp4)
+
+
 def post(reel_dir):
     token = os.environ.get("YKW_API_TOKEN") or os.environ.get("POSTER_API_TOKEN")
     if not token:
@@ -51,6 +70,7 @@ def post(reel_dir):
     if reel.get("ref_suffix"):
         data["ref"] = f"{reel_dir.name}-{reel['ref_suffix']}"
     jpg = cover_jpg(reel_dir)
+    shrink(reel_dir / "reel.mp4")
     auth = {"Authorization": f"Bearer {token}"}
     base = url.rsplit("/posts", 1)[0]
 
