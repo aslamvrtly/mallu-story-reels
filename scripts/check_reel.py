@@ -4,11 +4,13 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CAMS = {"push-in", "pull-out", "pan-left", "pan-right", "tilt-up", "tilt-down", "static", "slow-push"}
+CAMS = {"push-in", "pull-out", "pan-left", "pan-right", "tilt-up", "tilt-down", "static", "slow-push", "orbit"}
 POSES = {"idle", "hold", "point", "think", "scared", "gesture", "shrug", "hips", "cross", "phone", "wave", "walk", "run", "search", "kneel", "read"}
 FACES = {"neutral", "smirk", "scared", "shock", "angry", "sad", "sly", "happy", "serious", "hidden"}
 PROPS = {"lantern", "torch", "phone", "letter", "ticket", "umbrella", "bag", "file", "photo", "key", "cup"}
-FX = {"rain", "fog", "fireflies", "dust", "flash", "shake", "police"}
+FX = {"rain", "fog", "fireflies", "dust", "flash", "shake", "police", "norays"}
+SHOTS = {"wide", "medium", "close", "extreme"}
+TRANS = {"fade", "cut", "flash", "black"}
 MOODS = {"night", "rain", "dusk", "day", "indoor", "dark"}
 
 
@@ -39,6 +41,9 @@ def check(d):
     for i, s in enumerate(sc):
         if s.get("loc") not in locs: errs.append(f"scene {i}: loc '{s.get('loc')}' is not in series.json locations")
         if s.get("camera", "slow-push") not in CAMS: errs.append(f"scene {i}: camera must be one of {sorted(CAMS)}")
+        if s.get("shot") and s["shot"] not in SHOTS: errs.append(f"scene {i}: shot must be one of {sorted(SHOTS)}")
+        if s.get("transition") and s["transition"] not in TRANS: errs.append(f"scene {i}: transition must be one of {sorted(TRANS)}")
+        if s.get("shot") in ("close", "extreme") and not s.get("chars"): errs.append(f"scene {i}: a close shot needs a character to frame")
         if s.get("mood") and s["mood"] not in MOODS: errs.append(f"scene {i}: mood must be one of {sorted(MOODS)}")
         for f in s.get("fx", []):
             if f not in FX: errs.append(f"scene {i}: fx '{f}' must be one of {sorted(FX)}")

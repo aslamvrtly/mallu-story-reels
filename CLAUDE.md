@@ -19,7 +19,7 @@ Never call any paid AI API from this repo.
 4. `python3 scripts/check_reel.py reels/<dir>` until it prints OK.
 5. Test-render: `python3 scripts/process_reels.py --dry reels/<dir>` (placeholder backgrounds, silent voice).
    Look at frames (`ffmpeg -ss <t> -i reels/<dir>/reel.mp4 -frames:v 1 /tmp/f.png`): characters stand on the floor,
-   nobody covers the subtitles' faces, poses read clearly. Then delete the outputs (reel.mp4, voice.wav, timings.json,
+   close shots frame the face, story objects are in frame, poses read clearly. Then delete the outputs (reel.mp4, voice.wav, timings.json,
    mix.wav, thumbnail.png).
 6. `python3 scripts/english.py reels/<dir>` (writes `english.md`, Aslam's English version).
 7. Commit `Add episode: <series> ep<N>`, push to `main`.
@@ -45,21 +45,30 @@ Never call any paid AI API from this repo.
 - No content that mocks a community, region, gender or disability. Record the check in `compliance`.
 
 ## Scenes
-Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, optional `chars`, `fx`, `mood`, `ground_y`, `art`.
+There are **no subtitles**: the visuals carry the story, so every scene must *show* what the narrator says.
+Think like a film director: vary the shot size, cut on reveals, keep the camera moving.
+
+Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, optional `shot`, `transition`, `chars`, `fx`, `mood`, `ground_y`, `art`, `focus`.
+- `shot`: `wide` (whole place), `medium` (waist up on the focus character), `close` (face fills the frame), `extreme` (eyes).
+  Default: wide when there are no characters, otherwise it alternates medium/close. The focus is the talking character,
+  else `focus` (a character id), else the first character. Use close/extreme for every reveal and reaction.
+  Closer shots blur the background (depth of field). Make sure story objects in `art` are inside the framed area.
+- `transition` into this scene: `fade` (default), `cut` (hard cut — for shocks), `flash` (white flash — lightning, memory),
+  `black` (dip to black — before the final reveal of the episode).
 - `loc`: a key from the series' `locations`. Each location has an AI-painted background (made once, then reused).
-- `camera`: `slow-push` (default), `push-in`, `pull-out`, `pan-left`, `pan-right`, `tilt-up`, `tilt-down`, `static`.
-- `fx` (optional, else the location's default): `rain`, `fog`, `fireflies`, `dust`, `flash` (lightning), `shake`, `police` (red/blue lights).
+- `camera` (gentle move on top of the shot): `slow-push` (default), `push-in`, `pull-out`, `pan-left`, `pan-right`, `tilt-up`, `tilt-down`, `orbit`, `static`.
+- `fx` (optional, else the location's default): `rain` (with splashes and near-camera drops), `fog`, `fireflies`, `dust`, `flash` (lightning), `shake`, `police` (red/blue lights), `norays` (turns off the soft light shafts every scene has).
 - `mood` (optional, else the location's): `night`, `rain`, `dusk`, `day`, `indoor`, `dark` — colour-grades background + characters.
 - `ground_y` (optional): where feet stand (default from the location, ~1680). Close-up: `ground_y` 1880 + character `s` 1.25.
 - `art` (optional): small story objects as `<svg viewBox="0 0 1080 1920" …>` (an umbrella on the floor, a ticket, a car's headlights).
-  Flat, dark, simple; no `<text>`, `<image>`, scripts or links. Keep the area y 1460–1650 clear (subtitles).
+  Flat, dark, simple; no `<text>`, `<image>`, scripts or links.
 
 **Characters** — only from the series `cast` (their look is fixed there so they look the same in every episode):
 `{"id": "babu", "x": 540, "s": 0.95, "pose": "point", "face": "scared", "talk": true, "flip": false, "prop": "ticket", "enter": "left", "exit": "right", "look_at": "right"}`
 - `x` 80–1000 (feet), `s` scale (1 ≈ 620 px tall; 0.85–1.0 normal), `flip` faces left, max 3 characters per scene.
 - `pose`: `idle`, `hold`, `point`, `think`, `scared`, `gesture`, `shrug`, `hips`, `cross`, `phone`, `wave`, `walk`, `run`, `search`, `read`, `kneel`.
 - `face`: `neutral`, `serious`, `smirk`, `sly`, `scared`, `shock`, `angry`, `sad`, `happy`, `hidden` (face in shadow: for a mystery person).
-- `prop` (right hand): `lantern`, `torch`, `phone`, `letter`, `ticket`, `umbrella`, `bag`, `file`, `photo`, `key`, `cup`.
+- `prop` (right hand): `lantern` (warm glow lights the scene), `torch` (light beam; `aim` = beam angle in degrees, + is down), `phone` (screen glow), `letter`, `ticket`, `umbrella`, `bag`, `file`, `photo`, `key`, `cup`.
 - `talk: true` lip-syncs that character to the voice (use when the line is their words/thoughts); one per scene.
 - `enter` / `exit`: walk in from / out to `left` or `right` during the scene.
 
@@ -96,7 +105,7 @@ cast {id: {name, name_en, role_en, look}}, locations {id: {prompt, mood, fx, gro
 }
 ```
 - Cover: the chosen scene with "ഭാഗം N", the series title and `thumbnail.text` (**words** in yellow). Pick the most intriguing scene.
-- The episode badge, fiction label, letterbox bars, film grain, suspense music bed, whooshes and the "തുടരും… / ഭാഗം N നാളെ"
+- The episode badge, fiction label, letterbox bars, colour grade, light shafts, character shading and rim light, film grain, suspense music bed, whooshes and the "തുടരും… / ഭാഗം N നാളെ"
   end card (or "അവസാനിച്ചു" on the last episode) are all added automatically.
 - Reference: `reels/2026-12-08-avasana-bus-ep01/reel.json`.
 - To redo a background: delete `series/<slug>/bg/<loc>.jpg` (or edit the location's prompt and delete it) and re-run the episode.

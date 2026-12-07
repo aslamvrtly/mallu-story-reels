@@ -34,7 +34,7 @@
 
 ## What you'll see
 
-1) A dark, rainy hairpin bend; a bus's headlights in the mist. 2) Inside the bus, Babu the conductor walks down the aisle, pointing as he counts. 3) A hooded man with a black umbrella stands by seat 14, face in shadow; Babu eyes him. 4) Lightning over the ghat road, camera shakes. 5) At the rainy bus shelter at the top, passengers walk off; Babu counts again, scared. 6) Back inside: Babu is shocked; on the floor by seat 14 lie a wet umbrella and a ticket. 7) Close-up: Babu holds the ticket, shocked — it carries his own name. End card: 'To be continued… Part 2 tomorrow'.
+1) A dark, rainy hairpin bend; a bus's headlights in the mist. 2) Inside the bus, Babu the conductor walks down the aisle, pointing as he counts. 3) A hooded man with a black umbrella stands by seat 14, face in shadow; Babu eyes him. 4) Lightning over the ghat road, camera shakes. 5) At the rainy bus shelter at the top, passengers walk off; Babu counts again, scared. 6) Back inside (hard cut): Babu sweeps his torch beam over seat 14 — a wet umbrella and a ticket lie there. 7) Dip to black, then a close-up: Babu holds the ticket, shocked — it carries his own name. End card: 'To be continued… Part 2 tomorrow'.
 
 ## Caption
 

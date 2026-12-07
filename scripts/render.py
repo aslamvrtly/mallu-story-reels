@@ -59,7 +59,7 @@ def main():
     bgs = {k: (series_dir / "bg" / f"{k}.jpg").as_uri() for k in series.get("locations", {})
            if (series_dir / "bg" / f"{k}.jpg").exists()}
     data = {"reel": reel, "series": series, "bgs": bgs, "timings": tim["scenes"], "total": tim["total"], "brand": cfg["brand"],
-            "amp": tim.get("amp", []), "amp_fps": tim.get("amp_fps", 30), "end_card": tim.get("end_card", 0)}
+            "subtitles": cfg.get("subtitles", False), "amp": tim.get("amp", []), "amp_fps": tim.get("amp_fps", 30), "end_card": tim.get("end_card", 0)}
     total = tim["total"]; frames = int(total * FPS)
 
     with sync_playwright() as p:

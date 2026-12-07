@@ -20,5 +20,6 @@
   "post_time": "19:00",
   "timezone_offset": "+05:30",
   "accounts": [],
-  "episodes_per_series": 10
+  "episodes_per_series": 10,
+  "subtitles": false
 }

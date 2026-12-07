@@ -12,7 +12,13 @@
 html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
 body{font-family:Anek,"Noto Color Emoji",sans-serif;color:#fff;position:relative}
 .scene{position:absolute;inset:0;opacity:0;overflow:hidden;background:#05070d}
-.bg,.layer{position:absolute;inset:0;transform-origin:50% 55%}
+.bg,.layer{position:absolute;inset:0;transform-origin:0 0}
+.light{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen}
+.tone{position:absolute;inset:0;pointer-events:none;mix-blend-mode:soft-light}
+.rays{position:absolute;inset:-200px;pointer-events:none;mix-blend-mode:screen;filter:blur(18px)}
+#dip{z-index:63;position:absolute;inset:0;background:#000;opacity:0;pointer-events:none}
+#wflash{z-index:63;position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+.nosub #sub{display:none}
 .bg img,.bg svg{position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover}
 .layer svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible}
 .grade{position:absolute;inset:0;pointer-events:none}
@@ -51,7 +57,7 @@ body{font-family:Anek,"Noto Color Emoji",sans-serif;color:#fff;position:relative
 </head>
 <body>
 <div id="stage"></div>
-<div id="vig"></div><div id="grain"></div><div id="bars"></div>
+<div id="dip"></div><div id="wflash"></div><div id="vig"></div><div id="grain"></div><div id="bars"></div>
 <div id="ep"><div class="pill"></div><div class="st"></div></div>
 <div id="fic"></div><div id="hand"></div>
 <div id="sub"></div>
@@ -61,6 +67,7 @@ body{font-family:Anek,"Noto Color Emoji",sans-serif;color:#fff;position:relative
 // window.REEL = {reel, series, bgs, timings, total, amp, amp_fps, end_card, brand} is injected by render.py
 const R=window.REEL, reel=R.reel, SER=R.series||{}, CAST=SER.cast||{}, LOCS=SER.locations||{}, BGS=R.bgs||{};
 const T=R.timings, TOTAL=R.total, brand=R.brand||{}, ENDC=R.end_card||0, ENDS=TOTAL-ENDC;
+const SUBS=!!R.subtitles; if(!SUBS) document.body.classList.add('nosub');
 const AMP=R.amp||[], AFPS=R.amp_fps||30, EP=reel.episode||1, LAST=EP>=(SER.episodes_total||10);
 const $=s=>document.querySelector(s);
 const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
@@ -74,12 +81,12 @@ const INK='#15141a';
 
 /* ---------- mood grading (applied to background + characters) ---------- */
 const MOOD={
- night:{bg:'brightness(.82) saturate(.9) contrast(1.08)',ch:'brightness(.72) saturate(.85)',tint:'linear-gradient(180deg,rgba(20,40,90,.28),rgba(5,10,30,.35))',rim:'#8fb3ff'},
- rain:{bg:'brightness(.74) saturate(.8) contrast(1.1)',ch:'brightness(.66) saturate(.8)',tint:'linear-gradient(180deg,rgba(30,50,80,.35),rgba(5,12,25,.42))',rim:'#9fc0e8'},
- dusk:{bg:'brightness(.92) saturate(1.05)',ch:'brightness(.86)',tint:'linear-gradient(180deg,rgba(255,120,60,.12),rgba(60,20,60,.22))',rim:'#ffb37a'},
- day:{bg:'brightness(1) saturate(1.02)',ch:'brightness(.98)',tint:'linear-gradient(180deg,rgba(255,255,255,0),rgba(0,0,0,.08))',rim:'#fff3d6'},
- indoor:{bg:'brightness(.9) saturate(.95) contrast(1.05)',ch:'brightness(.85)',tint:'linear-gradient(180deg,rgba(255,200,120,.08),rgba(20,10,0,.25))',rim:'#ffd59a'},
- dark:{bg:'brightness(.55) saturate(.7) contrast(1.15)',ch:'brightness(.55) saturate(.7)',tint:'linear-gradient(180deg,rgba(10,15,30,.45),rgba(0,0,0,.55))',rim:'#6f8fc8'}
+ night:{tone:'linear-gradient(160deg,#ffb36a 0%,#1d4f7a 55%,#06122a 100%)',ray:'rgba(170,200,255,.22)',bg:'brightness(.82) saturate(.9) contrast(1.08)',ch:'brightness(.72) saturate(.85)',tint:'linear-gradient(180deg,rgba(20,40,90,.28),rgba(5,10,30,.35))',rim:'#8fb3ff'},
+ rain:{tone:'linear-gradient(160deg,#9fc6e8 0%,#1b4a66 50%,#040b16 100%)',ray:'rgba(180,210,240,.18)',bg:'brightness(.74) saturate(.8) contrast(1.1)',ch:'brightness(.66) saturate(.8)',tint:'linear-gradient(180deg,rgba(30,50,80,.35),rgba(5,12,25,.42))',rim:'#9fc0e8'},
+ dusk:{tone:'linear-gradient(160deg,#ffd08a 0%,#b0563a 45%,#2a1440 100%)',ray:'rgba(255,200,140,.28)',bg:'brightness(.92) saturate(1.05)',ch:'brightness(.86)',tint:'linear-gradient(180deg,rgba(255,120,60,.12),rgba(60,20,60,.22))',rim:'#ffb37a'},
+ day:{tone:'linear-gradient(160deg,#fff3d0 0%,#8fc0d8 60%,#2a4a5a 100%)',ray:'rgba(255,245,210,.3)',bg:'brightness(1) saturate(1.02)',ch:'brightness(.98)',tint:'linear-gradient(180deg,rgba(255,255,255,0),rgba(0,0,0,.08))',rim:'#fff3d6'},
+ indoor:{tone:'linear-gradient(160deg,#ffcf8a 0%,#7a4a2a 50%,#160b04 100%)',ray:'rgba(255,214,150,.22)',bg:'brightness(.9) saturate(.95) contrast(1.05)',ch:'brightness(.85)',tint:'linear-gradient(180deg,rgba(255,200,120,.08),rgba(20,10,0,.25))',rim:'#ffd59a'},
+ dark:{tone:'linear-gradient(160deg,#5a7ab0 0%,#101a30 50%,#000 100%)',ray:'rgba(120,150,220,.15)',bg:'brightness(.55) saturate(.7) contrast(1.15)',ch:'brightness(.55) saturate(.7)',tint:'linear-gradient(180deg,rgba(10,15,30,.45),rgba(0,0,0,.55))',rim:'#6f8fc8'}
 };
 
 /* ---------- placeholder background (used only when the AI image is missing) ---------- */
@@ -182,24 +189,24 @@ function charSvg(c){
              `<g class="c-leg" data-side="1"><path d="M24 -206 L28 -14" stroke="${INK}" stroke-width="12" stroke-linecap="round"/><ellipse cx="40" cy="-10" rx="26" ry="11" fill="#2a2420"/></g>`;
   const arm=side=>`<g class="c-arm" data-side="${side}"><path class="c-up" d="" stroke="${INK}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`+
      `<g class="c-hand"><circle r="14" fill="${skin}" stroke="${INK}" stroke-width="4"/>${side>0&&c.prop?`<g class="c-prop" transform="scale(${['lantern','umbrella','bag'].includes(c.prop)?1:1.8})">${propSvg(c.prop)}</g>`:''}</g></g>`;
-  const glow = c.prop==='lantern' ? `<circle class="c-glow" r="230" fill="url(#lg${id})"/>` : (c.prop==='phone'?`<circle class="c-glow" r="120" fill="url(#pg2${id})"/>`:'');
-  const beam = c.prop==='torch' ? `<path class="c-beam" d="M0 0 L520 -120 L520 120Z" fill="url(#tb${id})"/>` : '';
+  const glow = c.prop==='lantern' ? `<circle class="c-glow" r="420" fill="url(#lg${id})" style="mix-blend-mode:screen"/>` : (c.prop==='phone'?`<circle class="c-glow" r="120" fill="url(#pg2${id})"/>`:'');
+  const beam = c.prop==='torch' ? `<path class="c-beam" style="mix-blend-mode:screen" d="M0 0 L900 -260 L900 260Z" fill="url(#tb${id})"/>` : '';
   const ey=face.eye||1;
   return `<g class="char" data-id="${id}">
-   <defs><radialGradient id="lg${id}"><stop offset="0" stop-color="#ffcf6b" stop-opacity=".55"/><stop offset="1" stop-color="#ffcf6b" stop-opacity="0"/></radialGradient>
+   <defs><radialGradient id="lg${id}"><stop offset="0" stop-color="#ffc15a" stop-opacity=".75"/><stop offset=".25" stop-color="#ff9f3a" stop-opacity=".28"/><stop offset="1" stop-color="#ffcf6b" stop-opacity="0"/></radialGradient>
    <radialGradient id="pg2${id}"><stop offset="0" stop-color="#bfe3ff" stop-opacity=".45"/><stop offset="1" stop-color="#bfe3ff" stop-opacity="0"/></radialGradient>
-   <linearGradient id="tb${id}"><stop offset="0" stop-color="#fff6cf" stop-opacity=".55"/><stop offset="1" stop-color="#fff6cf" stop-opacity="0"/></linearGradient></defs>
-   <ellipse cx="0" cy="-4" rx="96" ry="16" fill="rgba(0,0,0,.45)"/>
+   <linearGradient id="tb${id}"><stop offset="0" stop-color="#fff6cf" stop-opacity=".7"/><stop offset="1" stop-color="#fff6cf" stop-opacity="0"/></linearGradient></defs>
+   <radialGradient id="hs${id}" cx=".34" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".42"/></radialGradient><linearGradient id="bs${id}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".34"/></linearGradient><filter id="sb${id}" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="9"/></filter><ellipse cx="0" cy="-4" rx="110" ry="20" fill="rgba(0,0,0,.6)" filter="url(#sb${id})"/>
    <g class="c-body">
-    ${legs}${B.lower}${B.torso}${B.extra}${arm(-1)}
+    ${legs}${B.lower}${B.torso}<path d="M-62 -400 Q-70 -310 -60 -256 H60 Q70 -310 62 -400 Q30 -410 0 -410 Q-30 -410 -62 -400Z" fill="url(#bs${id})"/>${B.extra}${arm(-1)}
     <g class="c-head">
      ${H.back}<rect x="-16" y="-420" width="32" height="26" fill="${skin}"/>
-     <circle cx="0" cy="-500" r="102" fill="${skin}" stroke="${INK}" stroke-width="5"/>
+     <circle cx="0" cy="-500" r="102" fill="${skin}" stroke="${INK}" stroke-width="5"/><circle cx="0" cy="-500" r="100" fill="url(#hs${id})"/>
      <ellipse cx="-102" cy="-494" rx="13" ry="19" fill="${skin}" stroke="${INK}" stroke-width="4"/><ellipse cx="102" cy="-494" rx="13" ry="19" fill="${skin}" stroke="${INK}" stroke-width="4"/>
      ${H.front}
      <g class="c-face" ${face.hidden?'opacity="0"':''}>
       <g class="c-eyes"><ellipse cx="-34" cy="-512" rx="${11*ey}" ry="${13*ey}" fill="#fff" stroke="${INK}" stroke-width="3"/><ellipse cx="34" cy="-512" rx="${11*ey}" ry="${13*ey}" fill="#fff" stroke="${INK}" stroke-width="3"/>
-        <g class="c-pupils"><circle cx="-33" cy="-510" r="6.5" fill="${INK}"/><circle cx="35" cy="-510" r="6.5" fill="${INK}"/></g></g>
+        <g class="c-pupils"><circle cx="-33" cy="-510" r="6.5" fill="${INK}"/><circle cx="35" cy="-510" r="6.5" fill="${INK}"/><circle cx="-31" cy="-513" r="2.2" fill="#fff"/><circle cx="37" cy="-513" r="2.2" fill="#fff"/></g></g>
       <g class="c-lids" opacity="0"><ellipse cx="-34" cy="-512" rx="14" ry="16" fill="${skin}"/><ellipse cx="34" cy="-512" rx="14" ry="16" fill="${skin}"/><path d="M-48 -512 h28 M20 -512 h28" stroke="${INK}" stroke-width="4"/></g>
       <g class="c-brows"><path class="b-l" d="M-52 -544 L-16 -544" stroke="${INK}" stroke-width="8" stroke-linecap="round" transform="rotate(${face.bl[0]} -34 -544) translate(0 ${face.bl[1]})"/>
         <path class="b-r" d="M16 -544 L52 -544" stroke="${INK}" stroke-width="8" stroke-linecap="round" transform="rotate(${face.br[0]} 34 -544) translate(0 ${face.br[1]})"/></g>
@@ -232,14 +239,14 @@ const scenes=reel.scenes.map((s,i)=>{
   const el=document.createElement('div'); el.className='scene';
   const img=BGS[s.loc]; const ground=s.ground_y||loc.ground_y||1660;
   el.innerHTML=`<div class="bg" style="filter:${M.bg}">${img?`<img src="${img}">`:placeholderBg(mood,i)}</div>
-    <div class="grade" style="background:${M.tint}"></div>
+    <div class="grade" style="background:${M.tint}"></div><div class="tone" style="background:${M.tone};opacity:.55"></div>
     <div class="layer"><svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">${s.art?s.art.replace(/^<svg[^>]*>|<\/svg>\s*$/g,''):''}<g class="chars"></g></svg></div>
-    <div class="fx"></div>`;
+    <div class="fx"></div><div class="rays"></div>`;
   $('#stage').appendChild(el);
   const g=el.querySelector('.chars');
   const chars=(s.chars||[]).map(c=>{
     const w=document.createElementNS('http://www.w3.org/2000/svg','g'); w.innerHTML=charSvg(c); g.appendChild(w);
-    w.style.filter=M.ch;
+    w.style.filter=M.ch+` drop-shadow(-3px -2px 3px ${M.rim}50) drop-shadow(0 0 18px ${M.rim}26)`;
     const ch=w.querySelector('.char');
     return {c,w,y:c.y||ground,s:c.s||1,body:ch.querySelector('.c-body'),head:ch.querySelector('.c-head'),arms:[...ch.querySelectorAll('.c-arm')],legs:[...ch.querySelectorAll('.c-leg')],
       mouth:ch.querySelector('.m-shape'),m:(FACE[c.face]||FACE.neutral).m,lids:ch.querySelector('.c-lids'),pupils:ch.querySelector('.c-pupils'),
@@ -254,8 +261,15 @@ const scenes=reel.scenes.map((s,i)=>{
   if(F.has('fireflies')||F.has('dust')){const ns='http://www.w3.org/2000/svg';const sv=document.createElementNS(ns,'svg');sv.setAttribute('viewBox','0 0 1080 1920');sv.style.cssText='position:absolute;width:1080px;height:1920px';
     const col=F.has('fireflies')?'#d8ff7a':'rgba(255,240,210,.6)';sv.innerHTML=Array.from({length:F.has('fireflies')?22:40},(_,k)=>`<circle r="${F.has('fireflies')?5:3}" fill="${col}"/>`).join('');fx.appendChild(sv);parts.dots=[...sv.children];parts.dotCol=F.has('fireflies');}
   if(F.has('flash')){const d=document.createElement('div');d.className='flash';fx.appendChild(d);parts.flash=d;}
+  if(!F.has('norays')){const r=el.querySelector('.rays'); const ox=s.light_x??(rnd(i,4)<.5?260:820);
+    r.innerHTML=`<svg viewBox="-200 -200 1480 2320" width="1480" height="2320" style="position:absolute;inset:0">${[0,1,2,3,4].map(k=>`<path class="ray" d="M${ox} -150 L${ox-260+k*130-40} 2100 L${ox-260+k*130+60} 2100Z" fill="${M.ray}"/>`).join('')}</svg>`;
+    parts.rays=[...r.querySelectorAll('.ray')]; parts.rayBox=r;}
+  if(F.has('rain')||mood==='rain'){const ns='http://www.w3.org/2000/svg';const sv=document.createElementNS(ns,'svg');sv.setAttribute('viewBox','0 0 1080 1920');sv.style.cssText='position:absolute;width:1080px;height:1920px';
+    sv.innerHTML=Array.from({length:26},()=>'<ellipse rx="14" ry="4" fill="none" stroke="rgba(210,230,255,.55)" stroke-width="2"/>').join('')+'<path class="near" stroke="rgba(230,240,255,.28)" stroke-width="9" stroke-linecap="round" fill="none" style="filter:blur(3px)"/>';
+    fx.appendChild(sv);parts.splash=[...sv.querySelectorAll('ellipse')];parts.near=sv.querySelector('.near');parts.ground=ground;}
   if(F.has('police')){const d=document.createElement('div');d.className='police';fx.appendChild(d);parts.police=d;}
-  return {s,el,mood,F,parts,bg:el.querySelector('.bg'),layer:el.querySelector('.layer'),chars};
+  const sc={s,el,mood,F,parts,bg:el.querySelector('.bg'),layer:el.querySelector('.layer'),chars,bgFilter:M.bg,shotName:autoShot(s,i)};
+  sc.focus=focusOf(sc); return sc;
 });
 
 /* ---------- film grain (generated once) ---------- */
@@ -278,9 +292,16 @@ function subtitles(t){
 }
 
 /* ---------- animation ---------- */
-const CAM={'push-in':p=>({s:1.04+0.13*p,x:0,y:0}),'pull-out':p=>({s:1.17-0.13*p,x:0,y:0}),'pan-left':p=>({s:1.14,x:50-100*p,y:0}),
- 'pan-right':p=>({s:1.14,x:-50+100*p,y:0}),'tilt-up':p=>({s:1.16,x:0,y:-120+240*p}),'tilt-down':p=>({s:1.16,x:0,y:120-240*p}),
- static:p=>({s:1.05,x:0,y:0}),'slow-push':p=>({s:1.03+0.06*p,x:0,y:0})};
+const SHOTZ={wide:1.0,medium:1.45,close:2.05,extreme:2.7};
+function autoShot(s,i){ if(s.shot) return s.shot; const n=(s.chars||[]).length; if(!n) return 'wide';
+  if(n===1) return i%2? 'close':'medium'; return (s.chars.some(c=>c.talk)&&i%3===2)?'medium':'wide'; }
+function focusOf(sc){ const cs=sc.chars; if(!cs.length) return null; const f=cs.find(c=>c.c.talk)||cs.find(c=>c.c.id===sc.s.focus)||cs[0];
+  return {x:f.c.x??540, y:f.y-(sc.s.shot==='close'||sc.shotName==='close'||sc.shotName==='extreme'?500:360)*f.s}; }
+function P_rays(sc,lt){const P=sc.parts; if(!P.rays) return false; P.rays.forEach((r,k)=>r.setAttribute('opacity',.35+.35*Math.sin(lt*.9+k*1.7)));
+  P.rayBox.style.transform=`rotate(${Math.sin(lt*.25)*2.5}deg)`; return true;}
+const CAM={'push-in':p=>({s:1.02+0.16*p,x:0,y:0}),'pull-out':p=>({s:1.18-0.16*p,x:0,y:0}),'pan-left':p=>({s:1.12,x:60-120*p,y:0}),
+ 'pan-right':p=>({s:1.12,x:-60+120*p,y:0}),'tilt-up':p=>({s:1.14,x:0,y:-110+220*p}),'tilt-down':p=>({s:1.14,x:0,y:110-220*p}),
+ static:p=>({s:1.04,x:0,y:0}),'slow-push':p=>({s:1.02+0.07*p,x:0,y:0}),'orbit':p=>({s:1.1+0.04*Math.sin(p*3),x:Math.sin(p*2.4)*70,y:0})};
 function animChar(ch,lt,t,talking,sc){
   const c=ch.c, pose=POSE[c.pose]||POSE.idle, a=talking?ampAt(t):0;
   // walking in / out
@@ -307,7 +328,7 @@ function animChar(ch,lt,t,talking,sc){
     if(sd>0){ch.hand={x:P.hx,y:P.hy+bob};}
   });
   if(ch.glow&&ch.hand){ch.glow.setAttribute('cx',ch.hand.x);ch.glow.setAttribute('cy',ch.hand.y+40);ch.glow.setAttribute('opacity',.8+0.2*Math.sin(lt*13)*Math.sin(lt*7));}
-  if(ch.beam&&ch.hand){ch.beam.setAttribute('transform',`translate(${ch.hand.x} ${ch.hand.y}) rotate(${Math.sin(lt*1.3)*8})`);}
+  if(ch.beam&&ch.hand){ch.beam.setAttribute('transform',`translate(${ch.hand.x} ${ch.hand.y}) rotate(${(c.aim??18)+Math.sin(lt*1.3)*8})`);}
   const open=talking?a:(ch.m==='O'?0:0);
   const d=mouthPath(ch.m,open); ch.mouth.setAttribute('d',d); ch.mouth.setAttribute('fill',(open>0.12||ch.m==='o'||ch.m==='O')?'#5a1a22':'none');
   const blink=((lt+ch.id*1.7)%3.4)<0.13; ch.lids.setAttribute('opacity',blink?1:0);
@@ -316,12 +337,26 @@ function animChar(ch,lt,t,talking,sc){
 window.renderAt=function(t){
   scenes.forEach((sc,i)=>{
     const {start,end}=T[i]; const lt=t-start, last=i===scenes.length-1; sc.dur=end-start;
-    if(!(t>=start&&(last||t<end+0.45))){sc.el.style.opacity=0;return;}
-    sc.el.style.opacity=i===0?clamp(t/0.4):clamp(lt/0.45); sc.el.style.zIndex=i;
+    const nxt=scenes[i+1], hold=nxt&&(nxt.s.transition||'fade')==='fade'?0.45:0;
+    if(!(t>=start&&(last||t<end+hold))){sc.el.style.opacity=0;return;}
+    const tr=sc.s.transition||'fade';
+    sc.el.style.opacity=i===0?clamp(t/0.4):(tr==='fade'?clamp(lt/0.45):1); sc.el.style.zIndex=i;
     const p=easeIO(clamp(lt/Math.max(1,sc.dur+0.45))); const C=(CAM[sc.s.camera]||CAM['slow-push'])(p);
     let sx=0,sy=0; if(sc.F.has('shake')){const k=Math.max(0,1-lt/1.4);sx=Math.sin(lt*47)*14*k;sy=Math.cos(lt*39)*10*k;}
-    sc.bg.style.transform=`translate(${C.x+sx}px,${C.y+sy}px) scale(${C.s})`;
-    sc.layer.style.transform=`translate(${C.x*1.25+sx}px,${C.y*1.25+sy}px) scale(${1+(C.s-1)*1.15})`;
+    // frame: zoom Z around the focus point, keep the picture covering the screen
+    const Z=SHOTZ[sc.shotName]*C.s, F0=sc.focus||{x:540,y:960};
+    const tgtX=sc.shotName==='wide'?540:F0.x, tgtY=sc.shotName==='wide'?960:F0.y;
+    let tx=540-Z*tgtX+C.x, ty=(sc.shotName==='wide'?960:860)-Z*tgtY+C.y;
+    tx=Math.min(0,Math.max(1080-Z*1080,tx)); ty=Math.min(0,Math.max(1920-Z*1920,ty));
+    // background moves a little less than the characters (parallax) and is softly out of focus on closer shots
+    const bz=1+(Z-1)*0.82, btx=Math.min(0,Math.max(1080-bz*1080,540-bz*tgtX+C.x*.8)), bty=Math.min(0,Math.max(1920-bz*1920,960-bz*tgtY+C.y*.8));
+    sc.bg.style.transform=`translate(${btx+sx}px,${bty+sy}px) scale(${bz})`;
+    sc.bg.style.filter=sc.bgFilter+(sc.shotName==='wide'?'':` blur(${sc.shotName==='medium'?2.5:5}px)`);
+    sc.layer.style.transform=`translate(${tx+sx*1.2}px,${ty+sy*1.2}px) scale(${Z})`;
+    if(P_rays(sc,lt)){}
+    if(sc.parts.splash){sc.parts.splash.forEach((e,k)=>{const ph=(lt*1.6+rnd(k,7))%1; e.setAttribute('cx',rnd(k,8)*1080); e.setAttribute('cy',sc.parts.ground-10+rnd(k,9)*200);
+        e.setAttribute('rx',4+ph*22); e.setAttribute('ry',1+ph*6); e.setAttribute('opacity',(1-ph)*.8);});
+      let d='';for(let k=0;k<7;k++){const y=((rnd(k,11)*2300+lt*3600)%2300)-200, x=rnd(k,12)*1080-y*.12; d+=`M${x.toFixed(0)} ${y.toFixed(0)} l-14 120`;} sc.parts.near.setAttribute('d',d);}
     const talkIdx=sc.chars.findIndex(c=>c.c.talk);
     sc.chars.forEach((ch,k)=>animChar(ch,lt,t,k===talkIdx&&t<end-0.1,sc));
     const P=sc.parts;
@@ -332,7 +367,11 @@ window.renderAt=function(t){
     if(P.flash){const f=x=>Math.max(0,1-Math.abs(lt-x)/0.07);P.flash.style.opacity=Math.max(f(0.55)*0.85,f(0.72)*0.6,f(0.8)*0.9);}
     if(P.police){const ph=Math.floor(lt*4)%2;P.police.style.background=ph?'radial-gradient(70% 50% at 0% 40%,rgba(255,30,40,.45),transparent)':'radial-gradient(70% 50% at 100% 40%,rgba(40,80,255,.45),transparent)';P.police.style.opacity=1;}
   });
-  subtitles(t);
+  if(SUBS) subtitles(t);
+  let dip=0, fl=0; scenes.forEach((sc,i)=>{ if(!i) return; const st=T[i].start, tr=sc.s.transition||'fade';
+    if(tr==='black') dip=Math.max(dip, 1-clamp(Math.abs(t-st)/0.35));
+    if(tr==='flash') fl=Math.max(fl, t>=st?clamp(1-(t-st)/0.35):0); });
+  $('#dip').style.opacity=Math.max(dip, clamp(1-t/0.5)); $('#wflash').style.opacity=fl*.9;
   // episode badge (first 3 s)
   const eb=t<3.2?easeOut(t/0.4)*clamp((3.2-t)/0.4):0; $('#ep').style.opacity=eb; $('#ep').style.transform=`translateY(${(1-eb)*-20}px)`;
   $('#fic').style.opacity=t<4.2?clamp((4.2-t)/0.4):0;
