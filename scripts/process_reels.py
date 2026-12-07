@@ -14,8 +14,18 @@ PY = sys.executable
 
 
 def pending():
-    return sorted(d for d in (ROOT / "reels").iterdir()
-                  if (d / "reel.json").exists() and not (d / "status.json").exists())
+    """Episodes with no status.json, plus rendered-only ones once a page is set in config.json (so they get posted)."""
+    cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    out = []
+    for d in sorted((ROOT / "reels").iterdir()):
+        if not (d / "reel.json").exists():
+            continue
+        st = d / "status.json"
+        if not st.exists():
+            out.append(d)
+        elif cfg.get("accounts") and json.loads(st.read_text(encoding="utf-8")).get("status") == "rendered_only":
+            st.unlink(); out.append(d)
+    return out
 
 
 def main():

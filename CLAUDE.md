@@ -32,6 +32,7 @@ Never call any paid AI API from this repo.
 - Length: **9–12 scenes, ~95–120 Malayalam words → 60–75 s** (check_reel.py estimates the seconds and needs ≥ 62) (never under 60 s; `min_seconds` in config.json holds the last shot if the
   voice comes out a little short, but write enough story). Use the extra time for real story beats (a new detail, a reaction,
   a clue), not filler. Numbers as words in `voiceover`.
+- Caption: say the next part comes "നാളെ വൈകിട്ട് 4 മണിക്ക്" (tomorrow 4 PM) — episodes post daily at 4 PM IST.
 - **Hook in the first 3 seconds.** Episode 1: a strange, specific situation. Episodes 2+: scene 0 is a one-line recap
   ("കഴിഞ്ഞ ഭാഗത്തിൽ…" — max ~12 words) that ends in the open question, then straight into new events.
 - One new clue or turn per episode; the last scene lands the cliffhanger as a short, punchy reveal with "…" pauses.

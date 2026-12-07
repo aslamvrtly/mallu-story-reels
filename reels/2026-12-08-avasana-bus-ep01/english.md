@@ -1,7 +1,7 @@
 # The Last Bus — Episode 1: Seat 14
 
 *Malayalam title:* അവസാന ബസ് | ഭാഗം 1: പതിനാലാം സീറ്റ്  
-*Publishes:* 2026-12-08T19:00:00+05:30
+*Publishes:* 2026-12-08T16:00:00+05:30
 
 ## This episode
 
@@ -52,7 +52,7 @@
 
 9 പേർ കയറി. 8 പേർ മാത്രം ഇറങ്ങി. ബസ് ഒരിടത്തും നിർത്തിയില്ല… 😨
 പതിനാലാം സീറ്റിലെ ആൾ എങ്ങോട്ട് പോയി? നിങ്ങളുടെ ഊഹം കമന്റ് ചെയ്യൂ 👇
-ഭാഗം 2 നാളെ വൈകിട്ട് 7 മണിക്ക്.
+ഭാഗം 2 നാളെ വൈകിട്ട് 4 മണിക്ക്.
 (സാങ്കൽപ്പിക കഥ)
 
 #malayalamstory #malayalamthriller #mysterystory #avasanabus #keralastories #malayalamreels #crimethriller
