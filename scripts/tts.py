@@ -81,6 +81,96 @@ def gemini_tts(prompt, voice, model, key, fallback=None, min_len=0):
     raise RuntimeError("Gemini TTS failed after retries")
 
 
+TAG_RE = re.compile(r"<[a-z][a-z -]*>")
+
+
+def _find_audio(obj):
+    """Return the longest base64 'data' string anywhere in an API response."""
+    best = ""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if k == "data" and isinstance(v, str) and len(v) > len(best):
+                best = v
+            else:
+                c = _find_audio(v); best = c if len(c) > len(best) else best
+    elif isinstance(obj, list):
+        for v in obj:
+            c = _find_audio(v); best = c if len(c) > len(best) else best
+    return best
+
+
+def _to_pcm(raw):
+    if raw[:4] == b"RIFF":
+        import io
+        with wave.open(io.BytesIO(raw)) as w:
+            if w.getframerate() != RATE or w.getsampwidth() != 2 or w.getnchannels() != 1:
+                raise RuntimeError(f"unexpected wav format {w.getframerate()} Hz")
+            return w.readframes(w.getnframes())
+    return raw
+
+
+def tts_line(text, style, voice, model, key):
+    """One line with its own style, via the Interactions API (Gemini 3.8 TTS: per-line style + inline <tags>)."""
+    url = "https://generativelanguage.googleapis.com/v1beta/interactions"
+    body = {"model": model,
+            "input": [{"type": "user_input", "content": [{"type": "text", "text": text,
+                       "annotations": [{"type": "speech_metadata", "style": style}]}]}],
+            "response_format": {"type": "audio", "mime_type": "audio/l16", "sample_rate": RATE},
+            "generation_config": {"speech_config": [{"voice": voice}]}}
+    last = ""
+    for attempt in range(7):
+        if attempt >= 2:                       # in case the format options are refused: plain WAV default
+            body["response_format"] = {"type": "audio"}
+        r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=300)
+        if r.status_code in (429, 500, 503):
+            wait = 15 * (attempt + 1); print(f"TTS {r.status_code}, retrying in {wait}s", flush=True); time.sleep(wait); continue
+        if r.status_code != 200:
+            last = f"{r.status_code} {r.text[:400]}"; print("TTS error", last, flush=True); time.sleep(3); continue
+        data = _find_audio(r.json())
+        if not data:
+            last = f"no audio in response: {r.text[:300]}"; print(last, flush=True); time.sleep(3); continue
+        pcm = _to_pcm(base64.b64decode(data))
+        if len(pcm) / 2 / RATE < 0.4:
+            last = "audio too short"; continue
+        return pcm
+    raise RuntimeError(f"TTS failed for a line: {last}")
+
+
+DEFAULT_FX = ("highpass=f=70,{pitch}equalizer=f=170:t=q:w=1:g=2.5,equalizer=f=3200:t=q:w=1.2:g=1.8,"
+              "equalizer=f=8000:t=q:w=1:g=-2,acompressor=threshold=-20dB:ratio=3:attack=8:release=160:makeup=2,"
+              "aecho=0.85:0.55:30|55:0.10|0.06,loudnorm=I=-15:TP=-1.5:LRA=9")
+
+
+def polish(pcm, vcfg):
+    """Studio finish on the voice: deeper pitch, warmth, presence, compression, a little room, even loudness."""
+    semis = float(vcfg.get("pitch_semitones", -1.0))
+    chain = vcfg.get("fx") or DEFAULT_FX
+    tries = [chain.replace("{pitch}", f"rubberband=pitch={2 ** (semis / 12):.4f}:formant=preserved," if semis else ""),
+             chain.replace("{pitch}", f"asetrate={int(RATE * 2 ** (semis / 12))},aresample={RATE},atempo={1 / 2 ** (semis / 12):.4f}," if semis else ""),
+             chain.replace("{pitch}", "")]
+    for af in tries:
+        p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "s16le", "-ar", str(RATE), "-ac", "1",
+                            "-i", "pipe:0", "-af", af, "-f", "s16le", "-ar", str(RATE), "-ac", "1", "pipe:1"],
+                           input=pcm, capture_output=True)
+        if p.returncode == 0 and len(p.stdout) > len(pcm) * 0.8:
+            return p.stdout
+        print("voice fx chain failed, trying a simpler one:", p.stderr[:200].decode(errors="ignore"), flush=True)
+    return pcm
+
+
+def per_line_voice(reel, vcfg, key):
+    """Each scene's line voiced on its own with its own style: exact scene timing + real modulation."""
+    model = os.environ.get("GEMINI_TTS_MODEL") or vcfg.get("model", "gemini-3.8-flash-tts")
+    base = (vcfg.get("line_style") or "").strip()
+    out = []
+    for i, s in enumerate(reel["scenes"]):
+        style = "; ".join(x for x in (base, s.get("delivery", "").strip()) if x)
+        pcm = tts_line(s["voiceover"].strip(), style, vcfg["name"], model, key)
+        print(f"line {i}: {len(pcm) / 2 / RATE:.1f}s", flush=True)
+        out.append(pcm)
+    return out
+
+
 AMP_FPS = 30
 
 
@@ -141,22 +231,58 @@ def align_cuts(sil, expect):
     return out[::-1]
 
 
+def per_line_main(reel_dir, cfg, reel, parts):
+    """Join the lines with short breaths of silence; every scene starts exactly when its line starts."""
+    gap = float(cfg["voice"].get("gap", 0.35))
+    pad = lambda x: b"\x00\x00" * int(x * RATE)
+    joined = b"".join(p + pad(float(s.get("gap_after", gap))) for p, s in zip(parts, reel["scenes"]))
+    joined = joined[:len(joined) - int(gap * RATE) * 2]          # no trailing gap after the last line
+    pcm = polish(joined, cfg["voice"])
+    scale = len(pcm) / max(1, len(joined))                       # fx keep the length; guard anyway
+    voice_len = len(pcm) / 2 / RATE
+    t = 0.0; timings = []
+    for p, s in zip(parts, reel["scenes"]):
+        d = (len(p) / 2 / RATE + float(s.get("gap_after", gap))) * scale
+        timings.append({"start": round(LEAD + t, 3), "end": round(LEAD + t + d, 3)}); t += d
+    timings[0]["start"] = 0.0
+    min_total = float(cfg.get("min_seconds", 0) or 0)
+    tail = TAIL
+    if LEAD + voice_len + TAIL + END_CARD < min_total:
+        tail = TAIL + min(6.0, min_total - (LEAD + voice_len + TAIL + END_CARD))
+    timings[-1]["end"] = round(LEAD + voice_len + tail, 3)
+    total = round(LEAD + voice_len + tail + END_CARD, 3)
+    full = pad(LEAD) + pcm + pad(tail + END_CARD)
+    with wave.open(str(reel_dir / "voice.wav"), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE); w.writeframes(full)
+    (reel_dir / "timings.json").write_text(json.dumps(
+        {"total": total, "end_card": END_CARD, "scenes": timings, "amp_fps": AMP_FPS, "amp": envelope(full)}))
+    print(f"voice {voice_len:.1f}s (per line), total {total:.1f}s, {len(parts)} scenes", flush=True)
+
+
 def main():
     reel_dir = Path(sys.argv[1]); dry = "--dry" in sys.argv
     cfg = load_config(); reel = json.loads((reel_dir / "reel.json").read_text(encoding="utf-8"))
     lines = [s["voiceover"].strip() for s in reel["scenes"]]
     chars = [max(1, len(l)) for l in lines]
 
+    v = cfg["voice"]
+    if not dry and v.get("engine") == "interactions":
+        try:
+            return per_line_main(reel_dir, cfg, reel, per_line_voice(reel, v, os.environ["GEMINI_API_KEY"]))
+        except Exception as e:
+            print("per-line TTS failed, falling back to the single-call voice:", e, flush=True)
+            v = dict(v, model=v.get("fallback_model", "gemini-2.5-flash-preview-tts"))
+            cfg = dict(cfg, voice=v)
     if dry:
         voice_len = sum(chars) * 0.085
         pcm = b"\x00\x00" * int(voice_len * RATE)
     else:
-        v = cfg["voice"]
         style = reel.get("voice_style") or v["style"]
         plain = (f"Read this Malayalam story aloud in natural Kerala Malayalam, as an expressive storyteller: {style}. "
                  "Pause about one second between lines; '…' is a dramatic pause.\n\n" + "\n".join(lines))
-        pcm = gemini_tts(build_prompt(reel, style), v["name"], os.environ.get("GEMINI_TTS_MODEL") or v["model"],
+        pcm = gemini_tts(build_prompt(reel, style), v.get("fallback_name", v["name"]), v["model"],
                          os.environ["GEMINI_API_KEY"], fallback=plain, min_len=sum(chars) * 0.05)
+        pcm = polish(pcm, v)
     pad = lambda s: b"\x00\x00" * int(s * RATE)
     raw_path = reel_dir / "voice_raw.wav"
     with wave.open(str(raw_path), "wb") as w:

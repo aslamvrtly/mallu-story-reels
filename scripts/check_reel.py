@@ -75,7 +75,7 @@ def check(d):
             talkers += bool(c.get("talk"))
         if talkers > 1: errs.append(f"scene {i}: only one character can talk per scene")
         if len(s.get("chars", [])) > 3: errs.append(f"scene {i}: max 3 characters")
-        vo = s.get("voiceover", "").strip()
+        vo = re.sub(r"<[a-z][a-z -]*>", "", s.get("voiceover", "")).strip()
         if not vo: errs.append(f"scene {i}: empty voiceover")
         if re.search(r"\d", vo): errs.append(f"scene {i}: write numbers as words in voiceover")
         if not s.get("voiceover_en", "").strip(): errs.append(f"scene {i}: missing voiceover_en")
@@ -85,7 +85,7 @@ def check(d):
         if art and (not art.strip().startswith("<svg") or 'viewBox="0 0 1080 1920"' not in art
                     or re.search(r"<script|<image|href=|<text|<foreignObject", art, re.I)):
             errs.append(f"scene {i}: art must be a plain <svg viewBox=\"0 0 1080 1920\"> without script/image/links/text")
-    chars = sum(max(1, len(s.get("voiceover", "").strip())) for s in sc)
+    chars = sum(max(1, len(re.sub(r"<[a-z][a-z -]*>", "", s.get("voiceover", "")).strip())) for s in sc)
     est = 0.4 + chars * 0.085 + 0.6 + 2.6   # same estimate as tts.py --dry (lead + voice + tail + end card)
     if not 62 <= est <= 80: errs.append(f"estimated length {est:.0f}s (want 62-78 s: every episode must be over 1 minute) - {words} words")
     if not 4 <= len(r.get("hashtags", [])) <= 10: errs.append("use 5-8 hashtags")

@@ -6,9 +6,15 @@
     "fiction_label": "സാങ്കൽപ്പിക കഥ"
   },
   "voice": {
-    "model": "gemini-2.5-flash-preview-tts",
+    "model": "gemini-3.8-flash-tts",
     "name": "Charon",
-    "style": "a gripping Malayalam radio-drama storyteller with strong, natural modulation: low and slow for suspense, near-whispers for eerie moments, faster and tense in action, a sharp lift on every reveal, warm and clear otherwise, different voices for characters; natural Kerala Malayalam; never flat, never robotic, never shouting"
+    "style": "a gripping Malayalam radio-drama storyteller with strong, natural modulation: low and slow for suspense, near-whispers for eerie moments, faster and tense in action, a sharp lift on every reveal, warm and clear otherwise, different voices for characters; natural Kerala Malayalam; never flat, never robotic, never shouting",
+    "engine": "interactions",
+    "fallback_model": "gemini-2.5-flash-preview-tts",
+    "fallback_name": "Charon",
+    "line_style": "Malayalam radio-drama storyteller, natural Kerala accent, expressive and cinematic",
+    "gap": 0.35,
+    "pitch_semitones": -1.0
   },
   "images": {
     "model": "@cf/black-forest-labs/flux-2-klein-4b",
