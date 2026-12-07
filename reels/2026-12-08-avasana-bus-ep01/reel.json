@@ -6,155 +6,256 @@
  "summary_en": "11:40 at night, the last bus climbs the Wayanad ghat in pouring rain. Conductor Babu counts exactly nine passengers, including a hooded man in seat 14 holding a black umbrella. The bus never stops and the door never opens, yet at the top only eight people get off. Seat 14 is empty except for a wet umbrella and a train ticket. The ticket is dated tomorrow — and the passenger name on it is Babu's own.",
  "publish_at": "2026-12-08T19:00:00+05:30",
  "voice_style": "low, calm Malayalam thriller narrator on a rainy night, slow, a dramatic pause before each number and before the final reveal",
- "explain_en": "1) A dark, rainy hairpin bend; a bus's headlights in the mist. 2) Inside the bus, Babu the conductor walks down the aisle, pointing as he counts. 3) A hooded man with a black umbrella stands by seat 14, face in shadow; Babu eyes him. 4) Lightning over the ghat road, camera shakes. 5) At the rainy bus shelter at the top, passengers walk off; Babu counts again, scared. 6) Back inside (hard cut): Babu sweeps his torch beam over seat 14 — a wet umbrella and a ticket lie there. 7) Dip to black, then a close-up: Babu holds the ticket, shocked — it carries his own name. End card: 'To be continued… Part 2 tomorrow'.",
+ "explain_en": "1) Wide shot of the night ghat road in pouring rain: the colourful private bus, windows lit, drives up past the hairpin bend and the street lamp. 2) Inside the bus (side view, seats 10–19): passengers sit in their seats; conductor Babu points along the row and a red number badge pops above each head, 1 to 9 — the hooded man in seat 14 is number 5. Lights and trees race past the windows; the bus sways. 3) Close-up on seat 14 (its number plate lit yellow): the hooded man, face in shadow, black umbrella in hand; the tube light flickers. 4) White lightning flash: the bus speeds past along the ghat road, the screen shakes — it doesn't stop. 5) Hard cut to a close-up of the bus's closed front door in the rain. 6) Lakkidi junction (closed tea shop, bus shelter, street lamp): the bus pulls in with its door open, passengers step out one by one and line up; Babu at the door counts them — badges 1 to 8. 7) Hard cut inside the empty bus: Babu's torch beam lands on seat 14 — a wet umbrella and a ticket lie on it. 8) Close-up of the ticket: 'TRAIN TICKET', DATE 09-12-2026 gets circled in red, then NAME: BABU gets circled. 9) Dip to black, then an extreme close-up of Babu's shocked face, the screen shaking. End card: 'To be continued… Part 2 tomorrow'.",
  "scenes": [
   {
    "loc": "ghat_bend",
-   "camera": "push-in",
+   "shot": "wide",
+   "camera": "slow-push",
    "fx": [
     "rain",
     "fog"
    ],
+   "vehicle": {
+    "type": "bus",
+    "from": -760,
+    "to": 540,
+    "s": 0.9,
+    "heads": 7,
+    "y": 1640
+   },
    "voiceover": "രാത്രി പതിനൊന്നേ നാൽപ്പത്. ചുരം കയറുന്ന അവസാന ബസ്. പുറത്ത് തോരാത്ത മഴ.",
-   "voiceover_en": "Eleven forty at night. The last bus climbing the ghat. Outside, rain that won't stop.",
-   "shot": "wide"
+   "voiceover_en": "Eleven forty at night. The last bus climbing the ghat. Outside, rain that won't stop."
   },
   {
    "loc": "bus_inside",
-   "camera": "slow-push",
+   "shot": "wide",
+   "camera": "static",
+   "seats": {
+    "filled": [
+     10,
+     11,
+     12,
+     13,
+     15,
+     16,
+     17,
+     18
+    ],
+    "cast": {
+     "14": {
+      "id": "rajan",
+      "face": "hidden",
+      "prop": "umbrella"
+     }
+    },
+    "count": true
+   },
    "chars": [
     {
      "id": "babu",
-     "x": 540,
-     "s": 0.95,
+     "x": 1000,
+     "s": 0.9,
      "pose": "point",
      "face": "serious",
      "talk": true,
-     "enter": "right"
+     "flip": true
     }
    ],
    "voiceover": "കണ്ടക്ടർ ബാബു യാത്രക്കാരെ എണ്ണി. ഒന്ന്… രണ്ട്… മൂന്ന്… കൃത്യം ഒമ്പത് പേർ.",
-   "voiceover_en": "Conductor Babu counted the passengers. One… two… three… exactly nine people.",
-   "shot": "medium"
+   "voiceover_en": "Conductor Babu counted the passengers. One… two… three… exactly nine people."
   },
   {
    "loc": "bus_inside",
+   "shot": "close",
+   "focus": "rajan",
    "camera": "push-in",
-   "chars": [
-    {
-     "id": "babu",
-     "x": 300,
-     "s": 0.92,
-     "pose": "cross",
-     "face": "serious",
-     "look_at": "right"
+   "flicker": true,
+   "seats": {
+    "filled": [
+     10,
+     11,
+     12,
+     13,
+     15,
+     16,
+     17,
+     18
+    ],
+    "cast": {
+     "14": {
+      "id": "rajan",
+      "face": "hidden",
+      "prop": "umbrella"
+     }
     },
-    {
-     "id": "rajan",
-     "x": 740,
-     "s": 0.95,
-     "pose": "hold",
-     "face": "hidden",
-     "prop": "umbrella",
-     "flip": true
-    }
-   ],
+    "highlight": 14
+   },
    "voiceover": "പതിനാലാം സീറ്റിൽ ഒരാൾ. മുഖം മറച്ച്, കറുത്ത കുടയും പിടിച്ച്… ഒരക്ഷരം മിണ്ടാതെ.",
-   "voiceover_en": "In seat fourteen, a man. Face covered, holding a black umbrella… without saying a word.",
-   "shot": "wide"
+   "voiceover_en": "In seat fourteen, a man. Face covered, holding a black umbrella… without saying a word."
   },
   {
    "loc": "ghat_bend",
-   "camera": "static",
+   "shot": "wide",
+   "camera": "pan-right",
    "fx": [
     "rain",
     "flash",
-    "shake",
-    "fog"
+    "shake"
    ],
-   "voiceover": "ബസ് ഒരിടത്തും നിർത്തിയില്ല. വാതിൽ ഒരിക്കൽ പോലും തുറന്നില്ല.",
-   "voiceover_en": "The bus didn't stop anywhere. The door didn't open even once.",
-   "transition": "flash"
+   "transition": "flash",
+   "vehicle": {
+    "type": "bus",
+    "from": -900,
+    "to": 1700,
+    "s": 0.9,
+    "heads": 7,
+    "y": 1640
+   },
+   "voiceover": "ബസ് ഒരിടത്തും നിർത്തിയില്ല.",
+   "voiceover_en": "The bus didn't stop anywhere."
   },
   {
-   "loc": "bus_stop",
-   "camera": "pan-right",
+   "loc": "ghat_bend",
+   "shot": "wide",
+   "camera": "push-in",
    "fx": [
     "rain"
    ],
+   "transition": "cut",
+   "insert": {
+    "type": "door"
+   },
+   "voiceover": "വാതിൽ ഒരിക്കൽ പോലും തുറന്നില്ല.",
+   "voiceover_en": "The door didn't open even once."
+  },
+  {
+   "loc": "bus_stop",
+   "shot": "wide",
+   "camera": "static",
+   "fx": [
+    "rain"
+   ],
+   "vehicle": {
+    "type": "bus",
+    "from": -900,
+    "to": 60,
+    "s": 0.9,
+    "door": "open",
+    "stop": true,
+    "heads": 0
+   },
+   "crowd": {
+    "n": 8,
+    "rows": 2,
+    "from": 420,
+    "x0": 560,
+    "x1": 930,
+    "y": 1740,
+    "s": 0.48,
+    "delay": 0.4,
+    "gap": 0.32,
+    "row_gap": 60
+   },
+   "count": true,
    "chars": [
     {
-     "id": "nurse",
-     "x": 300,
-     "s": 0.88,
-     "pose": "walk",
-     "face": "neutral",
-     "exit": "left"
-    },
-    {
-     "id": "shawl_man",
-     "x": 480,
-     "s": 0.9,
-     "pose": "walk",
-     "face": "sly",
-     "exit": "left"
-    },
-    {
      "id": "babu",
-     "x": 780,
-     "s": 0.95,
+     "x": 210,
+     "s": 0.85,
      "pose": "point",
      "face": "scared",
-     "talk": true,
-     "flip": true
+     "talk": true
     }
    ],
    "voiceover": "ലക്കിടിയിൽ എത്തിയപ്പോൾ എല്ലാവരും ഇറങ്ങി. ബാബു വീണ്ടും എണ്ണി… എട്ട്. ഒരാൾ കുറവ്!",
-   "voiceover_en": "When they reached Lakkidi, everyone got off. Babu counted again… eight. One person missing!",
-   "shot": "wide"
+   "voiceover_en": "When they reached Lakkidi, everyone got off. Babu counted again… eight. One person missing!"
   },
   {
    "loc": "bus_inside",
-   "camera": "push-in",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "cut",
+   "flicker": true,
+   "seats": {
+    "items": {
+     "14": [
+      "umbrella",
+      "ticket"
+     ]
+    },
+    "highlight": 14
+   },
    "chars": [
     {
      "id": "babu",
-     "x": 330,
-     "s": 0.95,
+     "x": 880,
+     "s": 0.9,
      "pose": "search",
      "face": "shock",
-     "prop": "torch"
+     "prop": "torch",
+     "flip": true,
+     "aim_at": [
+      486,
+      1250
+     ]
     }
    ],
-   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(700 1640) rotate(-8)\"><path d=\"M-150 0 Q-70 -90 30 -40 L-150 0Z\" fill=\"#15161b\" stroke=\"#000\" stroke-width=\"5\"/><path d=\"M30 -40 L150 20\" stroke=\"#15161b\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M150 20 q22 6 16 28\" stroke=\"#15161b\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-120 -10 q30 -20 60 -12\" stroke=\"#8fb3ff\" stroke-width=\"4\" fill=\"none\" opacity=\".6\"/></g><g transform=\"translate(860 1660) rotate(10)\"><rect x=\"-50\" y=\"-28\" width=\"100\" height=\"56\" fill=\"#f3e3a6\" stroke=\"#6e5a22\" stroke-width=\"4\"/><path d=\"M-36 -10 h56 M-36 6 h40\" stroke=\"#6e5a22\" stroke-width=\"5\"/></g><circle cx=\"770\" cy=\"1640\" r=\"200\" fill=\"#ffe9a8\" opacity=\".08\"/></svg>",
    "voiceover": "പതിനാലാം സീറ്റ് കാലി. അവിടെ നനഞ്ഞ ഒരു കുടയും, ഒരു ട്രെയിൻ ടിക്കറ്റും മാത്രം.",
    "voiceover_en": "Seat fourteen was empty. Only a wet umbrella and a train ticket were left there.",
-   "shot": "wide",
-   "transition": "cut"
+   "focus_xy": [
+    600,
+    1160
+   ]
   },
   {
    "loc": "bus_inside",
+   "shot": "wide",
    "camera": "push-in",
+   "transition": "cut",
+   "insert": {
+    "type": "ticket",
+    "title": "TRAIN TICKET",
+    "rows": [
+     [
+      "DATE",
+      "09-12-2026"
+     ],
+     [
+      "NAME",
+      "BABU"
+     ]
+    ]
+   },
+   "voiceover": "ടിക്കറ്റിലെ തീയതി… നാളെ. യാത്രക്കാരന്റെ പേര്… ബാബു.",
+   "voiceover_en": "The date on the ticket… tomorrow. The passenger's name… Babu."
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "extreme",
+   "camera": "push-in",
+   "transition": "black",
+   "fx": [
+    "shake"
+   ],
+   "flicker": true,
    "chars": [
     {
      "id": "babu",
      "x": 540,
      "s": 0.95,
-     "pose": "read",
-     "face": "shock",
-     "prop": "ticket",
-     "talk": true
+     "pose": "scared",
+     "face": "shock"
     }
    ],
-   "voiceover": "ടിക്കറ്റിലെ തീയതി… നാളെ. യാത്രക്കാരന്റെ പേര്… ബാബു. അവന്റെ സ്വന്തം പേര്!",
-   "voiceover_en": "The date on the ticket… tomorrow. The passenger's name… Babu. His own name!",
-   "shot": "close",
-   "transition": "black"
+   "voiceover": "അവന്റെ സ്വന്തം പേര്!",
+   "voiceover_en": "His own name!"
   }
  ],
  "thumbnail": {
   "text": "9 പേർ കയറി… **8 പേർ** ഇറങ്ങി",
-  "scene": 4
+  "scene": 5,
+  "at": 0.97
  },
  "caption": "9 പേർ കയറി. 8 പേർ മാത്രം ഇറങ്ങി. ബസ് ഒരിടത്തും നിർത്തിയില്ല… 😨\nപതിനാലാം സീറ്റിലെ ആൾ എങ്ങോട്ട് പോയി? നിങ്ങളുടെ ഊഹം കമന്റ് ചെയ്യൂ 👇\nഭാഗം 2 നാളെ വൈകിട്ട് 7 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
  "first_comment": "ടിക്കറ്റിൽ ബാബുവിന്റെ പേര് എങ്ങനെ വന്നു? 🤔",

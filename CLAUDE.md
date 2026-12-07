@@ -18,8 +18,10 @@ Never call any paid AI API from this repo.
    `timezone_offset` in `config.json` (or the day after the latest scheduled episode, so there is never a gap or a clash).
 4. `python3 scripts/check_reel.py reels/<dir>` until it prints OK.
 5. Test-render: `python3 scripts/process_reels.py --dry reels/<dir>` (placeholder backgrounds, silent voice).
-   Look at frames (`ffmpeg -ss <t> -i reels/<dir>/reel.mp4 -frames:v 1 /tmp/f.png`): characters stand on the floor,
-   close shots frame the face, story objects are in frame, poses read clearly. Then delete the outputs (reel.mp4, voice.wav, timings.json,
+   Look at a frame of **every scene** (`ffmpeg -ss <t> -i reels/<dir>/reel.mp4 -frames:v 1 /tmp/f.png`, times in timings.json)
+   and check it against the voiceover line by line: whatever the narrator says (the bus, the seat, the count, the object)
+   must be clearly visible in that scene, nothing important cut off by the frame or hidden behind a character.
+   Fix and re-check until every scene passes. Then delete the outputs (reel.mp4, voice.wav, timings.json,
    mix.wav, thumbnail.png).
 6. `python3 scripts/english.py reels/<dir>` (writes `english.md`, Aslam's English version).
 7. Commit `Add episode: <series> ep<N>`, push to `main`.
@@ -55,7 +57,20 @@ Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, optional `shot`, `tran
   Closer shots blur the background (depth of field). Make sure story objects in `art` are inside the framed area.
 - `transition` into this scene: `fade` (default), `cut` (hard cut — for shocks), `flash` (white flash — lightning, memory),
   `black` (dip to black — before the final reveal of the episode).
-- `loc`: a key from the series' `locations`. Each location has an AI-painted background (made once, then reused).
+- `loc`: a key from the series' `locations`. A location is either an AI-painted background (made once, then reused) or a
+  **code-drawn set** (`"set": "ghat_road" | "bus_stop" | "bus_inside"` in series.json). Anything the story depends on —
+  the bus, its seats, the door, a ticket — must come from a set, `vehicle`, `seats`, `crowd` or `insert`, never from
+  the AI picture (AI images can't be trusted to show a specific object).
+- `vehicle` (sets `ghat_road`, `bus_stop`): `{"type":"bus","from":-760,"to":540,"s":0.9,"y":1640,"door":"closed|open","stop":true,"heads":7}`
+  drives the bus from x `from` to `to` (its centre) during the scene; `stop` eases it to a halt; `heads` = lit passenger silhouettes.
+- `seats` (set `bus_inside`, seats numbered 10–19 left to right): `{"filled":[10,11,…], "cast":{"14":{"id":"rajan","face":"hidden","prop":"umbrella"}},
+  "items":{"14":["umbrella","ticket"]}, "highlight":14, "count":true}` — generic passengers in `filled`, story characters in `cast`,
+  objects left on a seat in `items`, `highlight` lights that seat's number plate, `count` pops numbered badges over every seated person in order.
+- `crowd`: `{"n":8,"rows":2,"from":420,"x0":560,"x1":930,"y":1740,"s":0.48}` generic people walk out from x `from` (e.g. the bus door) to a line-up;
+  with `"count": true` on the scene they get numbered badges.
+- `insert`: a full-frame close-up of a story object over the dimmed scene: `{"type":"ticket","title":"TRAIN TICKET","rows":[["DATE","09-12-2026"],["NAME","BABU"]]}`
+  (each row gets circled in red one after another) or `{"type":"door"}` (the bus's closed door in the rain). No characters in an insert scene.
+- `focus_xy`: `[x, y]` point to frame for medium/close shots when the subject is an object (e.g. a seat), `flicker: true` makes the bus tube light flicker.
 - `camera` (gentle move on top of the shot): `slow-push` (default), `push-in`, `pull-out`, `pan-left`, `pan-right`, `tilt-up`, `tilt-down`, `orbit`, `static`.
 - `fx` (optional, else the location's default): `rain` (with splashes and near-camera drops), `fog`, `fireflies`, `dust`, `flash` (lightning), `shake`, `police` (red/blue lights), `norays` (turns off the soft light shafts every scene has).
 - `mood` (optional, else the location's): `night`, `rain`, `dusk`, `day`, `indoor`, `dark` — colour-grades background + characters.
@@ -66,9 +81,9 @@ Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, optional `shot`, `tran
 **Characters** — only from the series `cast` (their look is fixed there so they look the same in every episode):
 `{"id": "babu", "x": 540, "s": 0.95, "pose": "point", "face": "scared", "talk": true, "flip": false, "prop": "ticket", "enter": "left", "exit": "right", "look_at": "right"}`
 - `x` 80–1000 (feet), `s` scale (1 ≈ 620 px tall; 0.85–1.0 normal), `flip` faces left, max 3 characters per scene.
-- `pose`: `idle`, `hold`, `point`, `think`, `scared`, `gesture`, `shrug`, `hips`, `cross`, `phone`, `wave`, `walk`, `run`, `search`, `read`, `kneel`.
+- `pose`: `sit` (only via `seats`), `idle`, `hold`, `point`, `think`, `scared`, `gesture`, `shrug`, `hips`, `cross`, `phone`, `wave`, `walk`, `run`, `search`, `read`, `kneel`.
 - `face`: `neutral`, `serious`, `smirk`, `sly`, `scared`, `shock`, `angry`, `sad`, `happy`, `hidden` (face in shadow: for a mystery person).
-- `prop` (right hand): `lantern` (warm glow lights the scene), `torch` (light beam; `aim` = beam angle in degrees, + is down), `phone` (screen glow), `letter`, `ticket`, `umbrella`, `bag`, `file`, `photo`, `key`, `cup`.
+- `prop` (right hand): `lantern` (warm glow lights the scene), `torch` (light beam; `aim_at`: `[x, y]` point it hits, or `aim` = angle in degrees), `phone` (screen glow), `letter`, `ticket`, `umbrella`, `bag`, `file`, `photo`, `key`, `cup`.
 - `talk: true` lip-syncs that character to the voice (use when the line is their words/thoughts); one per scene.
 - `enter` / `exit`: walk in from / out to `left` or `right` during the scene.
 

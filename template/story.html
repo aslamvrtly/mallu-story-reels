@@ -63,6 +63,7 @@ body{font-family:Anek,"Noto Color Emoji",sans-serif;color:#fff;position:relative
 <div id="sub"></div>
 <div id="end"><div class="a"></div><div class="line"></div><div class="b"></div><div class="c"></div></div>
 <div id="tui"><div class="shade"></div><div class="pill"></div><div class="series"></div><div class="t"></div><div class="h"></div></div>
+<script src="sets.js"></script>
 <script>
 // window.REEL = {reel, series, bgs, timings, total, amp, amp_fps, end_card, brand} is injected by render.py
 const R=window.REEL, reel=R.reel, SER=R.series||{}, CAST=SER.cast||{}, LOCS=SER.locations||{}, BGS=R.bgs||{};
@@ -98,7 +99,7 @@ function placeholderBg(mood,id){
     for(let i=0;i<9;i++){const x=i*140-40+rnd(i)*60, h=700+rnd(i,2)*500; s+=`<path d="M${x} 1500 Q${x+10} ${1500-h/2} ${x+25} ${1500-h}" stroke="#05070c" stroke-width="16" fill="none"/>`+
       [0,1,2,3,4].map(k=>`<path d="M${x+25} ${1500-h} q${(k-2)*70} ${-30+Math.abs(k-2)*40} ${(k-2)*140} ${40+Math.abs(k-2)*50}" stroke="#05070c" stroke-width="22" fill="none" stroke-linecap="round"/>`).join('');}
     s+=`<path d="M0 1480 Q540 1440 1080 1490 V1920 H0Z" fill="#0a0d14"/><path d="M380 1920 L520 1480 L560 1480 L700 1920Z" fill="#1b2230" opacity=".8"/>`;}
-  return s+`<text x="540" y="1840" text-anchor="middle" font-size="26" fill="rgba(255,255,255,.35)" font-family="sans-serif">placeholder background</text></svg>`;
+  return s+`</svg>`;
 }
 
 /* ---------- characters: round head, stick limbs (feet at 0,0, ~620 px tall at s=1) ---------- */
@@ -109,7 +110,7 @@ const POSE={
  idle:{l:[8,4],r:[8,4]}, hold:{l:[8,4],r:[14,8]}, point:{l:[8,4],r:[92,0]}, think:{l:[12,-80],r:[60,-175]},
  scared:{l:[130,20],r:[130,20]}, gesture:{l:[8,4],r:[34,78]}, shrug:{l:[48,112],r:[48,112]}, hips:{l:[36,-58],r:[36,-58]},
  cross:{l:[12,-98],r:[12,-104]}, phone:{l:[8,4],r:[140,75]}, wave:{l:[8,4],r:[120,160]}, walk:{l:[0,0],r:[0,0]}, run:{l:[0,0],r:[0,0]},
- search:{l:[8,4],r:[40,70]}, kneel:{l:[20,40],r:[30,60]}, read:{l:[12,-90],r:[35,-120]}
+ search:{l:[8,4],r:[40,70]}, sit:{l:[16,-52],r:[16,-52]}, kneel:{l:[20,40],r:[30,60]}, read:{l:[12,-90],r:[35,-120]}
 };
 const FACE={
  neutral:{bl:[-6,0],br:[6,0],m:'flat'}, smirk:{bl:[10,-4],br:[-8,2],m:'smirk'}, scared:{bl:[-18,6],br:[18,6],m:'o',eye:1.15},
@@ -185,7 +186,9 @@ let UID=0;
 function charSvg(c){
   const id=++UID, look=Object.assign({},CAST[c.id]&&CAST[c.id].look||{}, c.look||{}), skin=SKIN[+look.skin||0];
   const H=hairSvg(look,skin), B=bodySvg(look,skin), face=FACE[c.face]||FACE.neutral;
-  const legs=`<g class="c-leg" data-side="-1"><path d="M-24 -206 L-28 -14" stroke="${INK}" stroke-width="12" stroke-linecap="round"/><ellipse cx="-40" cy="-10" rx="26" ry="11" fill="#2a2420"/></g>`+
+  const SIT=c.pose==='sit';
+  const legs=SIT?`<g class="c-leg" data-side="-1"><path d="M-24 -56 L-40 -12" stroke="${INK}" stroke-width="12" stroke-linecap="round" transform="translate(0 0)"/><ellipse cx="-50" cy="-10" rx="26" ry="11" fill="#2a2420"/></g><g class="c-leg" data-side="1"><path d="M24 -56 L40 -12" stroke="${INK}" stroke-width="12" stroke-linecap="round"/><ellipse cx="50" cy="-10" rx="26" ry="11" fill="#2a2420"/></g>`:
+  `<g class="c-leg" data-side="-1"><path d="M-24 -206 L-28 -14" stroke="${INK}" stroke-width="12" stroke-linecap="round"/><ellipse cx="-40" cy="-10" rx="26" ry="11" fill="#2a2420"/></g>`+
              `<g class="c-leg" data-side="1"><path d="M24 -206 L28 -14" stroke="${INK}" stroke-width="12" stroke-linecap="round"/><ellipse cx="40" cy="-10" rx="26" ry="11" fill="#2a2420"/></g>`;
   const arm=side=>`<g class="c-arm" data-side="${side}"><path class="c-up" d="" stroke="${INK}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>`+
      `<g class="c-hand"><circle r="14" fill="${skin}" stroke="${INK}" stroke-width="4"/>${side>0&&c.prop?`<g class="c-prop" transform="scale(${['lantern','umbrella','bag'].includes(c.prop)?1:1.8})">${propSvg(c.prop)}</g>`:''}</g></g>`;
@@ -197,8 +200,8 @@ function charSvg(c){
    <radialGradient id="pg2${id}"><stop offset="0" stop-color="#bfe3ff" stop-opacity=".45"/><stop offset="1" stop-color="#bfe3ff" stop-opacity="0"/></radialGradient>
    <linearGradient id="tb${id}"><stop offset="0" stop-color="#fff6cf" stop-opacity=".7"/><stop offset="1" stop-color="#fff6cf" stop-opacity="0"/></linearGradient></defs>
    <radialGradient id="hs${id}" cx=".34" cy=".3" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset=".8" stop-color="#000" stop-opacity=".18"/><stop offset="1" stop-color="#000" stop-opacity=".42"/></radialGradient><linearGradient id="bs${id}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".34"/></linearGradient><filter id="sb${id}" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="9"/></filter><ellipse cx="0" cy="-4" rx="110" ry="20" fill="rgba(0,0,0,.6)" filter="url(#sb${id})"/>
-   <g class="c-body">
-    ${legs}${B.lower}${B.torso}<path d="M-62 -400 Q-70 -310 -60 -256 H60 Q70 -310 62 -400 Q30 -410 0 -410 Q-30 -410 -62 -400Z" fill="url(#bs${id})"/>${B.extra}${arm(-1)}
+   ${SIT?legs:''}<g class="c-body">
+    ${SIT?'':legs}${B.lower}${B.torso}<path d="M-62 -400 Q-70 -310 -60 -256 H60 Q70 -310 62 -400 Q30 -410 0 -410 Q-30 -410 -62 -400Z" fill="url(#bs${id})"/>${B.extra}${arm(-1)}
     <g class="c-head">
      ${H.back}<rect x="-16" y="-420" width="32" height="26" fill="${skin}"/>
      <circle cx="0" cy="-500" r="102" fill="${skin}" stroke="${INK}" stroke-width="5"/><circle cx="0" cy="-500" r="100" fill="url(#hs${id})"/>
@@ -237,21 +240,43 @@ function armPts(side,a1,a2){ // side: -1 left, 1 right (screen)
 const scenes=reel.scenes.map((s,i)=>{
   const loc=LOCS[s.loc]||{}; const mood=s.mood||loc.mood||'night'; const M=MOOD[mood]||MOOD.night;
   const el=document.createElement('div'); el.className='scene';
-  const img=BGS[s.loc]; const ground=s.ground_y||loc.ground_y||1660;
-  el.innerHTML=`<div class="bg" style="filter:${M.bg}">${img?`<img src="${img}">`:placeholderBg(mood,i)}</div>
+  const SET=loc.set&&window.SETS[loc.set]; const K=window.STORYKIT;
+  const img=BGS[s.loc]; const ground=s.ground_y||(SET&&SET.ground)||loc.ground_y||1660;
+  const seats=s.seats||{}; const veh=s.vehicle?Object.assign({y:(SET&&SET.road)||ground,s:1,door:'closed'},s.vehicle):null;
+  const setSvg=SET?SET.draw(mood,{highlight:seats.highlight}):'';
+  let items='';
+  Object.entries(seats.items||{}).forEach(([n,list])=>{const x=K.SEAT_X(+n-10);
+    if(list.includes('umbrella')) items+=`<g transform="translate(${x} 1262) rotate(-8) scale(1.6)"><path d="M-58 0 Q-20 -46 30 -18 Z" fill="#23262f" stroke="#8fb3ff" stroke-width="3"/><path d="M30 -18 L70 10" stroke="#15161b" stroke-width="7" stroke-linecap="round"/><path d="M-40 -6 q14 -12 30 -8" stroke="#8fb3ff" stroke-width="3" fill="none" opacity=".7"/><circle cx="-10" cy="6" r="5" fill="#8fb3ff" opacity=".5"/><circle cx="18" cy="10" r="4" fill="#8fb3ff" opacity=".5"/></g>`;
+    if(list.includes('ticket')) items+=`<g transform="translate(${x+22} 1236) rotate(12) scale(1.7)"><rect x="-26" y="-14" width="52" height="28" fill="#f3e3a6" stroke="#6e5a22" stroke-width="3"/><path d="M-18 -4 h30 M-18 5 h22" stroke="#6e5a22" stroke-width="3"/></g>`;});
+  el.innerHTML=`<div class="bg" style="filter:${M.bg}">${SET?'':(img?`<img src="${img}">`:placeholderBg(mood,i))}</div>
     <div class="grade" style="background:${M.tint}"></div><div class="tone" style="background:${M.tone};opacity:.55"></div>
-    <div class="layer"><svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">${s.art?s.art.replace(/^<svg[^>]*>|<\/svg>\s*$/g,''):''}<g class="chars"></g></svg></div>
+    <div class="layer"><svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">${K.DEFS}<g class="world"><g class="setback" style="filter:${SET?M.bg:'none'}">${setSvg}<g class="veh">${veh?K.vehicleSvg(veh):''}</g>${items}</g><g class="extras"></g>${SET&&SET.inside?`<g class="seatfront" style="filter:${M.bg}"><rect x="0" y="1262" width="1080" height="62" fill="#264a8c" stroke="#15141a" stroke-width="5"/>${[0,1,2,3,4,5,6,7,8,9].map(k=>`<path d="M${K.SEAT_X(k)-46} 1262 v62" stroke="#15141a" stroke-width="4" opacity=".6"/>`).join("")}</g>`:""}${s.art?s.art.replace(/^<svg[^>]*>|<\/svg>\s*$/g,''):''}<g class="chars"></g><g class="counts"></g></g>${s.insert?`<rect class="insdim" width="1080" height="1920" fill="#000" opacity="0"/><g class="insert">${K.insertSvg(s.insert)}</g>`:''}</svg></div>
     <div class="fx"></div><div class="rays"></div>`;
   $('#stage').appendChild(el);
-  const g=el.querySelector('.chars');
-  const chars=(s.chars||[]).map(c=>{
-    const w=document.createElementNS('http://www.w3.org/2000/svg','g'); w.innerHTML=charSvg(c); g.appendChild(w);
+  const g=el.querySelector('.chars'), gx=el.querySelector('.extras');
+  const list=(s.chars||[]).map(c=>Object.assign({},c));
+  Object.entries(seats.cast||{}).forEach(([n,v])=>{const o=typeof v==='string'?{id:v}:v; list.push(Object.assign({x:K.SEAT_X(+n-10),y:K.SEAT_FLOOR,s:K.SEAT_S,pose:'sit',seat:+n},o,{pose:'sit'}));});
+  const extrasList=[];
+  (seats.filled||[]).forEach(n=>extrasList.push({id:'_x'+n,look:K.extraLook(n+i*0),x:K.SEAT_X(n-10),y:K.SEAT_FLOOR,s:K.SEAT_S,pose:'sit',face:'neutral',seat:n,extra:1}));
+  if(s.crowd){const C=s.crowd, n=C.n||6, rows=C.rows||1, per=Math.ceil(n/rows); for(let k=0;k<n;k++){const row=Math.floor(k/per), col=k%per, cnt=Math.min(per,n-row*per);
+    const tx=(C.x0??420)+((C.x1??1000)-(C.x0??420))*(cnt>1?col/(cnt-1):0)+(row%2?((C.x1??1000)-(C.x0??420))/(per*2):0);
+    extrasList.push({id:'_c'+k,look:K.extraLook(100+k),x:tx,y:(C.y||ground)-(rows-1-row)*(C.row_gap??70),s:C.s||0.6,pose:'idle',face:k%3?'neutral':'sad',extra:1,
+      _from:C.from??null,_delay:(C.delay??0.3)+k*(C.gap??0.4),flip:(C.from??0)>tx});}}
+  const mk=(c,parent)=>{
+    const w=document.createElementNS('http://www.w3.org/2000/svg','g'); w.innerHTML=charSvg(c); parent.appendChild(w);
     w.style.filter=M.ch+` drop-shadow(-3px -2px 3px ${M.rim}50) drop-shadow(0 0 18px ${M.rim}26)`;
     const ch=w.querySelector('.char');
     return {c,w,y:c.y||ground,s:c.s||1,body:ch.querySelector('.c-body'),head:ch.querySelector('.c-head'),arms:[...ch.querySelectorAll('.c-arm')],legs:[...ch.querySelectorAll('.c-leg')],
       mouth:ch.querySelector('.m-shape'),m:(FACE[c.face]||FACE.neutral).m,lids:ch.querySelector('.c-lids'),pupils:ch.querySelector('.c-pupils'),
       glow:ch.querySelector('.c-glow'),beam:ch.querySelector('.c-beam'),id:+ch.dataset.id};
-  });
+  };
+  extrasList.sort((a,b)=>a.y-b.y); const chars=list.map(c=>mk(c,c.pose==='sit'?gx:g)); const extras=extrasList.map(c=>mk(c,gx));
+  // count badges: seated people (by seat number) or the crowd
+  const counted=(s.count||seats.count)?(s.crowd?[...extras].sort((a,b)=>a.c.x-b.c.x):[...extras,...chars.filter(c=>c.c.seat)].sort((a,b)=>(a.c.seat||0)-(b.c.seat||0))):[];
+  const gc=el.querySelector('.counts');
+  counted.forEach((ch,k)=>{const hy=ch.y+(ch.c.pose==='sit'?-462:-612)*ch.s-46; const b=document.createElementNS('http://www.w3.org/2000/svg','g');
+    b.innerHTML=`<circle cx="${ch.c.x}" cy="${ch.y-(ch.c.pose==='sit'?350:500)*ch.s}" r="${120*ch.s}" fill="#ffd33d" opacity=".22" style="mix-blend-mode:screen"/><circle cx="${ch.c.x}" cy="${hy}" r="34" fill="${brand.color||'#e0242b'}" stroke="#fff" stroke-width="5"/><text x="${ch.c.x}" y="${hy+14}" text-anchor="middle" font-size="40" font-weight="800" fill="#fff" font-family="Anek,sans-serif">${k+1}</text>`;
+    b.setAttribute('opacity',0); gc.appendChild(b); ch.badge=b;});
   // fx
   const fx=el.querySelector('.fx'); const F=new Set(s.fx||loc.fx||[]);
   const parts={};
@@ -268,8 +293,12 @@ const scenes=reel.scenes.map((s,i)=>{
     sv.innerHTML=Array.from({length:26},()=>'<ellipse rx="14" ry="4" fill="none" stroke="rgba(210,230,255,.55)" stroke-width="2"/>').join('')+'<path class="near" stroke="rgba(230,240,255,.28)" stroke-width="9" stroke-linecap="round" fill="none" style="filter:blur(3px)"/>';
     fx.appendChild(sv);parts.splash=[...sv.querySelectorAll('ellipse')];parts.near=sv.querySelector('.near');parts.ground=ground;}
   if(F.has('police')){const d=document.createElement('div');d.className='police';fx.appendChild(d);parts.police=d;}
-  const sc={s,el,mood,F,parts,bg:el.querySelector('.bg'),layer:el.querySelector('.layer'),chars,bgFilter:M.bg,shotName:autoShot(s,i)};
-  sc.focus=focusOf(sc); return sc;
+  const sc={s,el,mood,F,parts,bg:el.querySelector('.bg'),layer:el.querySelector('.layer'),chars,extras,counted,SET,veh,bgFilter:M.bg,shotName:autoShot(s,i),
+    world:el.querySelector('.world'),setback:el.querySelector('.setback'),gx,vehEl:el.querySelector('.veh .bus'),insert:el.querySelector('.insert'),insdim:el.querySelector('.insdim')};
+  if(sc.shotName!=='wide'&&SET&&!s.focus_xy){const bl=`blur(${sc.shotName==='medium'?2.5:5}px)`; sc.setback.style.filter=M.bg+' '+bl; gx.style.filter=bl;}
+  sc.focus=s.focus_xy?{x:s.focus_xy[0],y:s.focus_xy[1]}:focusOf(sc);
+  if(s.focus&&sc.shotName!=='wide'){const f=chars.find(c=>c.c.id===s.focus&&c.c.pose==='sit'); if(f){g.appendChild(f.w);}}
+  return sc;
 });
 
 /* ---------- film grain (generated once) ---------- */
@@ -295,8 +324,8 @@ function subtitles(t){
 const SHOTZ={wide:1.0,medium:1.45,close:2.05,extreme:2.7};
 function autoShot(s,i){ if(s.shot) return s.shot; const n=(s.chars||[]).length; if(!n) return 'wide';
   if(n===1) return i%2? 'close':'medium'; return (s.chars.some(c=>c.talk)&&i%3===2)?'medium':'wide'; }
-function focusOf(sc){ const cs=sc.chars; if(!cs.length) return null; const f=cs.find(c=>c.c.talk)||cs.find(c=>c.c.id===sc.s.focus)||cs[0];
-  return {x:f.c.x??540, y:f.y-(sc.s.shot==='close'||sc.shotName==='close'||sc.shotName==='extreme'?500:360)*f.s}; }
+function focusOf(sc){ const cs=sc.chars.filter(c=>!sc.s.focus||c.c.id===sc.s.focus).length?sc.chars.filter(c=>!sc.s.focus||c.c.id===sc.s.focus):sc.chars; if(!cs.length) return null; const f=cs.find(c=>c.c.talk)||cs.find(c=>c.c.id===sc.s.focus)||cs[0];
+  const sit=f.c.pose==='sit', cl=(sc.shotName==='close'||sc.shotName==='extreme'); return {x:f.c.x??540, y:f.y-(cl?(sit?350:500):(sit?250:360))*f.s}; }
 function P_rays(sc,lt){const P=sc.parts; if(!P.rays) return false; P.rays.forEach((r,k)=>r.setAttribute('opacity',.35+.35*Math.sin(lt*.9+k*1.7)));
   P.rayBox.style.transform=`rotate(${Math.sin(lt*.25)*2.5}deg)`; return true;}
 const CAM={'push-in':p=>({s:1.02+0.16*p,x:0,y:0}),'pull-out':p=>({s:1.18-0.16*p,x:0,y:0}),'pan-left':p=>({s:1.12,x:60-120*p,y:0}),
@@ -306,16 +335,17 @@ function animChar(ch,lt,t,talking,sc){
   const c=ch.c, pose=POSE[c.pose]||POSE.idle, a=talking?ampAt(t):0;
   // walking in / out
   let x=c.x??540, moving=false, dir=c.flip?-1:1;
+  if(c._from!=null){const q=(lt-c._delay)/1.5; ch.w.setAttribute('opacity',q<=0?0:1); const p=easeOut(q); x=c._from+(x-c._from)*p; moving=q>0&&q<1; dir=x>c._from?1:-1;}
   if(c.enter){const from=c.enter==='left'?-220:1300, p=easeOut(lt/1.8); x=from+(x-from)*p; moving=lt<1.6; dir=c.enter==='left'?1:-1;}
   if(c.exit){const dur=sc.dur, st=Math.max(0.6,dur-1.9), p=easeIO((lt-st)/1.9), to=c.exit==='left'?-260:1340; if(lt>st){x=x+(to-x)*p; moving=true; dir=c.exit==='left'?-1:1;}}
   const walking=moving||c.pose==='walk'||c.pose==='run', sp=c.pose==='run'?13:8.5;
-  const flip=(c.enter||c.exit)?(moving?dir:(c.flip?-1:1)):(c.flip?-1:1);
+  const flip=(c.enter||c.exit||c._from!=null)?(moving?dir:(c.flip?-1:1)):(c.flip?-1:1); ch.x=x; ch.flipv=flip;
   ch.w.setAttribute('transform',`translate(${x} ${ch.y}) scale(${ch.s*flip} ${ch.s})`);
   const bob=walking?-Math.abs(Math.sin(lt*sp))*12:-(Math.sin(lt*2.2+ch.id)*3+a*4);
   const shiver=c.face==='scared'?Math.sin(lt*40)*2:0;
-  ch.body.setAttribute('transform',`translate(${shiver} ${bob})`);
+  const sitY=c.pose==='sit'?150:0; ch.body.setAttribute('transform',`translate(${shiver} ${bob+sitY})`);
   ch.head.setAttribute('transform',`rotate(${Math.sin(lt*1.4+ch.id)*2.5+a*3+(c.tilt||0)} 0 -400)`);
-  ch.legs.forEach(l=>{const sd=+l.dataset.side; l.setAttribute('transform',walking?`rotate(${Math.sin(lt*sp)*22*sd} ${sd*24} -206)`:'');});
+  if(c.pose!=='sit') ch.legs.forEach(l=>{const sd=+l.dataset.side; l.setAttribute('transform',walking?`rotate(${Math.sin(lt*sp)*22*sd} ${sd*24} -206)`:'');});
   ch.arms.forEach(arm=>{const sd=+arm.dataset.side; let [a1,a2]=sd<0?pose.l:pose.r;
     if(walking&&!(sd>0&&c.prop)){a1=Math.sin(lt*sp)*26*-sd; a2=10;}
     if(c.pose==='wave'&&sd>0) a2+=Math.sin(lt*9)*20;
@@ -325,10 +355,11 @@ function animChar(ch,lt,t,talking,sc){
     const P=armPts(sd,a1,a2);
     arm.querySelector('.c-up').setAttribute('d',`M${P.sx} ${P.sy} L${P.ex} ${P.ey} L${P.hx} ${P.hy}`);
     arm.querySelector('.c-hand').setAttribute('transform',`translate(${P.hx} ${P.hy})`);
-    if(sd>0){ch.hand={x:P.hx,y:P.hy+bob};}
+    if(sd>0){ch.hand={x:P.hx,y:P.hy+bob+sitY};}
   });
   if(ch.glow&&ch.hand){ch.glow.setAttribute('cx',ch.hand.x);ch.glow.setAttribute('cy',ch.hand.y+40);ch.glow.setAttribute('opacity',.8+0.2*Math.sin(lt*13)*Math.sin(lt*7));}
-  if(ch.beam&&ch.hand){ch.beam.setAttribute('transform',`translate(${ch.hand.x} ${ch.hand.y}) rotate(${(c.aim??18)+Math.sin(lt*1.3)*8})`);}
+  if(ch.beam&&ch.hand){let ang=c.aim??18; if(c.aim_at){const lx=(c.aim_at[0]-x)/(ch.s*flip), ly=(c.aim_at[1]-ch.y)/ch.s; ang=Math.atan2(ly-ch.hand.y,lx-ch.hand.x)*180/Math.PI;}
+    ch.beam.setAttribute('transform',`translate(${ch.hand.x} ${ch.hand.y}) rotate(${ang+Math.sin(lt*1.3)*4})`);}
   const open=talking?a:(ch.m==='O'?0:0);
   const d=mouthPath(ch.m,open); ch.mouth.setAttribute('d',d); ch.mouth.setAttribute('fill',(open>0.12||ch.m==='o'||ch.m==='O')?'#5a1a22':'none');
   const blink=((lt+ch.id*1.7)%3.4)<0.13; ch.lids.setAttribute('opacity',blink?1:0);
@@ -359,6 +390,24 @@ window.renderAt=function(t){
       let d='';for(let k=0;k<7;k++){const y=((rnd(k,11)*2300+lt*3600)%2300)-200, x=rnd(k,12)*1080-y*.12; d+=`M${x.toFixed(0)} ${y.toFixed(0)} l-14 120`;} sc.parts.near.setAttribute('d',d);}
     const talkIdx=sc.chars.findIndex(c=>c.c.talk);
     sc.chars.forEach((ch,k)=>animChar(ch,lt,t,k===talkIdx&&t<end-0.1,sc));
+    sc.extras.forEach(ch=>animChar(ch,lt,t,false,sc));
+    if(sc.counted.length){const n=sc.counted.length, a0=sc.s.crowd?0.45:0.12, a1=sc.s.crowd?0.82:0.8;
+      sc.counted.forEach((ch,k)=>{const tk=sc.dur*(a0+(a1-a0)*(n>1?k/(n-1):0)); const q=clamp((lt-tk)/0.25); ch.badge.setAttribute('opacity',q);
+        const k2=0.6+0.4*easeOut(q), cx=ch.c.x, cy=ch.y-400*ch.s; ch.badge.setAttribute('transform',`translate(${cx} ${cy}) scale(${k2}) translate(${-cx} ${-cy})`);});}
+    if(sc.veh&&sc.vehEl){const v=sc.veh, q=clamp(lt/Math.max(1,sc.dur)), p=v.stop?easeOut(q):(v.ease==='in'?q*q:q);
+      const vx=v.from+(v.to-v.from)*p, bounce=Math.sin(lt*14)*(v.from!==v.to?2:0.6);
+      sc.vehEl.setAttribute('transform',`translate(${vx} ${v.y+bounce}) scale(${v.s*(v.dir||1)} ${v.s})`);
+      sc.vehEl.querySelectorAll('.wheel').forEach(w=>w.setAttribute('transform',`rotate(${(vx-v.from)/68*57.3})`));
+      sc.vehEl.querySelectorAll('.led').forEach((l,k)=>l.setAttribute('opacity',((Math.floor(lt*6)+k)%3)?1:.35));}
+    if(sc.SET&&sc.SET.inside){sc.world.setAttribute('transform',`rotate(${Math.sin(lt*1.6)*0.45} 540 1400) translate(0 ${Math.sin(lt*11)*1.4})`);
+      const o=sc.el.querySelector('.outside'); if(o){o.querySelector('.lights').setAttribute('transform',`translate(${-((lt*620)%360)} 0)`);
+        o.querySelector('.trees').setAttribute('transform',`translate(${-((lt*1300)%260)} 0)`); o.querySelector('.far').setAttribute('transform',`translate(${-((lt*90)%300)} 0)`);
+        o.querySelector('.streaks').setAttribute('transform',`translate(${Math.sin(lt*2)*6} ${(lt*30)%40})`);}
+      sc.el.querySelectorAll('.strap').forEach((st,k)=>st.setAttribute('transform',`rotate(${Math.sin(lt*1.6+k*.3)*6} ${60+k*120} 486)`));
+      const tl=sc.el.querySelector('.tubelight'); if(tl) tl.setAttribute('opacity',(sc.s.flicker&&((lt*7)%5<0.4))?0.35:1);}
+    if(sc.insert){const q=easeOut(lt/0.7); sc.insert.setAttribute('transform',`translate(540 ${900+(1-q)*900}) rotate(${-4+ (1-q)*-10}) scale(${1.02+0.05*clamp(lt/sc.dur)})`); sc.insdim.setAttribute('opacity',0.55*q);
+      const rows=[...sc.insert.querySelectorAll('.ring')], hl=sc.s.insert.circle||rows.map((_,k)=>k);
+      rows.forEach((rg,k)=>{const idx=hl.indexOf(k); if(idx<0) return; const tk=sc.dur*(0.3+0.45*(hl.length>1?idx/(hl.length-1):0)); rg.setAttribute('stroke-dashoffset',1400*(1-clamp((lt-tk)/0.6)));});}
     const P=sc.parts;
     if(P.fog) P.fog.forEach((f,k)=>{f.style.left=(-500+((lt*(22+k*9)+k*300)%700))+'px';f.style.opacity=.55+0.2*Math.sin(lt*.6+k);});
     if(P.rain){let d1='',d2='';for(let k=0;k<150;k++){const big=k%3===0;const x0=rnd(k)*1300-110, y=((rnd(k,3)*2100+lt*(big?2600:2000))%2100)-100, x=x0-(y*0.12);
@@ -382,7 +431,7 @@ window.renderAt=function(t){
 window.renderThumb=function(){
   document.body.classList.add('thumb');
   const th=reel.thumbnail||{}; const si=th.scene||0; const sc=scenes[si];
-  const at=T[si].start+Math.min(1.8,(T[si].end-T[si].start)*0.6); window.renderAt(at);
+  const at=T[si].start+(th.at!=null?(T[si].end-T[si].start)*th.at:Math.min(1.8,(T[si].end-T[si].start)*0.6)); window.renderAt(at);
   scenes.forEach((x,k)=>x.el.style.opacity=k===si?1:0);
   $('#bars').style.opacity=0;
   $('#tui .pill').textContent=`ഭാഗം ${EP}`;

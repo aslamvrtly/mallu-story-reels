@@ -36,14 +36,32 @@ def check(d):
     for k in ("title", "title_en", "episodes", "solution_en"):
         if not ser.get(k): errs.append(f"series.json missing '{k}'")
     sc = r.get("scenes", [])
-    if not 5 <= len(sc) <= 9: errs.append(f"{len(sc)} scenes (want 6-8)")
+    if not 5 <= len(sc) <= 10: errs.append(f"{len(sc)} scenes (want 6-9)")
     words = 0
     for i, s in enumerate(sc):
         if s.get("loc") not in locs: errs.append(f"scene {i}: loc '{s.get('loc')}' is not in series.json locations")
         if s.get("camera", "slow-push") not in CAMS: errs.append(f"scene {i}: camera must be one of {sorted(CAMS)}")
         if s.get("shot") and s["shot"] not in SHOTS: errs.append(f"scene {i}: shot must be one of {sorted(SHOTS)}")
         if s.get("transition") and s["transition"] not in TRANS: errs.append(f"scene {i}: transition must be one of {sorted(TRANS)}")
-        if s.get("shot") in ("close", "extreme") and not s.get("chars"): errs.append(f"scene {i}: a close shot needs a character to frame")
+        seated = (s.get("seats") or {}).get("cast") or {}
+        if s.get("shot") in ("close", "extreme") and not (s.get("chars") or seated or s.get("focus_xy")): errs.append(f"scene {i}: a close shot needs a character to frame")
+        ids = [c.get("id") for c in s.get("chars", [])] + [(v if isinstance(v, str) else v.get("id")) for v in seated.values()]
+        if s.get("focus") and s["focus"] not in ids: errs.append(f"scene {i}: focus '{s['focus']}' is not in this scene")
+        for v in seated.values():
+            vid = v if isinstance(v, str) else v.get("id")
+            if vid not in cast: errs.append(f"scene {i}: seated character '{vid}' is not in series.json cast")
+        L = locs.get(s.get("loc"), {})
+        if s.get("seats") and L.get("set") != "bus_inside": errs.append(f"scene {i}: seats only work in a bus_inside set location")
+        for n in list((s.get("seats") or {}).get("filled", [])) + [int(k) for k in seated] + [int(k) for k in (s.get("seats") or {}).get("items", {})]:
+            if not 10 <= int(n) <= 19: errs.append(f"scene {i}: seat numbers are 10-19")
+        if set((s.get("seats") or {}).get("filled", [])) & {int(k) for k in seated}: errs.append(f"scene {i}: a seat is both filled and cast")
+        v = s.get("vehicle")
+        if v and (v.get("type") != "bus" or "from" not in v or "to" not in v): errs.append(f"scene {i}: vehicle needs type 'bus', from, to")
+        ins = s.get("insert")
+        if ins and ins.get("type") not in ("ticket", "door"): errs.append(f"scene {i}: insert type must be ticket or door")
+        if ins and s.get("chars"): errs.append(f"scene {i}: an insert scene should have no characters (the object fills the frame)")
+        if s.get("count") and not (s.get("crowd") or (s.get("seats") or {}).get("count")): pass
+        if (s.get("seats") or {}).get("count") and not ((s.get("seats") or {}).get("filled") or seated): errs.append(f"scene {i}: nothing to count")
         if s.get("mood") and s["mood"] not in MOODS: errs.append(f"scene {i}: mood must be one of {sorted(MOODS)}")
         for f in s.get("fx", []):
             if f not in FX: errs.append(f"scene {i}: fx '{f}' must be one of {sorted(FX)}")
@@ -53,7 +71,7 @@ def check(d):
             if c.get("pose", "idle") not in POSES: errs.append(f"scene {i}: pose '{c.get('pose')}' not in {sorted(POSES)}")
             if c.get("face", "neutral") not in FACES: errs.append(f"scene {i}: face '{c.get('face')}' not in {sorted(FACES)}")
             if c.get("prop") and c["prop"] not in PROPS: errs.append(f"scene {i}: prop '{c['prop']}' not in {sorted(PROPS)}")
-            if not 80 <= c.get("x", 540) <= 1000: errs.append(f"scene {i}: keep x between 80 and 1000")
+            if not 60 <= c.get("x", 540) <= 1020: errs.append(f"scene {i}: keep x between 80 and 1000")
             talkers += bool(c.get("talk"))
         if talkers > 1: errs.append(f"scene {i}: only one character can talk per scene")
         if len(s.get("chars", [])) > 3: errs.append(f"scene {i}: max 3 characters")

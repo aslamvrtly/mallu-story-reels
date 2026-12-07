@@ -55,7 +55,7 @@ def main():
     sdir = ROOT / "series" / reel["series"]
     series = json.loads((sdir / "series.json").read_text(encoding="utf-8"))
     acc, token = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
-    needed = sorted({s["loc"] for s in reel["scenes"]})
+    needed = sorted({s["loc"] for s in reel["scenes"] if not series["locations"].get(s["loc"], {}).get("set")})
     (sdir / "bg").mkdir(exist_ok=True)
     for loc in needed:
         out = sdir / "bg" / f"{loc}.jpg"

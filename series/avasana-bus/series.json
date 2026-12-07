@@ -22,35 +22,228 @@
   "Ep10: the umbrella handle hides the pen drive"
  ],
  "cast": {
-  "babu": {"name": "ബാബു", "name_en": "Babu", "role_en": "bus conductor, 45, honest, nervous", "look": {"skin": 1, "hair": "short", "hair_color": "#1c1410", "mustache": true, "shirt": "#d9cfae", "pants": "#3b3b44", "bag": true}},
-  "suku": {"name": "സുകു", "name_en": "Suku", "role_en": "bus driver, 50, quiet", "look": {"skin": 2, "hair": "bald", "beard": true, "shirt": "#3e6fa8", "pants": "#2d2f3a"}},
-  "meera": {"name": "മീര", "name_en": "SI Meera", "role_en": "police sub-inspector, 32, sharp and calm", "look": {"skin": 1, "hair": "bun", "hair_color": "#120c08", "outfit": "police", "pants": "#7c6a40", "cap": "police", "bindi": true}},
-  "shawl_man": {"name": "ഷാൾ ധരിച്ച വൃദ്ധൻ", "name_en": "Old man in the grey shawl", "role_en": "passenger; secretly Kunjumon, the manager's driver", "look": {"skin": 2, "hair": "white", "beard": true, "glasses": true, "outfit": "shawl", "shawl": "#7d7f85", "shirt": "#efeadd", "lower": "lungi"}},
-  "rajan": {"name": "രാജൻ", "name_en": "Rajan", "role_en": "bank cashier, 38, the missing passenger", "look": {"skin": 1, "hair": "side", "glasses": true, "shirt": "#f2f2f2", "pants": "#2b2b33", "cap": "hood", "hood_color": "#23262e"}},
-  "nurse": {"name": "നഴ്സ്", "name_en": "Nurse (passenger)", "role_en": "passenger going home after night duty", "look": {"skin": 1, "hair": "long", "outfit": "saree", "saree": "#3f7fb5", "blouse": "#2a5880", "border": "#e8e8e8"}},
-  "varghese": {"name": "വർഗീസ്", "name_en": "Varghese", "role_en": "bank manager, 55, smooth", "look": {"skin": 0, "hair": "side", "hair_color": "#3a3a3a", "mustache": true, "shirt": "#ffffff", "pants": "#1f2a44", "glasses": true}},
-  "sheela": {"name": "ഷീല", "name_en": "Sheela", "role_en": "Rajan's wife", "look": {"skin": 1, "hair": "long", "outfit": "saree", "saree": "#7a3b8f", "blouse": "#4d2160", "border": "#e6c34a", "bindi": true}}
+  "babu": {
+   "name": "ബാബു",
+   "name_en": "Babu",
+   "role_en": "bus conductor, 45, honest, nervous",
+   "look": {
+    "skin": 1,
+    "hair": "short",
+    "hair_color": "#1c1410",
+    "mustache": true,
+    "shirt": "#d9cfae",
+    "pants": "#3b3b44",
+    "bag": true
+   }
+  },
+  "suku": {
+   "name": "സുകു",
+   "name_en": "Suku",
+   "role_en": "bus driver, 50, quiet",
+   "look": {
+    "skin": 2,
+    "hair": "bald",
+    "beard": true,
+    "shirt": "#3e6fa8",
+    "pants": "#2d2f3a"
+   }
+  },
+  "meera": {
+   "name": "മീര",
+   "name_en": "SI Meera",
+   "role_en": "police sub-inspector, 32, sharp and calm",
+   "look": {
+    "skin": 1,
+    "hair": "bun",
+    "hair_color": "#120c08",
+    "outfit": "police",
+    "pants": "#7c6a40",
+    "cap": "police",
+    "bindi": true
+   }
+  },
+  "shawl_man": {
+   "name": "ഷാൾ ധരിച്ച വൃദ്ധൻ",
+   "name_en": "Old man in the grey shawl",
+   "role_en": "passenger; secretly Kunjumon, the manager's driver",
+   "look": {
+    "skin": 2,
+    "hair": "white",
+    "beard": true,
+    "glasses": true,
+    "outfit": "shawl",
+    "shawl": "#7d7f85",
+    "shirt": "#efeadd",
+    "lower": "lungi"
+   }
+  },
+  "rajan": {
+   "name": "രാജൻ",
+   "name_en": "Rajan",
+   "role_en": "bank cashier, 38, the missing passenger",
+   "look": {
+    "skin": 1,
+    "hair": "side",
+    "glasses": true,
+    "shirt": "#f2f2f2",
+    "pants": "#2b2b33",
+    "cap": "hood",
+    "hood_color": "#23262e"
+   }
+  },
+  "nurse": {
+   "name": "നഴ്സ്",
+   "name_en": "Nurse (passenger)",
+   "role_en": "passenger going home after night duty",
+   "look": {
+    "skin": 1,
+    "hair": "long",
+    "outfit": "saree",
+    "saree": "#3f7fb5",
+    "blouse": "#2a5880",
+    "border": "#e8e8e8"
+   }
+  },
+  "varghese": {
+   "name": "വർഗീസ്",
+   "name_en": "Varghese",
+   "role_en": "bank manager, 55, smooth",
+   "look": {
+    "skin": 0,
+    "hair": "side",
+    "hair_color": "#3a3a3a",
+    "mustache": true,
+    "shirt": "#ffffff",
+    "pants": "#1f2a44",
+    "glasses": true
+   }
+  },
+  "sheela": {
+   "name": "ഷീല",
+   "name_en": "Sheela",
+   "role_en": "Rajan's wife",
+   "look": {
+    "skin": 1,
+    "hair": "long",
+    "outfit": "saree",
+    "saree": "#7a3b8f",
+    "blouse": "#4d2160",
+    "border": "#e6c34a",
+    "bindi": true
+   }
+  }
  },
  "locations": {
-  "ghat_bend": {"prompt": "a sharp hairpin bend on a narrow mountain ghat road in Wayanad Kerala at night in heavy rain, wet glossy asphalt reflecting a single orange sodium street lamp, white and black striped guard stones, dense misty rainforest, an old colourful Kerala private bus with bright headlights coming round the bend far away", "mood": "rain", "fx": ["rain", "fog"], "ground_y": 1680},
-  "bus_inside": {"prompt": "interior of an old Kerala private bus at night, view straight down the empty central aisle, rows of worn blue rexine seats on both sides, steel grab rails, dim yellow tube lights, raindrops streaming on dark windows, wooden floor", "mood": "night", "fx": ["dust"], "ground_y": 1700},
-  "bus_stop": {"prompt": "a small roadside concrete bus shelter at a mountain-top junction in Kerala at night in rain, a closed tea shop with wooden shutters, one sodium street lamp, wet road, mist, tall trees", "mood": "rain", "fx": ["rain", "fog"], "ground_y": 1690},
-  "police_station": {"prompt": "inside a small rural Kerala police station at night, old wooden desk with files and a landline phone, steel cupboard, ceiling fan, one tube light, notice board, rain on the window", "mood": "indoor", "fx": [], "ground_y": 1700},
-  "toll_house": {"prompt": "an abandoned old stone toll house beside a forest mountain road at early dawn, broken wooden door, moss, wet ground, thick fog, cold blue light", "mood": "dusk", "fx": ["fog"], "ground_y": 1690},
-  "bank": {"prompt": "inside a small co-operative bank branch in a Kerala town in the evening, wooden counters with glass, ledger books, a heavy steel safe, tube lights, ceiling fan, empty", "mood": "indoor", "fx": [], "ground_y": 1700},
-  "rajan_house": {"prompt": "front verandah of a modest tiled-roof Kerala house at night, red oxide floor, wooden pillars, a single bulb, potted plants, rain falling beyond", "mood": "night", "fx": ["rain"], "ground_y": 1700},
-  "cctv_room": {"prompt": "a dark small control room with several old CCTV monitors showing a rainy mountain road, glowing screens, cables, a chair", "mood": "dark", "fx": [], "ground_y": 1700}
+  "ghat_bend": {
+   "set": "ghat_road",
+   "mood": "rain",
+   "fx": [
+    "rain",
+    "fog"
+   ],
+   "note": "code-drawn: night ghat road with hairpin bend, palms, street lamp; vehicles drive on it"
+  },
+  "bus_inside": {
+   "set": "bus_inside",
+   "mood": "night",
+   "fx": [
+    "dust"
+   ],
+   "note": "code-drawn: inside the bus, seats 10-19, moving lights outside the windows"
+  },
+  "bus_stop": {
+   "set": "bus_stop",
+   "mood": "rain",
+   "fx": [
+    "rain"
+   ],
+   "note": "code-drawn: Lakkidi junction, closed tea shop, bus shelter, street lamp"
+  },
+  "police_station": {
+   "prompt": "inside a small rural Kerala police station at night, old wooden desk with files and a landline phone, steel cupboard, ceiling fan, one tube light, notice board, rain on the window",
+   "mood": "indoor",
+   "fx": [],
+   "ground_y": 1700
+  },
+  "toll_house": {
+   "prompt": "an abandoned old stone toll house beside a forest mountain road at early dawn, broken wooden door, moss, wet ground, thick fog, cold blue light",
+   "mood": "dusk",
+   "fx": [
+    "fog"
+   ],
+   "ground_y": 1690
+  },
+  "bank": {
+   "prompt": "inside a small co-operative bank branch in a Kerala town in the evening, wooden counters with glass, ledger books, a heavy steel safe, tube lights, ceiling fan, empty",
+   "mood": "indoor",
+   "fx": [],
+   "ground_y": 1700
+  },
+  "rajan_house": {
+   "prompt": "front verandah of a modest tiled-roof Kerala house at night, red oxide floor, wooden pillars, a single bulb, potted plants, rain falling beyond",
+   "mood": "night",
+   "fx": [
+    "rain"
+   ],
+   "ground_y": 1700
+  },
+  "cctv_room": {
+   "prompt": "a dark small control room with several old CCTV monitors showing a rainy mountain road, glowing screens, cables, a chair",
+   "mood": "dark",
+   "fx": [],
+   "ground_y": 1700
+  }
  },
  "episodes": [
-  {"n": 1, "outline_en": "11:40 pm, last bus up the ghat in rain. Conductor Babu counts nine passengers; a hooded man sits in seat 14 with a black umbrella. The bus never stops, the door never opens. At the top (Lakkidi) only eight get off. Seat 14 is empty: a wet umbrella and a train ticket.", "cliffhanger_en": "The ticket is for tomorrow — and the passenger name on it is Babu's own."},
-  {"n": 2, "outline_en": "Babu and driver Suku report to SI Meera at midnight. Suku insists the door never opened. Meera finds fresh scratch marks on the emergency window latch.", "cliffhanger_en": "Highway CCTV: at bend 6 the bus shows nine heads; at bend 7 — ten."},
-  {"n": 3, "outline_en": "Meera lists the passengers from the ticket machine. The nurse saw nothing. The old man in the grey shawl calmly says the man 'got down at bend 9'.", "cliffhanger_en": "Nobody gets down at bend 9 — there is only the abandoned toll house."},
-  {"n": 4, "outline_en": "Dawn at the toll house: wet footprints, a torn hood, an empty bank cash bag from a Kalpetta co-operative bank.", "cliffhanger_en": "The bank says its cashier Rajan vanished yesterday — with forty lakh rupees."},
-  {"n": 5, "outline_en": "Meera visits Rajan's wife Sheela. She is sure Rajan is no thief. Last night he called: 'If anyone asks, I was never on that bus.'", "cliffhanger_en": "The call came at 11:52 pm — from Babu's phone number."},
-  {"n": 6, "outline_en": "Babu swears his phone was in the cabin all night. Meera checks the shawl man's address — it does not exist.", "cliffhanger_en": "Bank CCTV from yesterday: the same 'old man' — without the white beard — talking to the manager."},
-  {"n": 7, "outline_en": "Manager Varghese is smooth and helpful. But the cash count shows the forty lakh never left the bank; the deposits were stolen for months.", "cliffhanger_en": "Babu gets a message: 'Bend 9. Tonight. 11:40.'"},
-  {"n": 8, "outline_en": "Meera sets a quiet trap at bend 9 in the rain. The last bus arrives exactly at 11:40.", "cliffhanger_en": "The bus is empty — except for someone sitting in seat 14."},
-  {"n": 9, "outline_en": "It is Rajan, alive. He found the fraud; Varghese's driver Kunjumon followed him in disguise. His cousin Suku, the driver, helped him slip out at bend 9.", "cliffhanger_en": "Headlights: Kunjumon's car blocks the road."},
-  {"n": 10, "outline_en": "Meera's team stops Kunjumon. The proof was with Babu all along — a pen drive hidden in the umbrella handle. Varghese is arrested. The train ticket was Rajan's way to keep the only witness, Babu, safe.", "cliffhanger_en": "The End. Tease the next story."}
+  {
+   "n": 1,
+   "outline_en": "11:40 pm, last bus up the ghat in rain. Conductor Babu counts nine passengers; a hooded man sits in seat 14 with a black umbrella. The bus never stops, the door never opens. At the top (Lakkidi) only eight get off. Seat 14 is empty: a wet umbrella and a train ticket.",
+   "cliffhanger_en": "The ticket is for tomorrow — and the passenger name on it is Babu's own."
+  },
+  {
+   "n": 2,
+   "outline_en": "Babu and driver Suku report to SI Meera at midnight. Suku insists the door never opened. Meera finds fresh scratch marks on the emergency window latch.",
+   "cliffhanger_en": "Highway CCTV: at bend 6 the bus shows nine heads; at bend 7 — ten."
+  },
+  {
+   "n": 3,
+   "outline_en": "Meera lists the passengers from the ticket machine. The nurse saw nothing. The old man in the grey shawl calmly says the man 'got down at bend 9'.",
+   "cliffhanger_en": "Nobody gets down at bend 9 — there is only the abandoned toll house."
+  },
+  {
+   "n": 4,
+   "outline_en": "Dawn at the toll house: wet footprints, a torn hood, an empty bank cash bag from a Kalpetta co-operative bank.",
+   "cliffhanger_en": "The bank says its cashier Rajan vanished yesterday — with forty lakh rupees."
+  },
+  {
+   "n": 5,
+   "outline_en": "Meera visits Rajan's wife Sheela. She is sure Rajan is no thief. Last night he called: 'If anyone asks, I was never on that bus.'",
+   "cliffhanger_en": "The call came at 11:52 pm — from Babu's phone number."
+  },
+  {
+   "n": 6,
+   "outline_en": "Babu swears his phone was in the cabin all night. Meera checks the shawl man's address — it does not exist.",
+   "cliffhanger_en": "Bank CCTV from yesterday: the same 'old man' — without the white beard — talking to the manager."
+  },
+  {
+   "n": 7,
+   "outline_en": "Manager Varghese is smooth and helpful. But the cash count shows the forty lakh never left the bank; the deposits were stolen for months.",
+   "cliffhanger_en": "Babu gets a message: 'Bend 9. Tonight. 11:40.'"
+  },
+  {
+   "n": 8,
+   "outline_en": "Meera sets a quiet trap at bend 9 in the rain. The last bus arrives exactly at 11:40.",
+   "cliffhanger_en": "The bus is empty — except for someone sitting in seat 14."
+  },
+  {
+   "n": 9,
+   "outline_en": "It is Rajan, alive. He found the fraud; Varghese's driver Kunjumon followed him in disguise. His cousin Suku, the driver, helped him slip out at bend 9.",
+   "cliffhanger_en": "Headlights: Kunjumon's car blocks the road."
+  },
+  {
+   "n": 10,
+   "outline_en": "Meera's team stops Kunjumon. The proof was with Babu all along — a pen drive hidden in the umbrella handle. Varghese is arrested. The train ticket was Rajan's way to keep the only witness, Babu, safe.",
+   "cliffhanger_en": "The End. Tease the next story."
+  }
  ]
 }
