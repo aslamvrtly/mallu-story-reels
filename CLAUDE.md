@@ -17,8 +17,8 @@ Never call any paid AI API from this repo.
    needs it, but keep the solution and all earlier clues consistent. Publish date = tomorrow at `post_time` +
    `timezone_offset` in `config.json` (or the day after the latest scheduled episode, so there is never a gap or a clash).
 4. `python3 scripts/check_reel.py reels/<dir>` until it prints OK.
-5. Test-render: `python3 scripts/process_reels.py --dry reels/<dir>` (placeholder backgrounds, silent voice).
-   Look at a frame of **every scene** (`ffmpeg -ss <t> -i reels/<dir>/reel.mp4 -frames:v 1 /tmp/f.png`, times in timings.json)
+5. Test: `python3 scripts/tts.py reels/<dir> --dry` then `python3 scripts/stills.py reels/<dir>` (stills of every scene at 35% and
+   90%, in /tmp/sc<N>_<pct>.png; a full dry render takes ~25 min, so use stills). Look at **every scene**
    and check it against the voiceover line by line: whatever the narrator says (the bus, the seat, the count, the object)
    must be clearly visible in that scene, nothing important cut off by the frame or hidden behind a character.
    Fix and re-check until every scene passes. Then delete the outputs (reel.mp4, voice.wav, timings.json,
