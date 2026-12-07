@@ -1,0 +1,104 @@
+# Malayalam story-series page: how to make the daily episode
+
+This repo runs Aslam's Malayalam Instagram page of **episodic thriller / crime-mystery stories**.
+One story ("series") runs for `episodes_per_series` (10) daily episodes of 45–60 s; every episode ends on a cliffhanger,
+then the next story starts. Claude writes one episode a day as `reels/<YYYY-MM-DD>-<series>-epNN/reel.json` and pushes it.
+GitHub Actions then makes the backgrounds (Cloudflare Workers AI, free daily quota), the Gemini voiceover, renders the
+cartoon video from `template/story.html` and schedules it on Aslam's studio API (studio.youknowwhy.co, posting only).
+Never call any paid AI API from this repo.
+
+## Daily steps
+1. `git pull`. Find the active series: `series/*/series.json` with `"status": "active"`.
+   Read its `series.json` (cast, locations, episode outlines, secret solution) and **all** its earlier episodes in `reels/`.
+2. Next episode number = last episode + 1. If the last episode was the final one (or there is no active series),
+   set the old series to `"status": "done"` and **create a new series** first (see "New series" below).
+3. Write the episode `reels/<publish date>-<slug>-epNN/reel.json` (format below), following that episode's outline and
+   ending exactly on its `cliffhanger_en`. You may improve the outline of future episodes in `series.json` if the story
+   needs it, but keep the solution and all earlier clues consistent. Publish date = tomorrow at `post_time` +
+   `timezone_offset` in `config.json` (or the day after the latest scheduled episode, so there is never a gap or a clash).
+4. `python3 scripts/check_reel.py reels/<dir>` until it prints OK.
+5. Test-render: `python3 scripts/process_reels.py --dry reels/<dir>` (placeholder backgrounds, silent voice).
+   Look at frames (`ffmpeg -ss <t> -i reels/<dir>/reel.mp4 -frames:v 1 /tmp/f.png`): characters stand on the floor,
+   nobody covers the subtitles' faces, poses read clearly. Then delete the outputs (reel.mp4, voice.wav, timings.json,
+   mix.wav, thumbnail.png).
+6. `python3 scripts/english.py reels/<dir>` (writes `english.md`, Aslam's English version).
+7. Commit `Add episode: <series> ep<N>`, push to `main`.
+
+## Writing rules (every episode)
+- **Natural spoken Kerala Malayalam**, the way a good storyteller talks: short sentences, simple words, suspense.
+  Not bookish, not Manglish. English words only where Malayalis really say them (bus, ticket, CCTV, phone).
+- Length: **70–100 words, 6–8 scenes** (the voice reads ~1.6 words/s, plus pauses → 45–60 s). Numbers as words in `voiceover`.
+- **Hook in the first 3 seconds.** Episode 1: a strange, specific situation. Episodes 2+: scene 0 is a one-line recap
+  ("കഴിഞ്ഞ ഭാഗത്തിൽ…" — max ~12 words) that ends in the open question, then straight into new events.
+- One new clue or turn per episode; the last scene lands the cliffhanger as a short, punchy reveal with "…" pauses.
+- The mystery must be **fair**: clues shown earlier must add up to the solution in `solution_en`. Never reveal the
+  solution before the final episode. Final episode: solve it clearly, then tease the next story.
+- Story length/plot: about 10 episodes, 4–8 characters, 5–8 locations reused across episodes.
+
+## Safety rules (Instagram/Meta + Indian law), no exceptions
+- Always **original fiction**; the screen shows "സാങ്കൽപ്പിക കഥ" automatically and the caption ends with "(സാങ്കൽപ്പിക കഥ)".
+- No real people, real criminal cases, real victims, real companies, brands, political parties, religions or castes.
+  Real place names only as neutral settings (a town, a ghat road), never accused of anything.
+- No gore, blood, weapons in use, killing on screen, suicide, self-harm, sexual content, drugs, or step-by-step crime
+  methods. Danger is implied (a shadow, a scream off-screen, a missing person), never shown.
+- Police and officials shown respectfully; crime is never glamorised; criminals are caught or face consequences.
+- No content that mocks a community, region, gender or disability. Record the check in `compliance`.
+
+## Scenes
+Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, optional `chars`, `fx`, `mood`, `ground_y`, `art`.
+- `loc`: a key from the series' `locations`. Each location has an AI-painted background (made once, then reused).
+- `camera`: `slow-push` (default), `push-in`, `pull-out`, `pan-left`, `pan-right`, `tilt-up`, `tilt-down`, `static`.
+- `fx` (optional, else the location's default): `rain`, `fog`, `fireflies`, `dust`, `flash` (lightning), `shake`, `police` (red/blue lights).
+- `mood` (optional, else the location's): `night`, `rain`, `dusk`, `day`, `indoor`, `dark` — colour-grades background + characters.
+- `ground_y` (optional): where feet stand (default from the location, ~1680). Close-up: `ground_y` 1880 + character `s` 1.25.
+- `art` (optional): small story objects as `<svg viewBox="0 0 1080 1920" …>` (an umbrella on the floor, a ticket, a car's headlights).
+  Flat, dark, simple; no `<text>`, `<image>`, scripts or links. Keep the area y 1460–1650 clear (subtitles).
+
+**Characters** — only from the series `cast` (their look is fixed there so they look the same in every episode):
+`{"id": "babu", "x": 540, "s": 0.95, "pose": "point", "face": "scared", "talk": true, "flip": false, "prop": "ticket", "enter": "left", "exit": "right", "look_at": "right"}`
+- `x` 80–1000 (feet), `s` scale (1 ≈ 620 px tall; 0.85–1.0 normal), `flip` faces left, max 3 characters per scene.
+- `pose`: `idle`, `hold`, `point`, `think`, `scared`, `gesture`, `shrug`, `hips`, `cross`, `phone`, `wave`, `walk`, `run`, `search`, `read`, `kneel`.
+- `face`: `neutral`, `serious`, `smirk`, `sly`, `scared`, `shock`, `angry`, `sad`, `happy`, `hidden` (face in shadow: for a mystery person).
+- `prop` (right hand): `lantern`, `torch`, `phone`, `letter`, `ticket`, `umbrella`, `bag`, `file`, `photo`, `key`, `cup`.
+- `talk: true` lip-syncs that character to the voice (use when the line is their words/thoughts); one per scene.
+- `enter` / `exit`: walk in from / out to `left` or `right` during the scene.
+
+## New series
+Write `series/<slug>/series.json` (copy the shape of `series/avasana-bus/series.json`):
+`slug, status:"active", title (Malayalam, 2–3 words, intriguing), title_en, genre, episodes_total, started, logline_en,
+look (setting/atmosphere words for the image prompts), solution_en (SECRET, the full answer), clues_en (one per episode),
+cast {id: {name, name_en, role_en, look}}, locations {id: {prompt, mood, fx, ground_y}}, episodes [{n, outline_en, cliffhanger_en}]`.
+- Pick a fresh premise (don't reuse settings/twists from earlier series in `series/`). Kerala settings work best:
+  ghat roads, backwaters, tea estates, old tharavadu houses, railway crossings, fishing harbours, small-town police stations.
+- Character `look` keys: `skin` 0–3, `hair` (`short|side|long|bun|curly|bald|white`), `hair_color`, `mustache`, `beard`, `glasses`, `bindi`,
+  `outfit` (`shirt|police|shawl|saree`), `shirt`, `pants`, `lower` (`lungi|saree`), `lungi`, `saree`, `blouse`, `border`, `shawl`,
+  `cap` (`police|cap|hood|towel`), `cap_color`, `hood_color`, `bag`. Give every character a clearly different silhouette and colour.
+- Location `prompt`: an English description of an **empty** place (no people), eye-level, with free floor in the lower third so
+  characters can stand there. The style words are added automatically from `config.json`. Each location costs a little of the
+  free Cloudflare quota once, so reuse locations and keep it to ≤ 8 per series.
+
+## reel.json format
+```json
+{
+  "series": "avasana-bus", "episode": 1,
+  "title": "അവസാന ബസ് | ഭാഗം 1: പതിനാലാം സീറ്റ്",
+  "title_en": "Seat 14",
+  "summary_en": "4–6 simple English sentences: what happens in this episode and the cliffhanger.",
+  "publish_at": "2026-12-08T19:00:00+05:30",
+  "voice_style": "how the narrator should sound in this episode",
+  "explain_en": "Scene-by-scene description of what is on screen, for Aslam.",
+  "scenes": [ {"loc": "ghat_bend", "camera": "push-in", "fx": ["rain"], "voiceover": "…", "voiceover_en": "…"} ],
+  "thumbnail": {"text": "2–6 punchy Malayalam words with **highlight**", "scene": 0},
+  "caption": "2–3 Malayalam lines: tease, a question for comments, 'ഭാഗം N നാളെ…', then (സാങ്കൽപ്പിക കഥ)",
+  "first_comment": "optional question",
+  "hashtags": ["#malayalamstory", "#<seriesname>", "…5–8 total"],
+  "compliance": {"checked": true, "notes": "why this is safe under the rules above"}
+}
+```
+- Cover: the chosen scene with "ഭാഗം N", the series title and `thumbnail.text` (**words** in yellow). Pick the most intriguing scene.
+- The episode badge, fiction label, letterbox bars, film grain, suspense music bed, whooshes and the "തുടരും… / ഭാഗം N നാളെ"
+  end card (or "അവസാനിച്ചു" on the last episode) are all added automatically.
+- Reference: `reels/2026-12-08-avasana-bus-ep01/reel.json`.
+- To redo a background: delete `series/<slug>/bg/<loc>.jpg` (or edit the location's prompt and delete it) and re-run the episode.
+- To replace an already scheduled episode: delete its `status.json`, add `"replace_post_ids": ["<old post id>"]` and
+  `"ref_suffix": "v2"`, then push.

@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "name": "കഥ രാത്രി",
+    "handle": "",
+    "color": "#e0242b",
+    "fiction_label": "സാങ്കൽപ്പിക കഥ"
+  },
+  "voice": {
+    "model": "gemini-2.5-flash-preview-tts",
+    "name": "Charon",
+    "style": "a gripping Malayalam thriller storyteller, low and calm voice, natural Kerala Malayalam, slow and suspenseful, short dramatic pauses before every reveal, never robotic, never shouting"
+  },
+  "images": {
+    "model": "@cf/black-forest-labs/flux-2-klein-4b",
+    "fallback_model": "@cf/black-forest-labs/flux-1-schnell",
+    "width": 768,
+    "height": 1344,
+    "style": "stylized 3D animated film still, cinematic moody lighting, soft volumetric light, rich detail, Kerala India setting, wide establishing shot, eye-level camera, clear empty floor area in the lower third, no people, no characters, no animals, no text, no letters, no signboard writing, no logos, no watermark, vertical 9:16 composition"
+  },
+  "post_time": "19:00",
+  "timezone_offset": "+05:30",
+  "accounts": [],
+  "episodes_per_series": 10
+}
