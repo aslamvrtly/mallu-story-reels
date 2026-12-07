@@ -48,23 +48,36 @@ def build_prompt(reel, style):
     )
 
 
-def gemini_tts(prompt, voice, model, key):
+def gemini_tts(prompt, voice, model, key, fallback=None, min_len=0):
+    """Gemini sometimes answers with no audio (finishReason OTHER) or drops lines: retry, and use the plainer
+    fallback prompt for the last attempts."""
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    body = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "responseModalities": ["AUDIO"],
-            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}},
-        },
-    }
-    for attempt in range(6):
-        r = requests.post(url, params={"key": key}, json=body, timeout=180)
+    for attempt in range(8):
+        text = prompt if (attempt < 5 or not fallback) else fallback
+        body = {
+            "contents": [{"parts": [{"text": text}]}],
+            "generationConfig": {
+                "responseModalities": ["AUDIO"],
+                "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}},
+            },
+        }
+        r = requests.post(url, params={"key": key}, json=body, timeout=300)
         if r.status_code in (429, 500, 503):
             wait = 20 * (attempt + 1)
-            print(f"Gemini TTS {r.status_code}, retrying in {wait}s"); time.sleep(wait); continue
+            print(f"Gemini TTS {r.status_code}, retrying in {wait}s", flush=True); time.sleep(wait); continue
         r.raise_for_status()
-        part = r.json()["candidates"][0]["content"]["parts"][0]
-        return base64.b64decode(part["inlineData"]["data"])
+        cand = (r.json().get("candidates") or [{}])[0]
+        try:
+            pcm = base64.b64decode(cand["content"]["parts"][0]["inlineData"]["data"])
+        except (KeyError, IndexError, TypeError):
+            print(f"Gemini TTS gave no audio (finishReason={cand.get('finishReason')}), retrying", flush=True)
+            time.sleep(5); continue
+        secs = len(pcm) / 2 / RATE
+        if secs < min_len:
+            print(f"Gemini TTS audio only {secs:.1f}s (expected at least {min_len:.0f}s: lines skipped?), retrying", flush=True)
+            continue
+        print(f"Gemini TTS ok on attempt {attempt + 1} ({'director prompt' if text is prompt else 'plain prompt'}), {secs:.1f}s", flush=True)
+        return pcm
     raise RuntimeError("Gemini TTS failed after retries")
 
 
@@ -139,9 +152,11 @@ def main():
         pcm = b"\x00\x00" * int(voice_len * RATE)
     else:
         v = cfg["voice"]
-        pcm = gemini_tts(build_prompt(reel, reel.get("voice_style") or v["style"]),
-                         v["name"], os.environ.get("GEMINI_TTS_MODEL") or v["model"],
-                         os.environ["GEMINI_API_KEY"])
+        style = reel.get("voice_style") or v["style"]
+        plain = (f"Read this Malayalam story aloud in natural Kerala Malayalam, as an expressive storyteller: {style}. "
+                 "Pause about one second between lines; '…' is a dramatic pause.\n\n" + "\n".join(lines))
+        pcm = gemini_tts(build_prompt(reel, style), v["name"], os.environ.get("GEMINI_TTS_MODEL") or v["model"],
+                         os.environ["GEMINI_API_KEY"], fallback=plain, min_len=sum(chars) * 0.05)
     pad = lambda s: b"\x00\x00" * int(s * RATE)
     raw_path = reel_dir / "voice_raw.wav"
     with wave.open(str(raw_path), "wb") as w:
@@ -158,6 +173,8 @@ def main():
     if not dry and n > 1:
         sil = [(a, b) for a, b in silence_boundaries(raw_path) if 0.3 < a < voice_len - 0.3]
         cuts = align_cuts(sil, expect)
+        print(f"{len(sil)} pauses found for {n - 1} scene cuts; cuts at " +
+              (", ".join(f"{c:.1f}" for c in cuts) if cuts else "text-length fallback"), flush=True)
     if cuts is None:
         cuts = expect
     edges = [0.0] + cuts + [voice_len]
