@@ -58,7 +58,7 @@ def check(d):
         v = s.get("vehicle")
         if v and (v.get("type") != "bus" or "from" not in v or "to" not in v): errs.append(f"scene {i}: vehicle needs type 'bus', from, to")
         ins = s.get("insert")
-        if ins and ins.get("type") not in ("ticket", "door"): errs.append(f"scene {i}: insert type must be ticket or door")
+        if ins and ins.get("type") not in ("ticket", "door", "latch", "cctv"): errs.append(f"scene {i}: insert type must be ticket, door, latch or cctv")
         if ins and s.get("chars"): errs.append(f"scene {i}: an insert scene should have no characters (the object fills the frame)")
         if s.get("count") and not (s.get("crowd") or (s.get("seats") or {}).get("count")): pass
         if (s.get("seats") or {}).get("count") and not ((s.get("seats") or {}).get("filled") or seated): errs.append(f"scene {i}: nothing to count")

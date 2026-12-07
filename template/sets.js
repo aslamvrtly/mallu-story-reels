@@ -179,6 +179,45 @@ function insertSvg(ins){
       <g stroke="rgba(210,230,255,.55)" stroke-width="5" stroke-linecap="round">${Array.from({length:34},(_,k)=>`<path d="M${-600+r(k,50)*1200} ${-600+r(k,51)*1100} v${40+r(k,52)*90}"/>`).join('')}</g>
       <circle cx="0" cy="-310" r="520" fill="#9fc0e8" opacity=".06"/></g>`;
   }
+  if(ins.type==='latch'){ // close-up of the bus's red-framed emergency window and its latch, with fresh bright scratch marks (ringed)
+    const scr=Array.from({length:9},(_,k)=>{const x=-120+r(k,60)*230, y=262+r(k,61)*110, a=-30+r(k,62)*60, L=40+r(k,63)*60;
+      return `<path d="M${x.toFixed(0)} ${y.toFixed(0)} l${(Math.cos(a*Math.PI/180)*L).toFixed(0)} ${(Math.sin(a*Math.PI/180)*L).toFixed(0)}" stroke="#f4f8ff" stroke-width="${k%3?4:6}" stroke-linecap="round"/>`;}).join('');
+    return `<g class="ins"><g transform="scale(.74) translate(0 120)"><rect x="-560" y="-760" width="1120" height="1300" rx="8" fill="#2f4a7a" stroke="${INK}" stroke-width="8"/>
+      <rect x="-450" y="-680" width="900" height="980" rx="26" fill="#c8202f" stroke="${INK}" stroke-width="8"/>
+      <rect x="-410" y="-640" width="820" height="900" rx="20" fill="url(#glass)" stroke="#1a2540" stroke-width="10"/>
+      <g stroke="rgba(210,230,255,.5)" stroke-width="5" stroke-linecap="round">${Array.from({length:22},(_,k)=>`<path d="M${-390+r(k,70)*780} ${-620+r(k,71)*760} v${40+r(k,72)*80}"/>`).join('')}</g>
+      <circle cx="260" cy="-420" r="16" fill="#ffd27a"/><circle cx="260" cy="-420" r="70" fill="#ffd27a" opacity=".15"/>
+      <rect x="-210" y="-740" width="420" height="50" rx="8" fill="#c8202f" stroke="${INK}" stroke-width="5"/>
+      <text x="0" y="-702" text-anchor="middle" font-size="34" font-weight="800" fill="#fff" font-family="Anek,sans-serif">EMERGENCY EXIT</text>
+      <rect x="-170" y="240" width="340" height="150" rx="14" fill="#7d8590" stroke="${INK}" stroke-width="7"/>
+      <rect x="-130" y="282" width="300" height="46" rx="22" fill="#c3cad3" stroke="${INK}" stroke-width="7" transform="rotate(-6 -110 305)"/>
+      <circle cx="-110" cy="305" r="30" fill="#5d646e" stroke="${INK}" stroke-width="7"/><circle cx="-110" cy="305" r="9" fill="${INK}"/>
+      ${[-140,140].map(x=>`<circle cx="${x}" cy="365" r="9" fill="#4a5059" stroke="${INK}" stroke-width="3"/>`).join('')}
+      ${scr}<circle cx="60" cy="300" r="10" fill="#fff" opacity=".9"/><circle cx="60" cy="300" r="34" fill="#fff" opacity=".18"/>
+      <ellipse class="ring" cx="0" cy="315" rx="250" ry="125" fill="none" stroke="#d41f2a" stroke-width="10" stroke-dasharray="1400" stroke-dashoffset="1400" transform="rotate(-4 0 315)"/></g></g>`;
+  }
+  if(ins.type==='cctv'){ // a highway CCTV monitor: grey night image of the bus passing, heads in 10 windows ringed one by one (count)
+    const n=ins.windows||10, heads=ins.heads??9, extra=ins.extra||[], W=76, x0=-(n*W)/2;
+    let win='', rings='';
+    for(let k=0;k<n;k++){const x=x0+k*W+6, filled=k<heads||extra.includes(k), ex=extra.includes(k);
+      win+=`<rect x="${x}" y="-150" width="${W-12}" height="92" rx="8" fill="#b9bda8"/>${filled?`<circle cx="${x+(W-12)/2}" cy="-102" r="19" fill="#1e221f"/><rect x="${x+(W-12)/2-18}" y="-86" width="36" height="28" rx="8" fill="#1e221f"/>`:''}<rect x="${x}" y="-150" width="${W-12}" height="92" rx="8" fill="none" stroke="#0b0d0c" stroke-width="5"/>`;
+      if(filled) rings+=`<ellipse class="ring" cx="${x+(W-12)/2}" cy="-96" rx="${ex?40:33}" ry="${ex?52:44}" fill="none" stroke="${ex?'#ff2b2b':'#e0453c'}" stroke-width="${ex?10:6}" stroke-dasharray="1400" stroke-dashoffset="1400"/>`;}
+    return `<g class="ins"><rect x="-500" y="-470" width="1000" height="900" rx="34" fill="#1b1d22" stroke="#050608" stroke-width="10"/>
+      <rect x="-460" y="-430" width="920" height="760" rx="12" fill="#18211c"/>
+      <path d="M-460 -120 L-300 -250 L-160 -170 L0 -300 L180 -190 L330 -270 L460 -160 V60 H-460Z" fill="#0f1612"/>
+      <rect x="-460" y="40" width="920" height="290" fill="#232a26"/><path d="M-460 180 H460" stroke="#6f776f" stroke-width="6" stroke-dasharray="50 40"/>
+      <g transform="translate(0 30)"><rect x="${x0-30}" y="-190" width="${n*W+60}" height="190" rx="22" fill="#8d9186" stroke="#0b0d0c" stroke-width="6"/>
+       <rect x="${x0-30}" y="-46" width="${n*W+60}" height="22" fill="#4f544d"/>${win}
+       ${[x0+40,-x0-40].map(x=>`<circle cx="${x}" cy="4" r="34" fill="#0b0d0c"/>`).join('')}${rings}</g>
+      ${Array.from({length:38},(_,k)=>`<rect x="-460" y="${-430+k*20}" width="920" height="4" fill="#fff" opacity=".04"/>`).join('')}
+      <rect x="-460" y="-430" width="920" height="760" rx="12" fill="none" stroke="#3a3f48" stroke-width="6"/>
+      <circle cx="-410" cy="-384" r="12" fill="#ff2b2b"/>
+      <text x="-388" y="-372" font-size="34" font-weight="800" fill="#e8ece6" font-family="Anek,sans-serif">REC  ${ins.cam||'CAM 06'}</text>
+      <text x="430" y="-372" text-anchor="end" font-size="34" font-weight="700" fill="#e8ece6" font-family="Anek,sans-serif">${ins.time||'23:47:10'}</text>
+      <rect x="-440" y="248" width="${(ins.label||'BEND 6').length*30+40}" height="64" rx="8" fill="#000" opacity=".55"/>
+      <text x="-420" y="295" font-size="46" font-weight="800" fill="#ffd33d" font-family="Anek,sans-serif">${ins.label||'BEND 6'}</text>
+      <circle cx="380" cy="365" r="14" fill="#2b9e4b"/><rect x="-80" y="350" width="160" height="26" rx="8" fill="#2a2d33"/></g>`;
+  }
   return '';
 }
 

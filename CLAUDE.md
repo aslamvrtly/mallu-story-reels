@@ -1,6 +1,7 @@
 # Malayalam story-series page: how to make the daily episode
 
-This repo runs Aslam's Malayalam Instagram page of **episodic thriller / crime-mystery stories**.
+This repo runs Aslam's Malayalam Instagram page of **episodic stories in any genre** (thriller, mystery, horror-lite, comedy,
+romance, family drama, adventure, fantasy, sci-fi…); the page is a mix of genres and topics.
 One story ("series") runs for exactly `episodes_per_series` (10) daily episodes of **at least 1 minute (60–75 s)**; every
 episode ends on a cliffhanger, then the next day starts a brand-new story. Claude writes one episode a day as `reels/<YYYY-MM-DD>-<series>-epNN/reel.json` and pushes it.
 GitHub Actions then makes the backgrounds (Cloudflare Workers AI, free daily quota), the Gemini voiceover, renders the
@@ -36,7 +37,7 @@ Never call any paid AI API from this repo.
 - **Hook in the first 3 seconds.** Episode 1: a strange, specific situation. Episodes 2+: scene 0 is a one-line recap
   ("കഴിഞ്ഞ ഭാഗത്തിൽ…" — max ~12 words) that ends in the open question, then straight into new events.
 - One new clue or turn per episode; the last scene lands the cliffhanger as a short, punchy reveal with "…" pauses.
-- The mystery must be **fair**: clues shown earlier must add up to the solution in `solution_en`. Never reveal the
+- Every story keeps a central question that pays off in episode 10. For mysteries it must be **fair**: clues shown earlier must add up to the solution in `solution_en`. Never reveal the
   solution before the final episode. Final episode: solve it clearly, then tease the next story.
 - Story length/plot: exactly 10 episodes per story (episode 10 solves it), 4–8 characters, 5–8 locations reused across episodes.
 
@@ -73,7 +74,10 @@ Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, optional `shot`, `tran
 - `crowd`: `{"n":8,"rows":2,"from":420,"x0":560,"x1":930,"y":1740,"s":0.48}` generic people walk out from x `from` (e.g. the bus door) to a line-up;
   with `"count": true` on the scene they get numbered badges.
 - `insert`: a full-frame close-up of a story object over the dimmed scene: `{"type":"ticket","title":"TRAIN TICKET","rows":[["DATE","09-12-2026"],["NAME","BABU"]]}`
-  (each row gets circled in red one after another) or `{"type":"door"}` (the bus's closed door in the rain). No characters in an insert scene.
+  (each row gets circled in red one after another), `{"type":"door"}` (the bus's closed door in the rain),
+  `{"type":"latch"}` (the red-framed emergency window and its latch with fresh scratch marks, ringed) or
+  `{"type":"cctv","cam":"CAM 07","time":"23:49:31","label":"BEND 7","heads":9,"extra":[9]}` (a highway CCTV monitor: the bus passing,
+  heads in its 10 windows ringed one by one like a count; `extra` = window indexes with an unexpected head, ringed bigger in bright red). No characters in an insert scene.
 - `focus_xy`: `[x, y]` point to frame for medium/close shots when the subject is an object (e.g. a seat), `flicker: true` makes the bus tube light flicker.
 - `camera` (gentle move on top of the shot): `slow-push` (default), `push-in`, `pull-out`, `pan-left`, `pan-right`, `tilt-up`, `tilt-down`, `orbit`, `static`.
 - `fx` (optional, else the location's default): `rain` (with splashes and near-camera drops), `fog`, `fireflies`, `dust`, `flash` (lightning), `shake`, `police` (red/blue lights), `norays` (turns off the soft light shafts every scene has).
@@ -96,7 +100,9 @@ Write `series/<slug>/series.json` (copy the shape of `series/avasana-bus/series.
 `slug, status:"active", title (Malayalam, 2–3 words, intriguing), title_en, genre, episodes_total, started, logline_en,
 look (setting/atmosphere words for the image prompts), solution_en (SECRET, the full answer), clues_en (one per episode),
 cast {id: {name, name_en, role_en, look}}, locations {id: {prompt, mood, fx, ground_y}}, episodes [{n, outline_en, cliffhanger_en}]`.
-- Pick a fresh premise (don't reuse settings/twists from earlier series in `series/`). Kerala settings work best:
+- Pick a fresh premise in a **different genre from the previous story** (rotate: thriller/mystery, comedy, family drama, romance,
+  horror-lite, adventure, fantasy/sci-fi…; don't reuse settings/twists from earlier series in `series/`). Every genre still needs a hook,
+  a cliffhanger each day and the secret answer in `solution_en`. Comedy/romance cliffhangers can be funny or emotional, not scary. Kerala settings work best:
   ghat roads, backwaters, tea estates, old tharavadu houses, railway crossings, fishing harbours, small-town police stations.
 - Character `look` keys: `skin` 0–3, `hair` (`short|side|long|bun|curly|bald|white`), `hair_color`, `mustache`, `beard`, `glasses`, `bindi`,
   `outfit` (`shirt|police|shawl|saree`), `shirt`, `pants`, `lower` (`lungi|saree`), `lungi`, `saree`, `blouse`, `border`, `shawl`,
