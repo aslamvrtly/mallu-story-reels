@@ -1,0 +1,5 @@
+{
+ "at": "2026-12-07T07:12:32+00:00",
+ "status": "failed",
+ "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '/home/runner/work/mallu-story-reels/mallu-story-reels/scripts/tts.py', '/home/runner/work/mallu-story-reels/mallu-story-reels/reels/2026-12-07-avasana-bus-ep01']' returned non-zero exit status 1."
+}
