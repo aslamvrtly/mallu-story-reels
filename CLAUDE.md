@@ -50,11 +50,19 @@ Never call any paid AI API from this repo.
 - Police and officials shown respectfully; crime is never glamorised; criminals are caught or face consequences.
 - No content that mocks a community, region, gender or disability. Record the check in `compliance`.
 
+## Voice (make it a performance, not a reading)
+The narrator is a radio-drama storyteller: the voice must rise and fall, never one flat tone. Every scene has a `delivery`
+(English acting note for that line: emotion, pace, volume, the word to stress, and for a character's words which voice:
+e.g. "near-whisper, slow, dread on 'ഒരക്ഷരം മിണ്ടാതെ'", "Babu's voice: trembling, words tumbling faster",
+"count slowly, long pause, then 'പത്ത്!' hits hard"). Vary it scene to scene: calm → tense → whisper → shock.
+`tts.py` sends the whole episode as a director's script (profile, scene, per-line notes, transcript) and lines each shot up
+with the pause at the end of its line, so the picture changes exactly when the narrator moves to the next line.
+
 ## Scenes
 There are **no subtitles**: the visuals carry the story, so every scene must *show* what the narrator says.
 Think like a film director: vary the shot size, cut on reveals, keep the camera moving.
 
-Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, optional `shot`, `transition`, `chars`, `fx`, `mood`, `ground_y`, `art`, `focus`.
+Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, `delivery`, optional `shot`, `transition`, `chars`, `fx`, `mood`, `ground_y`, `art`, `focus`.
 - `shot`: `wide` (whole place), `medium` (waist up on the focus character), `close` (face fills the frame), `extreme` (eyes).
   Default: wide when there are no characters, otherwise it alternates medium/close. The focus is the talking character,
   else `focus` (a character id), else the first character. Use close/extreme for every reveal and reaction.
@@ -134,5 +142,7 @@ cast {id: {name, name_en, role_en, look}}, locations {id: {prompt, mood, fx, gro
   end card (or "അവസാനിച്ചു" on the last episode) are all added automatically.
 - Reference: `reels/2026-12-08-avasana-bus-ep01/reel.json`.
 - To redo a background: delete `series/<slug>/bg/<loc>.jpg` (or edit the location's prompt and delete it) and re-run the episode.
+- To move an episode that may already be scheduled to another date: rename its folder to the new date, set `publish_at`,
+  add `"replace_refs": ["<old folder name>"]` and delete its `status.json`; `post.py` cancels the old post and schedules the new one.
 - To replace an already scheduled episode: delete its `status.json`, add `"replace_post_ids": ["<old post id>"]` and
   `"ref_suffix": "v2"`, then push.

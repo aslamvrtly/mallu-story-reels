@@ -18,10 +18,38 @@ def load_config():
     return json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 
 
-def gemini_tts(text, style, voice, model, key):
+def build_prompt(reel, style):
+    """A director's script: the whole story, an acting note for every line, then the clean transcript.
+    Gemini TTS follows natural-language direction, so each line gets its own emotion, pace and volume."""
+    scenes = reel["scenes"]
+    notes = []
+    for s in scenes:
+        d = (s.get("delivery") or "").strip()
+        if d:
+            first = " ".join(s["voiceover"].split()[:3])
+            notes.append(f'- The line that starts "{first}": {d}')
+    return (
+        "# AUDIO PROFILE\n"
+        "A top Malayalam radio-drama storyteller (like a late-night Kerala FM story show). He does not read; he TELLS the story "
+        "to one listener, living every moment: his voice rises and falls, he slows down and drops to a near-whisper for suspense, "
+        "speeds up and gets tense when things happen fast, and gives each character a slightly different voice "
+        "(as the notes say). Never flat, never one tone, "
+        "never robotic, never shouting.\n\n"
+        f"# THE SCENE\nEpisode {reel.get('episode', '')} of a Malayalam story series. {reel.get('summary_en', '')}\n\n"
+        "# DIRECTOR'S NOTES\n"
+        f"Overall: {style}.\n"
+        "Natural spoken Kerala Malayalam pronunciation. Strong modulation in every line: vary pitch, pace and loudness with the emotion. "
+        "Stress the key word of each sentence. '…' means a dramatic pause (about one second) with the next words landing harder. "
+        "Numbers counted slowly, one by one, building tension. Leave a clear pause of about one second between lines, "
+        "and never pause longer than that inside a line except at '…'.\n"
+        + "\n".join(notes) +
+        "\n\n# TRANSCRIPT (read only these lines, in Malayalam, nothing else)\n"
+        + "\n".join(s["voiceover"].strip() for s in scenes)
+    )
+
+
+def gemini_tts(prompt, voice, model, key):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-    prompt = (f"Read the following Malayalam story aloud in natural Kerala Malayalam. Voice style: {style}. "
-              "Pause for about half a second at the end of each line. Read '…' as a dramatic pause.\n\n" + text)
     body = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -74,6 +102,32 @@ def silence_boundaries(wav_path):
     return list(zip(starts, ends))
 
 
+def align_cuts(sil, expect):
+    """Pick one pause per expected cut, in order, minimising distance to the expected time and preferring long pauses."""
+    m, k = len(sil), len(expect)
+    if m < k:
+        return None
+    mid = [(a + b) / 2 for a, b in sil]; dur = [b - a for a, b in sil]
+    INF = float("inf")
+    cost = [[INF] * m for _ in range(k)]; back = [[-1] * m for _ in range(k)]
+    for i in range(k):
+        best, arg = INF, -1
+        for j in range(m):
+            if i > 0 and j > 0 and cost[i - 1][j - 1] < best:
+                best, arg = cost[i - 1][j - 1], j - 1
+            here = abs(mid[j] - expect[i]) - 2.0 * min(dur[j], 1.5)
+            prev = 0 if i == 0 else best
+            if prev < INF and j >= i:
+                cost[i][j] = prev + here; back[i][j] = arg
+    j = min(range(m), key=lambda x: cost[k - 1][x])
+    if cost[k - 1][j] == INF:
+        return None
+    out = []
+    for i in range(k - 1, -1, -1):
+        out.append(mid[j]); j = back[i][j]
+    return out[::-1]
+
+
 def main():
     reel_dir = Path(sys.argv[1]); dry = "--dry" in sys.argv
     cfg = load_config(); reel = json.loads((reel_dir / "reel.json").read_text(encoding="utf-8"))
@@ -85,7 +139,7 @@ def main():
         pcm = b"\x00\x00" * int(voice_len * RATE)
     else:
         v = cfg["voice"]
-        pcm = gemini_tts("\n".join(lines), reel.get("voice_style") or v["style"],
+        pcm = gemini_tts(build_prompt(reel, reel.get("voice_style") or v["style"]),
                          v["name"], os.environ.get("GEMINI_TTS_MODEL") or v["model"],
                          os.environ["GEMINI_API_KEY"])
     pad = lambda s: b"\x00\x00" * int(s * RATE)
@@ -94,17 +148,18 @@ def main():
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE); w.writeframes(pcm)
     voice_len = len(pcm) / 2 / RATE
 
-    # Scene boundaries: the N-1 longest pauses inside the voice, else split by text length.
+    # Scene boundaries: match the pauses in the voice to where each line should end (text length, '…' pauses),
+    # preferring long pauses, in order. This keeps every shot on its own line even with dramatic pauses inside lines.
     n = len(lines); cuts = None
+    weight = [c + 12 * l.count("…") + 10 for c, l in zip(chars, lines)]
+    tw = sum(weight); acc = 0; expect = []
+    for w_ in weight[:-1]:
+        acc += w_; expect.append(voice_len * acc / tw)
     if not dry and n > 1:
         sil = [(a, b) for a, b in silence_boundaries(raw_path) if 0.3 < a < voice_len - 0.3]
-        if len(sil) >= n - 1:
-            longest = sorted(sorted(sil, key=lambda x: x[1] - x[0], reverse=True)[:n - 1])
-            cuts = [(a + b) / 2 for a, b in longest]
+        cuts = align_cuts(sil, expect)
     if cuts is None:
-        total = sum(chars); acc = 0; cuts = []
-        for c in chars[:-1]:
-            acc += c; cuts.append(voice_len * acc / total)
+        cuts = expect
     edges = [0.0] + cuts + [voice_len]
     timings = [{"start": round(LEAD + edges[i], 3), "end": round(LEAD + edges[i + 1], 3)} for i in range(n)]
     timings[0]["start"] = 0.0

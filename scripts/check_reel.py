@@ -79,6 +79,7 @@ def check(d):
         if not vo: errs.append(f"scene {i}: empty voiceover")
         if re.search(r"\d", vo): errs.append(f"scene {i}: write numbers as words in voiceover")
         if not s.get("voiceover_en", "").strip(): errs.append(f"scene {i}: missing voiceover_en")
+        if len(s.get("delivery", "").strip()) < 12: errs.append(f"scene {i}: add 'delivery' (how the narrator performs this line: emotion, pace, volume, which word to stress)")
         words += len(vo.split())
         art = s.get("art", "")
         if art and (not art.strip().startswith("<svg") or 'viewBox="0 0 1080 1920"' not in art

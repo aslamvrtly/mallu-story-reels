@@ -8,7 +8,7 @@
   "voice": {
     "model": "gemini-2.5-flash-preview-tts",
     "name": "Charon",
-    "style": "a gripping Malayalam thriller storyteller, low and calm voice, natural Kerala Malayalam, slow and suspenseful, short dramatic pauses before every reveal, never robotic, never shouting"
+    "style": "a gripping Malayalam radio-drama storyteller with strong, natural modulation: low and slow for suspense, near-whispers for eerie moments, faster and tense in action, a sharp lift on every reveal, warm and clear otherwise, different voices for characters; natural Kerala Malayalam; never flat, never robotic, never shouting"
   },
   "images": {
     "model": "@cf/black-forest-labs/flux-2-klein-4b",

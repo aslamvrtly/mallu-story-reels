@@ -44,26 +44,48 @@ def post(reel_dir):
     }
     if reel.get("first_comment"):
         data["comment"] = reel["first_comment"]
+    base = url.rsplit("/posts", 1)[0]
     for old in reel.get("replace_post_ids", []):      # cancel an older scheduled version of this reel
-        base = url.rsplit("/posts", 1)[0]
         c = requests.post(f"{base}/posts/{old}/cancel", headers={"Authorization": f"Bearer {token}"}, timeout=60)
         print("cancel", old, c.status_code, c.text[:200])
     if reel.get("ref_suffix"):
         data["ref"] = f"{reel_dir.name}-{reel['ref_suffix']}"
     jpg = cover_jpg(reel_dir)
-    with open(reel_dir / "reel.mp4", "rb") as v, open(jpg, "rb") as t:
-        r = requests.post(url, headers={"Authorization": f"Bearer {token}", "Idempotency-Key": data["ref"]},
-                          data=data, files={"video": ("reel.mp4", v, "video/mp4"),
-                                            "thumbnail": ("cover.jpg", t, "image/jpeg")}, timeout=900)
-    print("studio replied", r.status_code, r.text[:500])
-    if r.status_code not in (200, 201):
-        raise RuntimeError(f"studio API {r.status_code}: {r.text[:300]}")
-    body = r.json()
-    posts = [{k: p.get(k) for k in ("id", "status", "platform", "username", "at_iso")} for p in body.get("posts", [])]
-    if body.get("errors"):
-        raise RuntimeError(f"some accounts refused: {body['errors']}")
-    return {"status": "duplicate" if body.get("duplicate") else "scheduled", "posts": posts}
+    auth = {"Authorization": f"Bearer {token}"}
+    base = url.rsplit("/posts", 1)[0]
 
+    def send(ref):
+        d = dict(data, ref=ref)
+        with open(reel_dir / "reel.mp4", "rb") as v, open(jpg, "rb") as t:
+            r = requests.post(url, headers=dict(auth, **{"Idempotency-Key": ref}),
+                              data=d, files={"video": ("reel.mp4", v, "video/mp4"),
+                                             "thumbnail": ("cover.jpg", t, "image/jpeg")}, timeout=900)
+        print("studio replied", ref, r.status_code, r.text[:500], flush=True)
+        if r.status_code not in (200, 201):
+            raise RuntimeError(f"studio API {r.status_code}: {r.text[:300]}")
+        body = r.json()
+        if body.get("errors"):
+            raise RuntimeError(f"some accounts refused: {body['errors']}")
+        posts = [{k: p.get(k) for k in ("id", "status", "platform", "username", "at_iso")} for p in body.get("posts", [])]
+        return body, posts
+
+    # replace_refs: this episode may already be scheduled under an older folder name (e.g. it was moved to another date).
+    # Sending the old ref again either returns the old posts (duplicate: cancel them, then schedule the new version)
+    # or, if the old ref was never posted, simply schedules this version under it.
+    for old in reel.get("replace_refs", []):
+        body, posts = send(old)
+        if not body.get("duplicate"):
+            return {"status": "scheduled", "ref": old, "posts": posts}
+        ids = [p["id"] for p in posts if p.get("id")]
+        if not ids:
+            raise RuntimeError(f"old ref {old} is scheduled but the studio gave no post ids to cancel")
+        for pid in ids:
+            c = requests.post(f"{base}/posts/{pid}/cancel", headers=auth, timeout=60)
+            print("cancel", pid, c.status_code, c.text[:200], flush=True)
+            if c.status_code not in (200, 201, 204):
+                raise RuntimeError(f"could not cancel old post {pid}: {c.status_code} {c.text[:200]}")
+    body, posts = send(data["ref"])
+    return {"status": "duplicate" if body.get("duplicate") else "scheduled", "ref": data["ref"], "posts": posts}
 
 if __name__ == "__main__":
     print(post(Path(sys.argv[1])))
