@@ -1,0 +1,310 @@
+{
+ "series": "avasana-bus",
+ "episode": 3,
+ "title": "അവസാന ബസ് | ഭാഗം 3: ഒമ്പതാം വളവ്",
+ "title_en": "Bend Nine",
+ "summary_en": "At one in the morning SI Meera checks the bus's ticket machine: nine tickets were sold, and all nine were to Lakkidi, so nobody had a ticket to get off on the way. She calls in the passengers one by one. A nurse coming home from night duty says she slept the whole way and saw nothing, and the others say the same: rain, darkness, sleep. Then the old man in the grey shawl calmly says the man with the covered face 'got off at bend nine', even though the bus never stopped, and coolly tells Meera to find out the rest herself. A frightened Babu explains that nobody ever gets off at bend nine; there isn't even a house there. The only thing at bend nine is an old toll house that nobody has entered for years.",
+ "publish_at": "2026-12-09T16:00:00+05:30",
+ "voice_style": "a gripping radio-drama storyteller with strong modulation: low and slow for suspense, near-whispers for eerie moments, faster and tense for action, a sharp rise on every reveal, a different voice for each character's words",
+ "explain_en": "1) Recap: the highway CCTV monitor 'CAM 07 / BEND 7' — the heads in the bus windows are ringed one by one, and the tenth gets a big red ring. 2) Police station at night: medium shot of SI Meera holding a file (the ticket machine report). 3) The ticket machine report fills the screen: 'TICKETS 9' circled, then 'TO LAKKIDI' circled. 4) Wide police station: Meera waits at the desk; the nurse in the blue saree walks in from the left, the old man in the grey shawl waits behind her. 5) Close-up of the nurse, tired, speaking: she slept and saw nothing. 6) White flash to a memory inside the bus: passengers in their seats, the nurse in seat 11, the hooded man in seat 14 (lit number plate), the old man in seat 17; lights race past the windows. 7) Back at the station, medium shot: the old man in the grey shawl stands calm and unafraid. 8) Close-up of the old man, a small smile, speaking: 'He got off at bend nine.' 9) Hard cut, close-up of Meera, shocked: 'But the bus never stopped!' 10) Close-up of the old man, arms crossed, sly: 'I said what I saw.' 11) Close-up of Babu, scared and trembling: nobody gets off at bend nine, there isn't even a house there. 12) Dip to black: on the rainy, foggy ghat road at night, a small abandoned stone toll house with a broken roof, a broken door leaning in its doorway, moss and an old red-white toll barrier, under the road lamp; the camera pushes in and holds. End card: 'To be continued… Part 4 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "cctv_room",
+   "shot": "wide",
+   "camera": "push-in",
+   "insert": {
+    "type": "cctv",
+    "cam": "CAM 07",
+    "time": "23:49:31",
+    "label": "BEND 7",
+    "heads": 9,
+    "extra": [
+     9
+    ]
+   },
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… ഒമ്പത് പേരുള്ള ബസ്സിൽ, ക്യാമറയിൽ പത്ത് തലകൾ. ആരാണ് ആ പത്താമൻ?",
+   "voiceover_en": "In the last part… a bus with nine people, but ten heads on camera. Who is that tenth one?",
+   "delivery": "intimate recap, low and curious; 'പത്ത് തലകൾ' stressed, the final question hanging in the air"
+  },
+  {
+   "loc": "police_station",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.95,
+     "pose": "read",
+     "face": "serious",
+     "prop": "file"
+    }
+   ],
+   "voiceover": "പുലർച്ചെ ഒരു മണി. മീര ബസ്സിലെ ടിക്കറ്റ് മെഷീനിലെ കണക്കുകൾ എടുത്തു.",
+   "voiceover_en": "One o'clock in the morning. Meera took out the records from the bus's ticket machine.",
+   "delivery": "brisk and matter-of-fact time stamp, then focused and quieter, like a detective at work",
+   "sfx": [
+    {
+     "name": "paper",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "loc": "police_station",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "cut",
+   "insert": {
+    "type": "ticket",
+    "title": "TICKET MACHINE",
+    "rows": [
+     [
+      "TICKETS",
+      "9"
+     ],
+     [
+      "TO",
+      "LAKKIDI"
+     ]
+    ]
+   },
+   "voiceover": "ആകെ ഒമ്പത് ടിക്കറ്റ്. ഒമ്പതും ലക്കിടിയിലേക്ക്. ഇടയ്ക്ക് ഇറങ്ങാൻ ആരുമില്ല.",
+   "voiceover_en": "Nine tickets in all. All nine to Lakkidi. Nobody was getting off on the way.",
+   "delivery": "slow and precise, reading the record; firm stress on 'ഒമ്പതും', last sentence low and meaningful"
+  },
+  {
+   "loc": "police_station",
+   "shot": "wide",
+   "camera": "slow-push",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 820,
+     "s": 0.92,
+     "pose": "hips",
+     "face": "serious",
+     "prop": "file",
+     "flip": true
+    },
+    {
+     "id": "nurse",
+     "x": 440,
+     "s": 0.9,
+     "pose": "walk",
+     "face": "neutral",
+     "enter": "left"
+    },
+    {
+     "id": "shawl_man",
+     "x": 170,
+     "s": 0.88,
+     "pose": "idle",
+     "face": "neutral"
+    }
+   ],
+   "voiceover": "യാത്രക്കാരെ മീര ഓരോരുത്തരായി സ്റ്റേഷനിലേക്ക് വിളിപ്പിച്ചു.",
+   "voiceover_en": "Meera called the passengers to the station, one by one.",
+   "delivery": "steady narration, measured pace, a hint of tension underneath"
+  },
+  {
+   "loc": "police_station",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "nurse",
+     "x": 540,
+     "s": 0.95,
+     "pose": "shrug",
+     "face": "sad",
+     "talk": true
+    }
+   ],
+   "voiceover": "ആദ്യം ഒരു നഴ്സ്. മാഡം, നൈറ്റ് ഡ്യൂട്ടി കഴിഞ്ഞ് ഞാൻ മുഴുവൻ സമയവും ഉറക്കമായിരുന്നു. ഒന്നും കണ്ടില്ല.",
+   "voiceover_en": "First, a nurse. Madam, after night duty I was asleep the whole time. I didn't see anything.",
+   "delivery": "narrator brief, then the nurse's voice: tired, soft, a little apologetic, slower on 'ഒന്നും കണ്ടില്ല'"
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "wide",
+   "camera": "pan-right",
+   "transition": "flash",
+   "flicker": true,
+   "seats": {
+    "filled": [
+     10,
+     12,
+     13,
+     15,
+     16,
+     18
+    ],
+    "cast": {
+     "11": {
+      "id": "nurse",
+      "face": "neutral"
+     },
+     "14": {
+      "id": "rajan",
+      "face": "hidden",
+      "prop": "umbrella"
+     },
+     "17": {
+      "id": "shawl_man",
+      "face": "neutral"
+     }
+    },
+    "highlight": 14
+   },
+   "voiceover": "മറ്റുള്ളവരും അതുതന്നെ പറഞ്ഞു. മഴ… ഇരുട്ട്… ഉറക്കം.",
+   "voiceover_en": "The others said the same thing. Rain… darkness… sleep.",
+   "delivery": "dreamy memory tone, slow, each word 'മഴ… ഇരുട്ട്… ഉറക്കം' drifting with pauses; flat disappointment at the end"
+  },
+  {
+   "loc": "police_station",
+   "shot": "medium",
+   "camera": "slow-push",
+   "chars": [
+    {
+     "id": "shawl_man",
+     "x": 540,
+     "s": 0.95,
+     "pose": "idle",
+     "face": "neutral"
+    }
+   ],
+   "voiceover": "അവസാനം, ഷാൾ പുതച്ച ആ വൃദ്ധന്റെ ഊഴം. അയാൾക്ക് ഒട്ടും പേടിയില്ല.",
+   "voiceover_en": "Last, it was the old man in the shawl's turn. He wasn't afraid at all.",
+   "delivery": "slower and lower, curiosity growing; a slight edge of suspicion on 'ഒട്ടും പേടിയില്ല'"
+  },
+  {
+   "loc": "police_station",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "shawl_man",
+     "x": 540,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "smirk",
+     "talk": true
+    }
+   ],
+   "voiceover": "ആ മുഖം മറച്ച ചെറുപ്പക്കാരനോ? <short pause> അയാൾ ഒമ്പതാം വളവിൽ ഇറങ്ങിയല്ലോ മാഡം.",
+   "voiceover_en": "That young man with the covered face? He got off at bend nine, madam.",
+   "delivery": "old man's voice: slow, calm, almost casual and gentle, a faint smile; 'ഒമ്പതാം വളവിൽ' said lightly"
+  },
+  {
+   "loc": "police_station",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "shock",
+     "talk": true
+    }
+   ],
+   "voiceover": "മീര ഞെട്ടി. ഒമ്പതാം വളവിലോ? പക്ഷേ ബസ് എവിടെയും നിർത്തിയില്ലല്ലോ!",
+   "voiceover_en": "Meera was stunned. At bend nine? But the bus didn't stop anywhere!",
+   "delivery": "sharp lift: quick narrator beat, then Meera's voice firm and incredulous, rising on 'നിർത്തിയില്ലല്ലോ!'",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "loc": "police_station",
+   "shot": "close",
+   "camera": "slow-push",
+   "chars": [
+    {
+     "id": "shawl_man",
+     "x": 540,
+     "s": 0.95,
+     "pose": "cross",
+     "face": "sly",
+     "talk": true
+    }
+   ],
+   "voiceover": "വൃദ്ധൻ ഷാൾ ചേർത്തു പുതച്ചു. ഞാൻ കണ്ടത് പറഞ്ഞു. ബാക്കി മാഡം കണ്ടുപിടിച്ചോളൂ.",
+   "voiceover_en": "The old man pulled his shawl tighter. I said what I saw. The rest, madam, you can find out.",
+   "delivery": "narrator quiet and wary; old man's voice cool, unhurried, slightly mocking on 'കണ്ടുപിടിച്ചോളൂ'"
+  },
+  {
+   "loc": "police_station",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "babu",
+     "x": 540,
+     "s": 0.95,
+     "pose": "scared",
+     "face": "scared",
+     "talk": true
+    }
+   ],
+   "voiceover": "ബാബു വിറച്ചു. മാഡം… ഒമ്പതാം വളവിൽ ആരും ഇറങ്ങാറില്ല. അവിടെ ഒരു വീടുപോലുമില്ല.",
+   "voiceover_en": "Babu trembled. Madam… nobody ever gets off at bend nine. There isn't even a house there.",
+   "delivery": "Babu's voice: trembling and hushed, growing afraid, slow stress on 'ആരും ഇറങ്ങാറില്ല'"
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "black",
+   "fx": [
+    "rain",
+    "fog"
+   ],
+   "sfx": [
+    "thunder_far",
+    {
+     "name": "heartbeat",
+     "at": 0.5,
+     "frac": true
+    }
+   ],
+   "voiceover": "അവിടെ ആകെയുള്ളത്… <long pause> വർഷങ്ങളായി ആരും കയറാത്ത, ഒരു പഴയ ടോൾ ഹൗസ് മാത്രം.",
+   "voiceover_en": "All that's there… is an old toll house that nobody has entered for years.",
+   "delivery": "near-whisper, very slow, long pause after 'ആകെയുള്ളത്…', dread building to the last words, fading out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"710\" cy=\"1522\" rx=\"230\" ry=\"22\" fill=\"#05070b\" opacity=\".6\"/><rect x=\"560\" y=\"1300\" width=\"300\" height=\"222\" fill=\"#4b4f57\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M560 1350 H860 M560 1400 H860 M560 1450 H860 M620 1300 V1350 M720 1300 V1350 M800 1300 V1350 M590 1350 V1400 M660 1350 V1400 M780 1350 V1400 M620 1400 V1450 M800 1400 V1450 M590 1450 V1522 M800 1450 V1522\" stroke=\"#2c3036\" stroke-width=\"4\"/><path d=\"M535 1312 L640 1240 L660 1262 L690 1228 L710 1210 L885 1312Z\" fill=\"#3a2a22\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M650 1258 L668 1290 L700 1250Z\" fill=\"#0b0d12\"/><rect x=\"595\" y=\"1360\" width=\"52\" height=\"46\" fill=\"#0a0c10\" stroke=\"#0b0d12\" stroke-width=\"5\"/><rect x=\"690\" y=\"1392\" width=\"78\" height=\"130\" fill=\"#0a0806\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M692 1400 L736 1396 L746 1520 L700 1522Z\" fill=\"#5a3a26\" stroke=\"#0b0d12\" stroke-width=\"5\" transform=\"rotate(-9 700 1520)\"/><ellipse cx=\"580\" cy=\"1310\" rx=\"34\" ry=\"12\" fill=\"#2f4a2a\"/><ellipse cx=\"845\" cy=\"1490\" rx=\"30\" ry=\"26\" fill=\"#2f4a2a\"/><ellipse cx=\"610\" cy=\"1505\" rx=\"40\" ry=\"18\" fill=\"#2f4a2a\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#0b0d12\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#e8e2d0\" stroke-width=\"14\" stroke-dasharray=\"30 30\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#c8202f\" stroke-width=\"14\" stroke-dasharray=\"30 30\" stroke-dashoffset=\"30\"/><rect x=\"852\" y=\"1478\" width=\"26\" height=\"46\" fill=\"#3a3f48\" stroke=\"#0b0d12\" stroke-width=\"4\"/></svg>",
+   "focus_xy": [
+    720,
+    1390
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "അയാൾ **ഒമ്പതാം വളവിൽ** ഇറങ്ങി!",
+  "scene": 7,
+  "at": 0.9
+ },
+ "caption": "ബസ് ഒരിടത്തും നിർത്തിയില്ല. എന്നിട്ടും ഷാൾ പുതച്ച വൃദ്ധൻ പറയുന്നു: 'അയാൾ ഒമ്പതാം വളവിൽ ഇറങ്ങി' 😨\nഈ വൃദ്ധൻ സത്യമാണോ പറയുന്നത്? നിങ്ങളുടെ ഊഹം കമന്റ് ചെയ്യൂ 👇\nഭാഗം 4 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ആരും കയറാത്ത ആ ടോൾ ഹൗസിൽ എന്തായിരിക്കും? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamthriller",
+  "#mysterystory",
+  "#avasanabus",
+  "#keralastories",
+  "#malayalamreels",
+  "#crimethriller"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original fiction, labelled as fiction on screen and in the caption. No real people, cases or companies; Lakkidi is used only as a neutral destination name, the police station, ticket machine and toll house are generic. SI Meera is shown as calm and methodical, questioning witnesses respectfully. The nurse is shown respectfully. No violence, weapons, blood or crime method; the old man is only a suspicious witness. No brands, politics, religion or community references."
+ }
+}
