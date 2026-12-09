@@ -1,0 +1,21 @@
+{
+ "at": "2026-12-09T23:29:48+00:00",
+ "status": "scheduled",
+ "ref": "2026-12-10-avasana-bus-ep04",
+ "posts": [
+  {
+   "id": "0eaac91ff5",
+   "status": "scheduled",
+   "platform": "Instagram",
+   "username": "oru.katha.parayatte_",
+   "at_iso": "2026-12-10T10:30:00Z"
+  },
+  {
+   "id": "985c0a0105",
+   "status": "scheduled",
+   "platform": "YouTube",
+   "username": "Oru Kadha Parayatte",
+   "at_iso": "2026-12-10T10:30:00Z"
+  }
+ ]
+}
