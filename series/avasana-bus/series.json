@@ -8,7 +8,7 @@
  "started": "2026-12-08",
  "logline_en": "On a rainy night, the last bus climbs the Wayanad ghat with nine passengers. At the top only eight get off — the bus never stopped and the door never opened. On the empty seat 14: a wet umbrella and a train ticket for tomorrow, in the conductor's own name.",
  "look": "Rainy-season Kerala hill country (Wayanad ghat road), old private buses, wet roads, misty forest, sodium street lights.",
- "solution_en": "SECRET (never reveal before episode 10). The missing passenger is Rajan, a cashier at a co-operative bank in Kalpetta. He found that his manager Varghese was stealing deposits and had the ledger on a pen drive. Varghese sent his driver Kunjumon (disguised as an old man in a grey shawl) to follow Rajan onto the bus and take the pen drive. Rajan's cousin Suku is the bus driver: together they staged the 'vanishing' — at hairpin bend 9 Suku slowed in the dark and Rajan slipped out through the emergency window into the old toll house, leaving the umbrella (the pen drive is hidden in its hollow handle) on purpose for the conductor Babu, an honest man. The train ticket in Babu's name was Rajan's plan to send Babu (the only witness who saw Kunjumon's face) safely out of town. Rajan used Babu's phone (left in the bus cabin) to call his wife. The CCTV puzzle (ep2): between bend 6 and bend 7 Rajan hung his hood over his propped-up umbrella in seat 14 as a dummy (so Babu and the 'old man' would keep seeing someone there), then moved to the emergency window beside seat 14 to loosen its latch; the highway camera at bend 7 therefore shows ten 'heads' (eight passengers, Rajan and the dummy). In the end SI Meera finds the pen drive in the umbrella handle, catches Kunjumon at bend 9 and arrests Varghese. Rajan is alive.",
+ "solution_en": "SECRET (never reveal before episode 10). The missing passenger is Rajan, a cashier at a fictional, unnamed co-operative bank in town. He found that his manager Varghese was stealing deposits and had the ledger on a pen drive. Varghese sent his driver Kunjumon (disguised as an old man in a grey shawl) to follow Rajan onto the bus and take the pen drive. Rajan's cousin Suku is the bus driver: together they staged the 'vanishing' — at hairpin bend 9 Suku slowed in the dark and Rajan slipped out through the emergency window into the old toll house, leaving the umbrella (the pen drive is hidden in its hollow handle) on purpose for the conductor Babu, an honest man. The train ticket in Babu's name was Rajan's plan to send Babu (the only witness who saw Kunjumon's face) safely out of town. Rajan used Babu's phone (left in the bus cabin) to call his wife. The CCTV puzzle (ep2): between bend 6 and bend 7 Rajan hung his hood over his propped-up umbrella in seat 14 as a dummy (so Babu and the 'old man' would keep seeing someone there), then moved to the emergency window beside seat 14 to loosen its latch; the highway camera at bend 7 therefore shows ten 'heads' (eight passengers, Rajan and the dummy). In the end SI Meera finds the pen drive in the umbrella handle, catches Kunjumon at bend 9 and arrests Varghese. Rajan is alive.",
  "clues_en": [
   "Ep1: wet umbrella + train ticket in Babu's name on seat 14",
   "Ep2: scratch marks on the emergency window latch; CCTV count changes between bend 6 and bend 7",
@@ -166,7 +166,7 @@
    "ground_y": 1700
   },
   "toll_house": {
-   "prompt": "an abandoned old stone toll house beside a forest mountain road at early dawn, broken wooden door, moss, wet ground, thick fog, cold blue light",
+   "prompt": "inside an abandoned old stone toll house room at early dawn, mossy stone walls, cobwebs, a broken wooden door open to a foggy forest road, pale cold blue light through a broken window, dusty wet cracked stone floor, empty",
    "mood": "dusk",
    "fx": [
     "fog"
@@ -212,7 +212,7 @@
   },
   {
    "n": 4,
-   "outline_en": "Dawn at the toll house: wet footprints, a torn hood, an empty bank cash bag from a Kalpetta co-operative bank.",
+   "outline_en": "Before dawn at the toll house at bend nine: fresh wet footprints from the road to the door; inside, a torn wet hood (Babu recognises it from seat 14) and an empty cash bag tagged by a co-operative bank in town (fictional, unnamed). Meera calls the bank; manager Varghese answers, too calm.",
    "cliffhanger_en": "The bank says its cashier Rajan vanished yesterday — with forty lakh rupees."
   },
   {

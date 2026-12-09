@@ -1,0 +1,371 @@
+{
+ "series": "avasana-bus",
+ "episode": 4,
+ "title": "അവസാന ബസ് | ഭാഗം 4: ടോൾ ഹൗസ്",
+ "title_en": "The Toll House",
+ "summary_en": "At half past five in the morning, in thick fog, SI Meera and conductor Babu reach the old toll house at bend nine. In the torchlight they find fresh footprints on the wet ground, leading from the road straight to the broken door. Inside, Meera finds a torn black hood that is still wet, and Babu remembers the man in seat fourteen was wearing that very hood. In a corner lies an empty cash bag tagged by a co-operative bank in town. Meera calls the bank, and manager Varghese calmly tells her that their cashier Rajan has been missing since yesterday — along with forty lakh rupees.",
+ "publish_at": "2026-12-10T16:00:00+05:30",
+ "voice_style": "a gripping radio-drama storyteller with strong modulation: low and slow for suspense, near-whispers for eerie moments, faster and tense for action, a sharp rise on every reveal, a different voice for each character's words",
+ "explain_en": "1) Recap: the rainy, foggy ghat road at night with the small abandoned stone toll house (same as the end of part 3); the camera pushes in. 2) Hard cut: pre-dawn fog at bend nine; SI Meera walks in from the left with a torch aimed at the toll house's broken door, Babu behind her, scared. 3) The wet road in the torchlight: a trail of dark wet footprints leading from the road straight to the toll house door; the camera tilts up along them. 4) Close-up of Babu, scared, pointing: the prints are fresh, someone came here last night. 5) Inside the toll house: Meera searches with her torch, Babu cowering behind; the beam lands on something on the floor. 6) Close-up of the floor: a torn black hood, still wet. 7) White flash to a memory inside the bus: seat 14 lit up, the hooded man with the umbrella, the nurse in 11 and the old man in the shawl in 17. 8) Flash back to the toll house: Meera kneels with her torch over an open, empty canvas cash bag with a paper tag. 9) The tag fills the screen: 'CASH BAG', 'BANK: CO-OP BANK' and 'CASH: EMPTY' are circled in red. 10) Close-up of Meera on her phone, calling the bank. 11) Hard cut to the bank: close-up of manager Varghese on the phone, calm and smooth: our cashier Rajan has been missing since yesterday. 12) Dip to black: a 'CASHIER MISSING' slip fills the screen, 'NAME: RAJAN' and then '40 LAKH' circled in red, with a deep boom. End card: 'To be continued… Part 5 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "ghat_bend",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "fog"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"710\" cy=\"1522\" rx=\"230\" ry=\"22\" fill=\"#05070b\" opacity=\".6\"/><rect x=\"560\" y=\"1300\" width=\"300\" height=\"222\" fill=\"#4b4f57\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M560 1350 H860 M560 1400 H860 M560 1450 H860 M620 1300 V1350 M720 1300 V1350 M800 1300 V1350 M590 1350 V1400 M660 1350 V1400 M780 1350 V1400 M620 1400 V1450 M800 1400 V1450 M590 1450 V1522 M800 1450 V1522\" stroke=\"#2c3036\" stroke-width=\"4\"/><path d=\"M535 1312 L640 1240 L660 1262 L690 1228 L710 1210 L885 1312Z\" fill=\"#3a2a22\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M650 1258 L668 1290 L700 1250Z\" fill=\"#0b0d12\"/><rect x=\"595\" y=\"1360\" width=\"52\" height=\"46\" fill=\"#0a0c10\" stroke=\"#0b0d12\" stroke-width=\"5\"/><rect x=\"690\" y=\"1392\" width=\"78\" height=\"130\" fill=\"#0a0806\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M692 1400 L736 1396 L746 1520 L700 1522Z\" fill=\"#5a3a26\" stroke=\"#0b0d12\" stroke-width=\"5\" transform=\"rotate(-9 700 1520)\"/><ellipse cx=\"580\" cy=\"1310\" rx=\"34\" ry=\"12\" fill=\"#2f4a2a\"/><ellipse cx=\"845\" cy=\"1490\" rx=\"30\" ry=\"26\" fill=\"#2f4a2a\"/><ellipse cx=\"610\" cy=\"1505\" rx=\"40\" ry=\"18\" fill=\"#2f4a2a\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#0b0d12\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#e8e2d0\" stroke-width=\"14\" stroke-dasharray=\"30 30\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#c8202f\" stroke-width=\"14\" stroke-dasharray=\"30 30\" stroke-dashoffset=\"30\"/><rect x=\"852\" y=\"1478\" width=\"26\" height=\"46\" fill=\"#3a3f48\" stroke=\"#0b0d12\" stroke-width=\"4\"/></svg>",
+   "focus_xy": [
+    700,
+    1400
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… ആരും ഇറങ്ങാത്ത ഒമ്പതാം വളവിൽ ഒരു പഴയ ടോൾ ഹൗസ്. അതിനുള്ളിൽ എന്താണ്?",
+   "voiceover_en": "In the last part… an old toll house at bend nine, where nobody gets off. What's inside it?",
+   "delivery": "low, intimate recap; slow on 'ഒമ്പതാം വളവ്', the final question hushed and hanging"
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "cut",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"710\" cy=\"1522\" rx=\"230\" ry=\"22\" fill=\"#05070b\" opacity=\".6\"/><rect x=\"560\" y=\"1300\" width=\"300\" height=\"222\" fill=\"#4b4f57\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M560 1350 H860 M560 1400 H860 M560 1450 H860 M620 1300 V1350 M720 1300 V1350 M800 1300 V1350 M590 1350 V1400 M660 1350 V1400 M780 1350 V1400 M620 1400 V1450 M800 1400 V1450 M590 1450 V1522 M800 1450 V1522\" stroke=\"#2c3036\" stroke-width=\"4\"/><path d=\"M535 1312 L640 1240 L660 1262 L690 1228 L710 1210 L885 1312Z\" fill=\"#3a2a22\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M650 1258 L668 1290 L700 1250Z\" fill=\"#0b0d12\"/><rect x=\"595\" y=\"1360\" width=\"52\" height=\"46\" fill=\"#0a0c10\" stroke=\"#0b0d12\" stroke-width=\"5\"/><rect x=\"690\" y=\"1392\" width=\"78\" height=\"130\" fill=\"#0a0806\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M692 1400 L736 1396 L746 1520 L700 1522Z\" fill=\"#5a3a26\" stroke=\"#0b0d12\" stroke-width=\"5\" transform=\"rotate(-9 700 1520)\"/><ellipse cx=\"580\" cy=\"1310\" rx=\"34\" ry=\"12\" fill=\"#2f4a2a\"/><ellipse cx=\"845\" cy=\"1490\" rx=\"30\" ry=\"26\" fill=\"#2f4a2a\"/><ellipse cx=\"610\" cy=\"1505\" rx=\"40\" ry=\"18\" fill=\"#2f4a2a\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#0b0d12\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#e8e2d0\" stroke-width=\"14\" stroke-dasharray=\"30 30\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#c8202f\" stroke-width=\"14\" stroke-dasharray=\"30 30\" stroke-dashoffset=\"30\"/><rect x=\"852\" y=\"1478\" width=\"26\" height=\"46\" fill=\"#3a3f48\" stroke=\"#0b0d12\" stroke-width=\"4\"/></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 380,
+     "s": 0.82,
+     "pose": "walk",
+     "face": "serious",
+     "prop": "torch",
+     "aim_at": [
+      720,
+      1450
+     ],
+     "enter": "left"
+    },
+    {
+     "id": "babu",
+     "x": 130,
+     "s": 0.78,
+     "pose": "walk",
+     "face": "scared",
+     "enter": "left"
+    }
+   ],
+   "voiceover": "പുലർച്ചെ അഞ്ചര. കനത്ത മൂടൽമഞ്ഞ്. മീരയും ബാബുവും ആ ടോൾ ഹൗസിനു മുന്നിലെത്തി.",
+   "voiceover_en": "Half past five in the morning. Thick fog. Meera and Babu reached the toll house.",
+   "delivery": "quiet and cold, steady footsteps pace; the last sentence slower, uneasy",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 1.0
+    }
+   ]
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "medium",
+   "camera": "tilt-up",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"710\" cy=\"1522\" rx=\"230\" ry=\"22\" fill=\"#05070b\" opacity=\".6\"/><rect x=\"560\" y=\"1300\" width=\"300\" height=\"222\" fill=\"#4b4f57\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M560 1350 H860 M560 1400 H860 M560 1450 H860 M620 1300 V1350 M720 1300 V1350 M800 1300 V1350 M590 1350 V1400 M660 1350 V1400 M780 1350 V1400 M620 1400 V1450 M800 1400 V1450 M590 1450 V1522 M800 1450 V1522\" stroke=\"#2c3036\" stroke-width=\"4\"/><path d=\"M535 1312 L640 1240 L660 1262 L690 1228 L710 1210 L885 1312Z\" fill=\"#3a2a22\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M650 1258 L668 1290 L700 1250Z\" fill=\"#0b0d12\"/><rect x=\"595\" y=\"1360\" width=\"52\" height=\"46\" fill=\"#0a0c10\" stroke=\"#0b0d12\" stroke-width=\"5\"/><rect x=\"690\" y=\"1392\" width=\"78\" height=\"130\" fill=\"#0a0806\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M692 1400 L736 1396 L746 1520 L700 1522Z\" fill=\"#5a3a26\" stroke=\"#0b0d12\" stroke-width=\"5\" transform=\"rotate(-9 700 1520)\"/><ellipse cx=\"580\" cy=\"1310\" rx=\"34\" ry=\"12\" fill=\"#2f4a2a\"/><ellipse cx=\"845\" cy=\"1490\" rx=\"30\" ry=\"26\" fill=\"#2f4a2a\"/><ellipse cx=\"610\" cy=\"1505\" rx=\"40\" ry=\"18\" fill=\"#2f4a2a\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#0b0d12\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#e8e2d0\" stroke-width=\"14\" stroke-dasharray=\"30 30\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#c8202f\" stroke-width=\"14\" stroke-dasharray=\"30 30\" stroke-dashoffset=\"30\"/><rect x=\"852\" y=\"1478\" width=\"26\" height=\"46\" fill=\"#3a3f48\" stroke=\"#0b0d12\" stroke-width=\"4\"/><path d=\"M250 1800 L800 1500 L860 1560 L420 1860Z\" fill=\"#fff3c8\" opacity=\".13\"/><g transform=\"translate(346 1730) scale(1.25) rotate(-30)\"><ellipse cx=\"0\" cy=\"-16\" rx=\"24\" ry=\"34\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"0\" cy=\"34\" rx=\"19\" ry=\"20\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"-6\" cy=\"-24\" rx=\"7\" ry=\"12\" fill=\"#cfe0ff\" opacity=\".45\"/></g><g transform=\"translate(384 1690) scale(1.15) rotate(-30)\"><ellipse cx=\"0\" cy=\"-16\" rx=\"24\" ry=\"34\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"0\" cy=\"34\" rx=\"19\" ry=\"20\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"-6\" cy=\"-24\" rx=\"7\" ry=\"12\" fill=\"#cfe0ff\" opacity=\".45\"/></g><g transform=\"translate(471 1660) scale(1.05) rotate(-30)\"><ellipse cx=\"0\" cy=\"-16\" rx=\"24\" ry=\"34\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"0\" cy=\"34\" rx=\"19\" ry=\"20\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"-6\" cy=\"-24\" rx=\"7\" ry=\"12\" fill=\"#cfe0ff\" opacity=\".45\"/></g><g transform=\"translate(499 1625) scale(0.98) rotate(-30)\"><ellipse cx=\"0\" cy=\"-16\" rx=\"24\" ry=\"34\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"0\" cy=\"34\" rx=\"19\" ry=\"20\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"-6\" cy=\"-24\" rx=\"7\" ry=\"12\" fill=\"#cfe0ff\" opacity=\".45\"/></g><g transform=\"translate(581 1598) scale(0.9) rotate(-30)\"><ellipse cx=\"0\" cy=\"-16\" rx=\"24\" ry=\"34\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"0\" cy=\"34\" rx=\"19\" ry=\"20\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"-6\" cy=\"-24\" rx=\"7\" ry=\"12\" fill=\"#cfe0ff\" opacity=\".45\"/></g><g transform=\"translate(599 1572) scale(0.82) rotate(-30)\"><ellipse cx=\"0\" cy=\"-16\" rx=\"24\" ry=\"34\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"0\" cy=\"34\" rx=\"19\" ry=\"20\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"-6\" cy=\"-24\" rx=\"7\" ry=\"12\" fill=\"#cfe0ff\" opacity=\".45\"/></g><g transform=\"translate(676 1550) scale(0.75) rotate(-30)\"><ellipse cx=\"0\" cy=\"-16\" rx=\"24\" ry=\"34\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"0\" cy=\"34\" rx=\"19\" ry=\"20\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"-6\" cy=\"-24\" rx=\"7\" ry=\"12\" fill=\"#cfe0ff\" opacity=\".45\"/></g><g transform=\"translate(689 1532) scale(0.68) rotate(-30)\"><ellipse cx=\"0\" cy=\"-16\" rx=\"24\" ry=\"34\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"0\" cy=\"34\" rx=\"19\" ry=\"20\" fill=\"#05080d\" stroke=\"#cfe0ff\" stroke-width=\"4\" stroke-opacity=\".55\"/><ellipse cx=\"-6\" cy=\"-24\" rx=\"7\" ry=\"12\" fill=\"#cfe0ff\" opacity=\".45\"/></g></svg>",
+   "focus_xy": [
+    540,
+    1590
+   ],
+   "voiceover": "ടോർച്ചിന്റെ വെളിച്ചത്തിൽ, നനഞ്ഞ മണ്ണിൽ… കാൽപ്പാടുകൾ. റോഡിൽ നിന്ന് നേരെ ആ വാതിലിലേക്ക്.",
+   "voiceover_en": "In the torchlight, on the wet ground… footprints. From the road, straight to that door.",
+   "delivery": "near-whisper, slow; small pause before 'കാൽപ്പാടുകൾ', then tracing them, tension rising",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.4,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "chars": [
+    {
+     "id": "babu",
+     "x": 540,
+     "s": 0.95,
+     "pose": "point",
+     "face": "scared",
+     "talk": true
+    }
+   ],
+   "voiceover": "ബാബു വിറച്ചു. മാഡം… ഇത് പുതിയതാണ്. ഇന്നലെ രാത്രി ആരോ ഇവിടെ വന്നു!",
+   "voiceover_en": "Babu trembled. Madam… these are fresh. Someone came here last night!",
+   "delivery": "Babu's voice: hushed, trembling, words tumbling a little faster; stress 'ഇന്നലെ രാത്രി'"
+  },
+  {
+   "loc": "toll_house",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(720 1650) scale(.85)\"><ellipse cx=\"0\" cy=\"34\" rx=\"150\" ry=\"22\" fill=\"#000\" opacity=\".5\"/><path d=\"M-130 20 C-120 -60 -40 -95 20 -80 C90 -66 140 -20 135 25 L110 10 L95 32 L70 12 L52 36 L30 14 L8 38 L-15 15 L-40 36 L-62 12 L-85 34 L-105 14Z\" fill=\"#23262e\" stroke=\"#0b0d12\" stroke-width=\"7\"/><path d=\"M-60 -40 C-20 -70 40 -66 80 -30\" stroke=\"#3a3f4b\" stroke-width=\"8\" fill=\"none\"/><path d=\"M-20 -10 C0 -30 30 -30 50 -8\" stroke=\"#0b0d12\" stroke-width=\"6\" fill=\"none\"/><path d=\"M-90 -10 q10 -20 30 -30 M60 -50 q20 10 30 30\" stroke=\"#8fb3ff\" stroke-width=\"5\" opacity=\".45\" fill=\"none\"/></g></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 330,
+     "s": 0.9,
+     "pose": "search",
+     "face": "serious",
+     "prop": "torch",
+     "aim_at": [
+      700,
+      1640
+     ]
+    },
+    {
+     "id": "babu",
+     "x": 140,
+     "s": 0.82,
+     "pose": "scared",
+     "face": "scared"
+    }
+   ],
+   "voiceover": "മീര പതുക്കെ അകത്തു കയറി. നിലത്ത്… എന്തോ ഒന്ന് കിടക്കുന്നു.",
+   "voiceover_en": "Meera slowly stepped inside. On the floor… something is lying there.",
+   "delivery": "slow, careful, almost holding breath; long drag on 'നിലത്ത്…', then a low, uneasy finish",
+   "sfx": [
+    {
+     "name": "door",
+     "at": 0.2
+    },
+    {
+     "name": "steps",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "loc": "toll_house",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(720 1650) scale(.85)\"><ellipse cx=\"0\" cy=\"34\" rx=\"150\" ry=\"22\" fill=\"#000\" opacity=\".5\"/><path d=\"M-130 20 C-120 -60 -40 -95 20 -80 C90 -66 140 -20 135 25 L110 10 L95 32 L70 12 L52 36 L30 14 L8 38 L-15 15 L-40 36 L-62 12 L-85 34 L-105 14Z\" fill=\"#23262e\" stroke=\"#0b0d12\" stroke-width=\"7\"/><path d=\"M-60 -40 C-20 -70 40 -66 80 -30\" stroke=\"#3a3f4b\" stroke-width=\"8\" fill=\"none\"/><path d=\"M-20 -10 C0 -30 30 -30 50 -8\" stroke=\"#0b0d12\" stroke-width=\"6\" fill=\"none\"/><path d=\"M-90 -10 q10 -20 30 -30 M60 -50 q20 10 30 30\" stroke=\"#8fb3ff\" stroke-width=\"5\" opacity=\".45\" fill=\"none\"/></g></svg>",
+   "focus_xy": [
+    720,
+    1630
+   ],
+   "voiceover": "കറുത്ത ഒരു ഹുഡ്. <short pause> കീറിപ്പറിഞ്ഞ്… ഇപ്പോഴും നനവ് മാറിയിട്ടില്ല.",
+   "voiceover_en": "A black hood. Torn to shreds… and still wet.",
+   "delivery": "sharp lift on 'കറുത്ത ഒരു ഹുഡ്', then low and slow, eerie on 'ഇപ്പോഴും നനവ്'",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.05
+    }
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "flash",
+   "flicker": true,
+   "focus": "rajan",
+   "seats": {
+    "filled": [
+     10,
+     12,
+     13,
+     15,
+     16,
+     18
+    ],
+    "cast": {
+     "11": {
+      "id": "nurse",
+      "face": "neutral"
+     },
+     "14": {
+      "id": "rajan",
+      "face": "hidden",
+      "prop": "umbrella"
+     },
+     "17": {
+      "id": "shawl_man",
+      "face": "neutral"
+     }
+    },
+    "highlight": 14
+   },
+   "voiceover": "ബാബുവിന് ഓർമ്മ വന്നു. പതിനാലാം സീറ്റിലെ ആ മനുഷ്യൻ… തലയിൽ ഇട്ടിരുന്നത് ഇതേ ഹുഡ്!",
+   "voiceover_en": "Babu remembered. The man in seat fourteen… was wearing this very hood!",
+   "delivery": "memory tone, dreamy and slow, then a sudden rise of recognition on 'ഇതേ ഹുഡ്!'"
+  },
+  {
+   "loc": "toll_house",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "flash",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(400 1720)\"><ellipse cx=\"0\" cy=\"40\" rx=\"140\" ry=\"20\" fill=\"#000\" opacity=\".5\"/><path d=\"M-120 35 L-105 -70 L105 -70 L125 35Z\" fill=\"#b8a888\" stroke=\"#0b0d12\" stroke-width=\"7\"/><path d=\"M-105 -70 Q0 -40 105 -70\" stroke=\"#0b0d12\" stroke-width=\"7\" fill=\"#3a3226\"/><path d=\"M-100 -60 H100\" stroke=\"#6e6252\" stroke-width=\"5\" stroke-dasharray=\"10 8\"/><path d=\"M-60 -70 C-50 -140 50 -140 60 -70\" stroke=\"#5a4a36\" stroke-width=\"12\" fill=\"none\"/><rect x=\"-40\" y=\"-20\" width=\"80\" height=\"44\" rx=\"4\" fill=\"#2d5a3d\" stroke=\"#0b0d12\" stroke-width=\"4\"/><path d=\"M110 -40 L170 -10\" stroke=\"#0b0d12\" stroke-width=\"4\"/><g transform=\"rotate(18 180 0)\"><rect x=\"160\" y=\"-20\" width=\"70\" height=\"44\" rx=\"5\" fill=\"#f3e6c0\" stroke=\"#0b0d12\" stroke-width=\"5\"/><circle cx=\"172\" cy=\"2\" r=\"5\" fill=\"#0b0d12\"/></g></g></svg>",
+   "focus_xy": [
+    540,
+    1560
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 700,
+     "s": 0.9,
+     "pose": "kneel",
+     "face": "serious",
+     "prop": "torch",
+     "aim_at": [
+      400,
+      1700
+     ],
+     "flip": true
+    }
+   ],
+   "voiceover": "മുറിയുടെ മൂലയിൽ ഒരു തുണിസഞ്ചി. മീര അത് തുറന്നു. <short pause> അകം കാലി.",
+   "voiceover_en": "In the corner of the room, a cloth bag. Meera opened it. Empty inside.",
+   "delivery": "focused, quiet detective tone; short pause, then flat and puzzled on 'അകം മുഴുവൻ കാലി'",
+   "sfx": [
+    {
+     "name": "paper",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "loc": "toll_house",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "cut",
+   "insert": {
+    "type": "ticket",
+    "title": "CASH BAG",
+    "rows": [
+     [
+      "BANK",
+      "CO-OP BANK"
+     ],
+     [
+      "CASH",
+      "EMPTY"
+     ]
+    ]
+   },
+   "voiceover": "പക്ഷേ അതിലെ ടാഗ്… ടൗണിലെ ഒരു സഹകരണ ബാങ്കിന്റെ ക്യാഷ് ബാഗ്!",
+   "voiceover_en": "But the tag on it… a cash bag from a co-operative bank in town!",
+   "delivery": "building surprise, quicker; strong stress on 'ക്യാഷ് ബാഗ്!', last words low and heavy"
+  },
+  {
+   "loc": "toll_house",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.95,
+     "pose": "phone",
+     "face": "serious",
+     "prop": "phone",
+     "talk": true
+    }
+   ],
+   "voiceover": "മീര ഉടനെ ആ ബാങ്കിലേക്ക് വിളിച്ചു. ഹലോ… നിങ്ങളുടെ ബാങ്കിൽ നിന്ന് എന്തെങ്കിലും കാണാതായോ?",
+   "voiceover_en": "Meera immediately called that bank. Hello… is anything missing from your bank?",
+   "delivery": "brisk narrator, then Meera's voice: calm, firm, official, a slight urgency on the question",
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "loc": "bank",
+   "shot": "close",
+   "camera": "slow-push",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "varghese",
+     "x": 540,
+     "s": 0.95,
+     "pose": "phone",
+     "face": "serious",
+     "prop": "phone",
+     "talk": true
+    }
+   ],
+   "voiceover": "മറുതലയ്ക്കൽ മാനേജർ വർഗീസ്. മാഡം… ഞങ്ങളുടെ കാഷ്യർ രാജനെ ഇന്നലെ മുതൽ കാണാനില്ല.",
+   "voiceover_en": "On the other end, manager Varghese. Madam… our cashier Rajan has been missing since yesterday.",
+   "delivery": "Varghese's voice: smooth and controlled, a little too calm; slow on 'രാജനെ'"
+  },
+  {
+   "loc": "bank",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "black",
+   "insert": {
+    "type": "ticket",
+    "title": "CASHIER MISSING",
+    "rows": [
+     [
+      "NAME",
+      "RAJAN"
+     ],
+     [
+      "CASH",
+      "40 LAKH"
+     ]
+    ]
+   },
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 0.55,
+     "frac": true
+    }
+   ],
+   "voiceover": "കൂടെ… <long pause> ബാങ്കിലെ നാൽപ്പത് ലക്ഷം രൂപയും!",
+   "voiceover_en": "Along with him… forty lakh rupees from the bank!",
+   "delivery": "Varghese's voice low and slow, long pause, then 'നാൽപ്പത് ലക്ഷം രൂപയും!' lands hard"
+  }
+ ],
+ "thumbnail": {
+  "text": "**നാൽപ്പത് ലക്ഷം** എവിടെ?",
+  "scene": 5,
+  "at": 0.9
+ },
+ "caption": "ഒമ്പതാം വളവിലെ ടോൾ ഹൗസിൽ: നനഞ്ഞ കാൽപ്പാടുകൾ, കീറിയ ഹുഡ്, കാലിയായ ഒരു ബാങ്ക് ക്യാഷ് ബാഗ് 😨\nകാഷ്യർ രാജൻ ശരിക്കും പണവുമായി മുങ്ങിയതാണോ? നിങ്ങളുടെ ഊഹം കമന്റ് ചെയ്യൂ 👇\nഭാഗം 5 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ആ ഹുഡ് കീറിയത് എങ്ങനെയായിരിക്കും? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamthriller",
+  "#mysterystory",
+  "#avasanabus",
+  "#keralastories",
+  "#malayalamreels",
+  "#crimethriller"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original fiction, labelled as fiction on screen and in the caption. No real people, cases or companies: the bank is an unnamed, fictional co-operative bank 'in town' (no real town or bank is named or accused), and the money is only reported missing. The toll house and ghat bend are generic. SI Meera is shown as calm, methodical and respectful. No violence, weapons, blood or crime method; the torn hood and empty bag are only clues. No brands, politics, religion or community references."
+ }
+}
