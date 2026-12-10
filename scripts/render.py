@@ -81,31 +81,51 @@ def main():
         page.reload(); page.evaluate("document.fonts.ready")
 
         out = reel_dir / "reel.mp4"
-        # keep the file under ~4.5 MB (studio uploads above 5 MB are refused)
-        vk = max(200, min(900, int(4.3 * 8 * 1000 / total) - 110))
         try:
             import sfx as sfxmod
             sfxmod.make(reel_dir)
         except Exception as e:
             print("sound effects skipped:", e, flush=True)
         audio = mix_audio(reel_dir, [s["start"] for s in tim["scenes"]][1:], total)
+        # 1) lossless PNG frames -> near-lossless intermediate (no JPEG step, nothing lost yet)
+        master = reel_dir / "master.mkv"
         ff = subprocess.Popen([
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-            "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg", "-i", "-",
-            "-i", str(audio),
-            "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", f"{vk}k", "-bufsize", f"{vk*2}k", "-pix_fmt", "yuv420p",
-            "-c:a", "aac", "-b:a", "96k", "-shortest", "-movflags", "+faststart", str(out)],
+            "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "png", "-i", "-",
+            "-c:v", "libx264", "-preset", "ultrafast", "-crf", "6", "-pix_fmt", "yuv444p", str(master)],
             stdin=subprocess.PIPE)
         for i in range(frames):
             page.evaluate(f"renderAt({i / FPS:.4f})")
-            ff.stdin.write(page.screenshot(type="jpeg", quality=92))
+            ff.stdin.write(page.screenshot(type="png"))
             if i % (FPS * 5) == 0:
                 print(f"frame {i}/{frames}", flush=True)
         ff.stdin.close(); ff.wait()
         browser.close()
     if ff.returncode:
-        sys.exit("ffmpeg failed")
-    print("wrote", out)
+        sys.exit("ffmpeg failed (frames)")
+    encode(master, audio, out, total, cfg)
+    master.unlink(missing_ok=True)
+    print("wrote", out, f"{out.stat().st_size / 1e6:.2f} MB")
+
+
+def encode(src, audio, out, total, cfg):
+    """2) two-pass x264 (slow, tuned for animation) that fills the upload budget exactly.
+    The studio refuses uploads above ~5 MB, so the bitrate is set from `max_upload_mb` in config.json:
+    raise that number when the studio accepts bigger files and every reel gets sharper automatically."""
+    budget = float(cfg.get("max_upload_mb", 4.9)) * 0.93          # safety margin for container overhead
+    ak = 64 if budget < 8 else 128
+    vk = max(250, min(8000, int(budget * 8000 / total) - ak - 12))
+    log = str(out.with_suffix("")) + "-2pass"
+    common = ["-c:v", "libx264", "-preset", "slow", "-tune", "animation", "-profile:v", "high",
+              "-b:v", f"{vk}k", "-maxrate", f"{int(vk * 2)}k", "-bufsize", f"{vk * 4}k",
+              "-g", str(FPS * 2), "-pix_fmt", "yuv420p", "-passlogfile", log]
+    base = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", str(src)]
+    subprocess.run(base + common + ["-pass", "1", "-an", "-f", "null", os.devnull], check=True)
+    subprocess.run(base + ["-i", str(audio)] + common + ["-pass", "2", "-map", "0:v", "-map", "1:a",
+                   "-c:a", "aac", "-b:a", f"{ak}k", "-ar", "48000", "-shortest", "-movflags", "+faststart", str(out)], check=True)
+    for f in Path(log).parent.glob(Path(log).name + "*"):
+        f.unlink(missing_ok=True)
+    print(f"encoded {vk} kbps video + {ak} kbps audio", flush=True)
 
 
 if __name__ == "__main__":

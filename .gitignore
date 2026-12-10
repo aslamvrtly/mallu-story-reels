@@ -8,3 +8,6 @@ reels/**/mix.wav
 reels/**/thumbnail.jpg
 .tts-cache/
 reels/*/sfx.wav
+reels/**/master.mkv
+reels/**/*-2pass*
+reels/**/reel_small.mp4

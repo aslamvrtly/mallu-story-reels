@@ -32,5 +32,6 @@
   ],
   "episodes_per_series": 10,
   "subtitles": false,
-  "min_seconds": 60
+  "min_seconds": 60,
+  "max_upload_mb": 4.9
 }

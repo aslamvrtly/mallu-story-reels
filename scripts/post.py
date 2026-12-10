@@ -26,21 +26,27 @@ def cover_jpg(reel_dir):
     return jpg
 
 
-MAX_BYTES = 4_900_000   # the studio refuses uploads above ~5 MB (HTTP 413)
+def max_bytes():
+    """Upload limit of the studio (HTTP 413 above it). Set `max_upload_mb` in config.json."""
+    cfg = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    return int(float(cfg.get("max_upload_mb", 4.9)) * 1_000_000)
 
 
 def shrink(mp4):
-    """Re-encode the video to fit the studio's upload limit if needed."""
+    """Safety net only: render.py already encodes to fit. Re-encode (two-pass, slow) if the file is still too big."""
+    limit = max_bytes()
     size = mp4.stat().st_size
-    if size <= MAX_BYTES:
+    if size <= limit:
         return
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import render
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
                                capture_output=True, text=True).stdout.strip() or 60)
-    vk = max(150, int(4.5 * 8000 / dur) - 90)
     tmp = mp4.with_name("reel_small.mp4")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp4), "-c:v", "libx264", "-preset", "veryfast",
-                    "-b:v", f"{vk}k", "-maxrate", f"{vk}k", "-bufsize", f"{vk * 2}k", "-pix_fmt", "yuv420p",
-                    "-c:a", "aac", "-b:a", "80k", "-movflags", "+faststart", str(tmp)], check=True)
+    aud = mp4.with_name("reel_audio.m4a")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp4), "-vn", "-c:a", "copy", str(aud)], check=True)
+    render.encode(mp4, aud, tmp, dur, {"max_upload_mb": limit / 1e6 * 0.92})
+    aud.unlink(missing_ok=True)
     print(f"video {size / 1e6:.1f} MB -> {tmp.stat().st_size / 1e6:.1f} MB to fit the upload limit", flush=True)
     tmp.replace(mp4)
 

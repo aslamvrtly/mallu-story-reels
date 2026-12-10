@@ -425,7 +425,7 @@ window.renderAt=function(t){
   // episode badge (first 3 s)
   const eb=t<3.2?easeOut(t/0.4)*clamp((3.2-t)/0.4):0; $('#ep').style.opacity=eb; $('#ep').style.transform=`translateY(${(1-eb)*-20}px)`;
   $('#fic').style.opacity=t<4.2?clamp((4.2-t)/0.4):0;
-  $('#grain').style.backgroundPosition=`${Math.floor(rnd(Math.floor(t*15),1)*256)}px ${Math.floor(rnd(Math.floor(t*15),2)*256)}px`;
+  // grain stays still: moving full-frame noise eats the small upload bitrate and turns the picture to mush
   const ep=ENDC?clamp((t-ENDS)/0.4):0; $('#end').style.opacity=ep; $('#end .a').style.transform=`scale(${0.92+0.08*easeOut((t-ENDS)/0.8)})`;
   $('#bars').style.opacity=1;
 };
