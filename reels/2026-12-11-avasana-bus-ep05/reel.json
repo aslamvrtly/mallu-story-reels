@@ -1,0 +1,382 @@
+{
+ "series": "avasana-bus",
+ "episode": 5,
+ "title": "അവസാന ബസ് | ഭാഗം 5: പാതിരാ ഫോൺ",
+ "title_en": "The Midnight Call",
+ "summary_en": "That evening, in the rain, SI Meera visits the house of the missing cashier Rajan and meets his wife Sheela. Sheela, who has cried all night, insists her husband is no thief and would never take a single rupee. She says Rajan looked terrified when he left the bank yesterday, as if someone was following him. Late last night he called her and whispered: 'If anyone asks, I was never on that bus,' and then the line went dead. Meera checks Sheela's phone: the call came at 11:52 pm from an unknown number — and Meera recognises it from her statement file. It is conductor Babu's phone number.",
+ "publish_at": "2026-12-11T16:00:00+05:30",
+ "voice_style": "a gripping radio-drama storyteller with strong modulation: low and slow for suspense, near-whispers for eerie moments, warm and sad for Sheela's grief, a sharp rise on every reveal, a different voice for each character's words",
+ "explain_en": "1) Recap: the 'CASHIER MISSING' slip fills the screen, 'NAME: RAJAN' and '40 LAKH' circled in red. 2) Hard cut: Rajan's house at evening in the rain; SI Meera walks in from the left holding a file, Rajan's wife Sheela (purple saree) waits on the verandah. 3) Close-up of Sheela, sad, eyes red from crying. 4) Medium shot of Meera with her file, gently asking where Rajan went with the forty lakh. 5) Hard cut: close-up of Sheela, angry and hurt: 'My Rajan is no thief!' 6) White flash to a memory at the bank: Rajan, scared, clutching his bag, while manager Varghese stands behind with arms crossed, watching. 7) Flash back: close-up of Sheela holding her phone, frightened, describing last night's call. 8) White flash inside the bus: the hooded man in seat 14 (lit number plate) holding a phone to his ear, the nurse in 11 and the old man in the shawl in 17 nearby; tube light flickers. 9) Hard cut: close-up of Meera, shocked: 'Never on the bus? Show me that phone.' 10) The call record fills the screen: 'INCOMING CALL', 'TIME 11:52 PM' and 'NUMBER UNKNOWN' circled. 11) Close-up of Meera reading her file, recognising the number. 12) Dip to black: her 'STATEMENT FILE' fills the screen: '11:52 PM — SAME NUMBER' and then 'PHONE OF: BABU' circled in red, with a deep boom. End card: 'To be continued… Part 6 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "bank",
+   "shot": "wide",
+   "camera": "push-in",
+   "insert": {
+    "type": "ticket",
+    "title": "CASHIER MISSING",
+    "rows": [
+     [
+      "NAME",
+      "RAJAN"
+     ],
+     [
+      "CASH",
+      "40 LAKH"
+     ]
+    ]
+   },
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… കാഷ്യർ രാജനെ കാണാനില്ല, ഒപ്പം നാൽപ്പത് ലക്ഷവും. അവൻ ശരിക്കും കള്ളനാണോ?",
+   "voiceover_en": "In the last part… cashier Rajan is missing, and so is forty lakh. Is he really a thief?",
+   "delivery": "low, intimate recap; weight on 'നാൽപ്പത് ലക്ഷം', final question hushed and hanging"
+  },
+  {
+   "loc": "rajan_house",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "cut",
+   "mood": "rain",
+   "fx": [
+    "rain"
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 330,
+     "s": 0.86,
+     "pose": "walk",
+     "face": "serious",
+     "prop": "file",
+     "enter": "left"
+    },
+    {
+     "id": "sheela",
+     "x": 760,
+     "s": 0.86,
+     "pose": "idle",
+     "face": "sad",
+     "flip": true
+    }
+   ],
+   "voiceover": "അന്ന് വൈകുന്നേരം. തോരാത്ത മഴ. മീര രാജന്റെ വീട്ടുമുറ്റത്തെത്തി. വരാന്തയിൽ അവന്റെ ഭാര്യ ഷീല.",
+   "voiceover_en": "That evening. Endless rain. Meera reached Rajan's house. On the verandah, his wife Sheela.",
+   "delivery": "calm, steady narration with the rain; softer and sadder on 'അവന്റെ ഭാര്യ ഷീല'",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "loc": "rajan_house",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "rain",
+   "fx": [
+    "rain"
+   ],
+   "chars": [
+    {
+     "id": "sheela",
+     "x": 540,
+     "s": 0.95,
+     "pose": "idle",
+     "face": "sad"
+    }
+   ],
+   "voiceover": "കരഞ്ഞു കലങ്ങിയ കണ്ണുകൾ. രാത്രി മുഴുവൻ അവൾ ഉറങ്ങിയിട്ടില്ല.",
+   "voiceover_en": "Eyes swollen from crying. She hadn't slept all night.",
+   "delivery": "gentle, slow, sympathetic; a soft sigh before the second sentence"
+  },
+  {
+   "loc": "rajan_house",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "cut",
+   "mood": "rain",
+   "fx": [
+    "rain"
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.92,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "file",
+     "talk": true
+    }
+   ],
+   "voiceover": "മീര പതുക്കെ ചോദിച്ചു. ഷീലേ… നാൽപ്പത് ലക്ഷവുമായി രാജൻ എങ്ങോട്ടാണ് പോയത്?",
+   "voiceover_en": "Meera asked gently. Sheela… where did Rajan go with the forty lakh?",
+   "delivery": "Meera's voice: calm, quiet, firm but kind; slight pressure on 'എങ്ങോട്ടാണ്'"
+  },
+  {
+   "loc": "rajan_house",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "rain",
+   "fx": [
+    "rain"
+   ],
+   "chars": [
+    {
+     "id": "sheela",
+     "x": 540,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "angry",
+     "talk": true
+    }
+   ],
+   "voiceover": "എന്റെ രാജേട്ടൻ കള്ളനല്ല മാഡം! ആരുടെയും ഒരു രൂപ പോലും ആള് എടുക്കില്ല!",
+   "voiceover_en": "My Rajan is no thief, madam! He would never take even one rupee from anyone!",
+   "delivery": "Sheela's voice: bursting out, hurt and angry, faster; strong stress on 'കള്ളനല്ല'",
+   "sfx": [
+    "hit"
+   ]
+  },
+  {
+   "loc": "bank",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "flash",
+   "focus": "rajan",
+   "chars": [
+    {
+     "id": "varghese",
+     "x": 610,
+     "s": 0.8,
+     "pose": "cross",
+     "face": "serious",
+     "flip": true
+    },
+    {
+     "id": "rajan",
+     "x": 380,
+     "s": 0.92,
+     "pose": "hold",
+     "face": "scared",
+     "prop": "bag"
+    }
+   ],
+   "voiceover": "ഇന്നലെ ബാങ്കിൽ നിന്ന് ഇറങ്ങുമ്പോൾ ആള് വല്ലാതെ പേടിച്ചിരുന്നു. ആരോ പിന്നാലെയുണ്ടെന്ന പോലെ.",
+   "voiceover_en": "Yesterday, when he left the bank, he was terribly scared. As if someone was following him.",
+   "delivery": "Sheela's voice, memory tone: slow, uneasy, dropping low on 'ആരോ പിന്നാലെയുണ്ടെന്ന'",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.5,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "rajan_house",
+   "shot": "close",
+   "camera": "slow-push",
+   "transition": "flash",
+   "mood": "rain",
+   "fx": [
+    "rain"
+   ],
+   "chars": [
+    {
+     "id": "sheela",
+     "x": 540,
+     "s": 0.95,
+     "pose": "phone",
+     "face": "scared",
+     "prop": "phone",
+     "talk": true
+    }
+   ],
+   "voiceover": "രാത്രി ഒരു ഫോൺ വന്നു മാഡം. രാജേട്ടന്റെ ശബ്ദം. വളരെ പതുക്കെ… പേടിച്ച്.",
+   "voiceover_en": "Last night a call came, madam. Rajan's voice. Very low… frightened.",
+   "delivery": "Sheela's voice: hushed, trembling; slow, near-whisper on 'വളരെ പതുക്കെ'",
+   "sfx": [
+    {
+     "name": "buzz",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "flash",
+   "flicker": true,
+   "focus": "rajan",
+   "seats": {
+    "filled": [
+     10,
+     12,
+     13,
+     15,
+     16,
+     18
+    ],
+    "cast": {
+     "11": {
+      "id": "nurse",
+      "face": "neutral"
+     },
+     "14": {
+      "id": "rajan",
+      "face": "hidden",
+      "prop": "phone"
+     },
+     "17": {
+      "id": "shawl_man",
+      "face": "neutral"
+     }
+    },
+    "highlight": 14
+   },
+   "voiceover": "<whispers> ആരെങ്കിലും ചോദിച്ചാൽ… ഞാൻ ആ ബസ്സിൽ ഉണ്ടായിരുന്നില്ല. അത്രമാത്രം പറഞ്ഞു. ഫോൺ കട്ടായി.",
+   "voiceover_en": "If anyone asks… I was never on that bus. That's all he said. The line went dead.",
+   "delivery": "Rajan's voice: urgent whisper, slow and secret; then narrator flat and sudden on 'ഫോൺ കട്ടായി'",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.85,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "rajan_house",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "rain",
+   "fx": [
+    "rain"
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.95,
+     "pose": "think",
+     "face": "shock",
+     "talk": true
+    }
+   ],
+   "voiceover": "മീര ഞെട്ടി. ബസ്സിൽ ഉണ്ടായിരുന്നില്ലെന്നോ? ആ ഫോൺ ഒന്ന് കാണിക്കൂ.",
+   "voiceover_en": "Meera was stunned. Never on the bus? Show me that phone.",
+   "delivery": "quick sharp lift on 'ഞെട്ടി'; Meera's voice: puzzled, then firm and urgent"
+  },
+  {
+   "loc": "rajan_house",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "cut",
+   "insert": {
+    "type": "ticket",
+    "title": "INCOMING CALL",
+    "rows": [
+     [
+      "TIME",
+      "11:52 PM"
+     ],
+     [
+      "NUMBER",
+      "UNKNOWN"
+     ]
+    ]
+   },
+   "voiceover": "ഇന്നലെ രാത്രി, പതിനൊന്നേ അമ്പത്തിരണ്ടിന്. ഷീലയ്ക്ക് അറിയാത്ത ഒരു നമ്പർ.",
+   "voiceover_en": "Last night, at eleven fifty-two. A number Sheela didn't know.",
+   "delivery": "slow, precise, each number placed carefully; low and curious on 'അറിയാത്ത ഒരു നമ്പർ'",
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "loc": "rajan_house",
+   "shot": "close",
+   "camera": "slow-push",
+   "mood": "rain",
+   "fx": [
+    "rain"
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.95,
+     "pose": "read",
+     "face": "serious",
+     "prop": "file"
+    }
+   ],
+   "voiceover": "പക്ഷേ മീരയ്ക്ക് ആ നമ്പർ പരിചയമുണ്ട്. അവൾ ഫയൽ തുറന്ന് ഒത്തുനോക്കി.",
+   "voiceover_en": "But Meera knew that number. She opened her file and checked.",
+   "delivery": "tension rising, quieter and slower; dread building on 'പരിചയമുണ്ട്'",
+   "sfx": [
+    {
+     "name": "paper",
+     "at": 1.2
+    }
+   ]
+  },
+  {
+   "loc": "rajan_house",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "black",
+   "insert": {
+    "type": "ticket",
+    "title": "STATEMENT FILE",
+    "rows": [
+     [
+      "11:52 PM",
+      "SAME NUMBER"
+     ],
+     [
+      "PHONE OF",
+      "BABU"
+     ]
+    ]
+   },
+   "voiceover": "ആ നമ്പർ… <long pause> കണ്ടക്ടർ ബാബുവിന്റേത്!",
+   "voiceover_en": "That number… belongs to conductor Babu!",
+   "delivery": "near-whisper, long pause, then 'ബാബുവിന്റേത്!' hits hard",
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 0.55,
+     "frac": true
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "വിളിച്ചത് **ബാബുവിന്റെ ഫോണിൽ** നിന്ന്!",
+  "scene": 7,
+  "at": 0.9
+ },
+ "caption": "'ആരെങ്കിലും ചോദിച്ചാൽ… ഞാൻ ആ ബസ്സിൽ ഉണ്ടായിരുന്നില്ല.' പാതിരാത്രി രാജന്റെ ഫോൺ… പക്ഷേ ആ കോൾ വന്നത് കണ്ടക്ടർ ബാബുവിന്റെ നമ്പറിൽ നിന്ന് 😨\nബാബു എന്തെങ്കിലും ഒളിക്കുന്നുണ്ടോ? നിങ്ങളുടെ ഊഹം കമന്റ് ചെയ്യൂ 👇\nഭാഗം 6 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "രാജൻ എന്തിനാണ് 'ഞാൻ ബസ്സിൽ ഉണ്ടായിരുന്നില്ല' എന്ന് പറയാൻ പറഞ്ഞത്? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamthriller",
+  "#mysterystory",
+  "#avasanabus",
+  "#keralastories",
+  "#malayalamreels",
+  "#crimethriller"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original fiction, labelled as fiction on screen and in the caption. No real people, cases, banks or companies; the bank stays an unnamed fictional co-operative bank, the house is generic, and the phone number is never shown (only 'UNKNOWN' / 'SAME NUMBER'). SI Meera questions the worried wife gently and respectfully; Sheela is shown with dignity. No violence, weapons, blood or crime method; the call is only a clue. No brands, politics, religion or community references."
+ }
+}
