@@ -1,0 +1,382 @@
+{
+ "series": "avasana-bus",
+ "episode": 7,
+ "title": "അവസാന ബസ് | ഭാഗം 7: ലോക്കറിലെ സത്യം",
+ "title_en": "The Cash Count",
+ "summary_en": "The next morning SI Meera goes straight to the bank, where manager Varghese welcomes her with a big smile and sadly calls Rajan a good man ruined by money. When Meera asks who the man in the grey shawl talking to him on the CCTV was, Varghese pauses for a second and then smoothly says he was just a customer. The answer comes too fast, so Meera orders the safe to be counted in front of her. The forty lakh rupees Rajan supposedly ran away with are all still in the safe — Rajan took nothing. Then the old ledgers show that for six months the villagers' deposits were written in the books but the money never reached the bank, and Varghese's smile disappears for a moment. That night, alone at the Lakkidi bus stop, conductor Babu gets a message from an unknown number: 'Bend 9. Tonight. 11:40.'",
+ "publish_at": "2026-12-13T16:00:00+05:30",
+ "voice_style": "a gripping radio-drama storyteller with strong modulation: oily and over-friendly for Varghese, cool and sharp for Meera, slow and hushed when the numbers are revealed, a sudden rise on every discovery, a whisper before the final message",
+ "explain_en": "1) Recap: the bank CCTV frame again (white corner marks, blinking red record light): the beardless 'old man' in the grey shawl talking to manager Varghese. 2) Hard cut: the bank in the morning; Varghese stands smiling with open arms as SI Meera walks in from the left. 3) Close-up of Varghese, smirking and gesturing, calling Rajan a good man ruined by money. 4) Hard cut: close-up of Meera holding up a photo (the CCTV print), asking who the man in the shawl was. 5) Medium shot of Varghese with a sly shrug: 'just a customer'. 6) Medium shot of Meera pointing firmly: count the money in the safe, right now. 7) The 'CASH COUNT' slip fills the screen: 'IN SAFE: 40 LAKH' and 'MISSING: NIL' circled in red. 8) Close-up of Meera in shock: so Rajan took nothing! 9) The 'DEPOSIT LEDGER' slip fills the screen: 'ENTRIES: FAKE' and 'SINCE: 6 MONTHS' circled. 10) Close-up of Varghese, arms crossed, the smile gone; heartbeat. 11) Hard cut: the Lakkidi bus stop at night in the rain; Babu alone, looking at his buzzing phone. 12) Dip to black: the 'NEW MESSAGE' slip: 'BEND 9', 'TONIGHT', '11:40 PM' circled one after another; deep boom. End card: 'To be continued… Part 8 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "bank",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "indoor",
+   "focus": "shawl_man",
+   "chars": [
+    {
+     "id": "shawl_man",
+     "x": 370,
+     "s": 0.9,
+     "pose": "gesture",
+     "face": "sly",
+     "look": {
+      "beard": false,
+      "hair": "short",
+      "hair_color": "#1c1410"
+     }
+    },
+    {
+     "id": "varghese",
+     "x": 720,
+     "s": 0.9,
+     "pose": "cross",
+     "face": "smirk",
+     "flip": true
+    }
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"none\" stroke=\"#e8f0ff\" stroke-width=\"8\" opacity=\".8\"><path d=\"M60 420 V300 H180\"/><path d=\"M900 300 H1020 V420\"/><path d=\"M60 1500 V1620 H180\"/><path d=\"M900 1620 H1020 V1500\"/></g><circle cx=\"120\" cy=\"370\" r=\"22\" fill=\"#ff2a2a\"><animate attributeName=\"opacity\" values=\"1;0.2;1\" dur=\"1s\" repeatCount=\"indefinite\"/></circle><g stroke=\"#bcd0ff\" stroke-width=\"2\" opacity=\".10\"><path d=\"M0 340 H1080 M0 420 H1080 M0 500 H1080 M0 580 H1080 M0 660 H1080 M0 740 H1080 M0 820 H1080 M0 900 H1080 M0 980 H1080 M0 1060 H1080 M0 1140 H1080 M0 1220 H1080 M0 1300 H1080 M0 1380 H1080 M0 1460 H1080 M0 1540 H1080\"/></g></svg>",
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… താടിയില്ലാത്ത ആ വൃദ്ധൻ, ബാങ്ക് മാനേജരുടെ കൂടെ. എന്ത് ബന്ധം?",
+   "voiceover_en": "In the last part… that 'old man', without his beard, with the bank manager. What links them?",
+   "delivery": "low, intimate recap; weight on 'താടിയില്ലാത്ത', the closing question hushed and hanging",
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "loc": "bank",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "cut",
+   "mood": "indoor",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 320,
+     "s": 0.88,
+     "pose": "walk",
+     "face": "serious",
+     "enter": "left"
+    },
+    {
+     "id": "varghese",
+     "x": 740,
+     "s": 0.88,
+     "pose": "wave",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "പിറ്റേന്ന് രാവിലെ മീര നേരെ ബാങ്കിലെത്തി. മാനേജർ വർഗീസ് വലിയ ചിരിയോടെ സ്വീകരിച്ചു.",
+   "voiceover_en": "The next morning Meera went straight to the bank. Manager Varghese welcomed her with a big smile.",
+   "delivery": "brisk, purposeful narration; a slightly ironic lift on 'വലിയൊരു ചിരിയോടെ'",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "loc": "bank",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "indoor",
+   "chars": [
+    {
+     "id": "varghese",
+     "x": 540,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "smirk",
+     "talk": true
+    }
+   ],
+   "voiceover": "വരൂ മാഡം! രാജൻ… പാവം, നല്ലവനായിരുന്നു. പക്ഷേ പണം കണ്ടാൽ ആരും മാറും.",
+   "voiceover_en": "Come in, madam! Rajan… poor man, he was a good fellow. But money changes anyone.",
+   "delivery": "Varghese's voice: oily, over-friendly, fake sadness on 'പാവം'; smooth and slow on the last line"
+  },
+  {
+   "loc": "bank",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "indoor",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.95,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "photo",
+     "talk": true
+    }
+   ],
+   "voiceover": "എങ്കിൽ പറയൂ… ഇന്നലെ നിങ്ങളോട് സംസാരിച്ച ആ ഷാൾക്കാരൻ ആരാണ്?",
+   "voiceover_en": "Then tell me… the man in the shawl who talked to you yesterday — who is he?",
+   "delivery": "Meera's voice: cool and quiet, then sharp and pointed on 'ആരാണ്?'",
+   "sfx": [
+    {
+     "name": "paper",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "loc": "bank",
+   "shot": "medium",
+   "camera": "slow-push",
+   "mood": "indoor",
+   "chars": [
+    {
+     "id": "varghese",
+     "x": 540,
+     "s": 0.92,
+     "pose": "shrug",
+     "face": "sly",
+     "talk": true
+    }
+   ],
+   "voiceover": "<short pause> ഓ, അതോ? ഒരു കസ്റ്റമർ. ദിവസവും നൂറു പേർ വരും മാഡം.",
+   "voiceover_en": "Oh, him? Just a customer. A hundred people come in every day, madam.",
+   "delivery": "Varghese's voice: a tiny hesitation, then too quick and too smooth, a light fake laugh on 'ഓ, അതോ?'"
+  },
+  {
+   "loc": "bank",
+   "shot": "medium",
+   "camera": "push-in",
+   "mood": "indoor",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.92,
+     "pose": "point",
+     "face": "angry",
+     "talk": true
+    }
+   ],
+   "voiceover": "മറുപടി വളരെ വേഗത്തിൽ. മീര പറഞ്ഞു: ലോക്കറിലെ പണം ഇപ്പോൾ തന്നെ എണ്ണണം!",
+   "voiceover_en": "The answer came too fast. Meera said: count the money in the safe, right now!",
+   "delivery": "first half narrator, suspicious; then Meera's voice, firm and commanding, hard stress on 'ഇപ്പോൾ തന്നെ'",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.55,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "bank",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "indoor",
+   "insert": {
+    "type": "ticket",
+    "title": "CASH COUNT",
+    "rows": [
+     [
+      "IN SAFE",
+      "40 LAKH"
+     ],
+     [
+      "MISSING",
+      "NIL"
+     ]
+    ]
+   },
+   "voiceover": "ഉച്ചയോടെ എണ്ണിത്തീർന്നു. നാൽപ്പത് ലക്ഷം… മുഴുവനും ലോക്കറിൽ! ഒരു രൂപ പോലും കുറവില്ല!",
+   "voiceover_en": "By noon the count was done. Forty lakh… all of it in the safe! Not a single rupee missing!",
+   "delivery": "slow, counting suspense, then rising amazement on 'മുഴുവനും ലോക്കറിൽ തന്നെ!'",
+   "sfx": [
+    {
+     "name": "paper",
+     "at": 0.2
+    },
+    {
+     "name": "tick",
+     "at": 1.2
+    },
+    {
+     "name": "tick",
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "loc": "bank",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "indoor",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.95,
+     "pose": "think",
+     "face": "shock",
+     "talk": true
+    }
+   ],
+   "voiceover": "<gasp> അപ്പോൾ രാജൻ ഒന്നും എടുത്തിട്ടില്ല! പിന്നെ എന്തിന് അയാളെ കള്ളനാക്കി?",
+   "voiceover_en": "So Rajan took nothing! Then why make him out to be a thief?",
+   "delivery": "Meera's voice: shocked realisation, quick; the question slower and darker"
+  },
+  {
+   "loc": "bank",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "indoor",
+   "insert": {
+    "type": "ticket",
+    "title": "DEPOSIT LEDGER",
+    "rows": [
+     [
+      "ENTRIES",
+      "FAKE"
+     ],
+     [
+      "SINCE",
+      "6 MONTHS"
+     ]
+    ]
+   },
+   "voiceover": "പഴയ ലെഡ്ജറുകളിൽ… ആറു മാസമായി നാട്ടുകാരുടെ നിക്ഷേപങ്ങൾ കണക്കിൽ മാത്രം. പണം എവിടെയുമില്ല!",
+   "voiceover_en": "In the old ledgers… for six months the villagers' deposits exist only on paper. The money is nowhere!",
+   "delivery": "low and grave, slowing down; a hard drop on 'പണം എവിടെയുമില്ല!'",
+   "sfx": [
+    {
+     "name": "paper",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "loc": "bank",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "indoor",
+   "chars": [
+    {
+     "id": "varghese",
+     "x": 540,
+     "s": 0.95,
+     "pose": "cross",
+     "face": "serious"
+    }
+   ],
+   "voiceover": "ഒരു നിമിഷം… വർഗീസിന്റെ മുഖത്തെ ചിരി മാഞ്ഞു.",
+   "voiceover_en": "For one moment… the smile vanished from Varghese's face.",
+   "delivery": "near-whisper, slow, a long beat after 'ഒരു നിമിഷം…', then 'ചിരി മാഞ്ഞു' low and cold",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.3,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "bus_stop",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "cut",
+   "fx": [
+    "rain"
+   ],
+   "chars": [
+    {
+     "id": "babu",
+     "x": 540,
+     "s": 0.92,
+     "pose": "phone",
+     "face": "scared",
+     "prop": "phone"
+    }
+   ],
+   "voiceover": "അന്ന് രാത്രി, ബസ് സ്റ്റോപ്പിൽ ബാബു ഒറ്റയ്ക്ക്. പെട്ടെന്ന്… ഫോൺ വിറച്ചു.",
+   "voiceover_en": "That night, Babu alone at the bus stop. Suddenly… his phone buzzed.",
+   "delivery": "tense and hushed, slower; a sudden jolt on 'പെട്ടെന്ന്'",
+   "sfx": [
+    {
+     "name": "buzz",
+     "at": 0.75,
+     "frac": true
+    },
+    {
+     "name": "thunder_far",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "loc": "bus_stop",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "black",
+   "fx": [
+    "rain"
+   ],
+   "insert": {
+    "type": "ticket",
+    "title": "NEW MESSAGE",
+    "rows": [
+     [
+      "PLACE",
+      "BEND 9"
+     ],
+     [
+      "WHEN",
+      "TONIGHT"
+     ],
+     [
+      "TIME",
+      "11:40 PM"
+     ]
+    ]
+   },
+   "voiceover": "അറിയാത്ത നമ്പറിൽ നിന്ന് ഒരു മെസ്സേജ്… <long pause> ഒമ്പതാം വളവ്. ഇന്ന് രാത്രി. പതിനൊന്ന് നാൽപ്പത്!",
+   "voiceover_en": "A message from an unknown number… Bend nine. Tonight. Eleven forty!",
+   "delivery": "whisper, long pause, then each part of the message slow and heavy; '…നാൽപ്പത്!' hits hard",
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.3
+    },
+    {
+     "name": "boom",
+     "at": 0.85,
+     "frac": true
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "പണം **ലോക്കറിൽ തന്നെ!**",
+  "scene": 6,
+  "at": 0.9
+ },
+ "caption": "രാജൻ കൊണ്ടുപോയെന്ന് പറഞ്ഞ നാൽപ്പത് ലക്ഷം… ലോക്കറിൽ തന്നെ! അപ്പോൾ ബാങ്കിലെ പണം ആര് എടുത്തു? 😨\nബാബുവിന് വന്ന ആ മെസ്സേജ് ആരുടേതായിരിക്കും? നിങ്ങളുടെ ഊഹം കമന്റ് ചെയ്യൂ 👇\nഭാഗം 8 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ബാബു ഒമ്പതാം വളവിലേക്ക് പോകണോ, അതോ മീരയോട് പറയണോ? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamthriller",
+  "#mysterystory",
+  "#avasanabus",
+  "#keralastories",
+  "#malayalamreels",
+  "#crimethriller"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original fiction, labelled as fiction on screen and in the caption. The bank stays an unnamed fictional co-operative bank; no real people, banks, companies, phone numbers or cases. The fraud is only shown as a result (fake ledger entries, money missing) with no method explained. SI Meera investigates politely and lawfully (asks questions, has the safe counted, checks ledgers); nobody is harmed, no weapons, blood or violence. Lakkidi is only a neutral setting (a bus stop). No brands, politics, religion or community references; nothing is mocked."
+ }
+}
