@@ -1,0 +1,403 @@
+{
+ "series": "avasana-bus",
+ "episode": 8,
+ "title": "അവസാന ബസ് | ഭാഗം 8: ഒമ്പതാം വളവിലെ കെണി",
+ "title_en": "The Trap at Bend Nine",
+ "summary_en": "Babu runs to the police station with the mysterious message, and SI Meera decides to go to bend nine — but not alone and not unprepared. At eleven that night, with no lights and no siren, Meera and Babu hide in the dark beside the old toll house while the rain pours. Babu whispers that 11:40 is exactly when the last bus passes this bend every night. At exactly 11:40 the last bus comes out of the fog and, though nobody waved it down, it stops at bend nine and its door slowly opens. Meera climbs in with her torch: every seat is empty. But then her torchlight falls on seat fourteen — someone is sitting there.",
+ "publish_at": "2026-12-14T16:00:00+05:30",
+ "voice_style": "a gripping radio-drama storyteller building slow suspense: hushed and patient during the stake-out, trembling whispers for Babu, calm steel for Meera, sudden jolts when the bus appears, a near-silent whisper before the final reveal",
+ "explain_en": "1) Recap: the 'NEW MESSAGE' slip again — 'BEND 9', 'TONIGHT', '11:40 PM' circled. 2) Hard cut: the police station; Babu hurries in from the left holding his phone, Meera stands thinking. 3) Close-up of Meera holding the phone: 'we'll go, but not alone'. 4) Hard cut: the rainy ghat road at bend nine at night, the old stone toll house on the right; Meera crouches on the left with Babu behind her. 5) Close-up of a frightened Babu whispering that 11:40 is when the last bus passes. 6) Hard cut: close-up of Meera crouching, whispering 'don't move'. 7) Lightning flash: the empty bend and toll house in rain and fog, camera panning; heartbeat. 8) The last bus comes out of the fog with its headlights and stops at the bend (air brakes). 9) Hard cut: medium shot of the stopped bus as its front door stands open. 10) Hard cut: inside the bus, all seats empty; Meera walks in from the right with her torch. 11) Close-up of a shocked Babu: he isn't the conductor tonight, so why did the bus stop? 12) Dip to black: close-up of seat 14 lit up, a hooded figure with a hidden face sitting there; deep boom. End card: 'To be continued… Part 9 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "bus_stop",
+   "shot": "wide",
+   "camera": "push-in",
+   "fx": [
+    "rain"
+   ],
+   "insert": {
+    "type": "ticket",
+    "title": "NEW MESSAGE",
+    "rows": [
+     [
+      "PLACE",
+      "BEND 9"
+     ],
+     [
+      "WHEN",
+      "TONIGHT"
+     ],
+     [
+      "TIME",
+      "11:40 PM"
+     ]
+    ]
+   },
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… ഒമ്പതാം വളവ്, ഇന്ന് രാത്രി. ആരാണ് ആ മെസ്സേജ് അയച്ചത്?",
+   "voiceover_en": "In the last part… Bend nine, tonight. Who sent that message?",
+   "delivery": "low, hushed recap; each part of the message slow, the final question hanging",
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "loc": "police_station",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "babu",
+     "x": 300,
+     "s": 0.88,
+     "pose": "phone",
+     "face": "scared",
+     "prop": "phone",
+     "enter": "left"
+    },
+    {
+     "id": "meera",
+     "x": 740,
+     "s": 0.88,
+     "pose": "think",
+     "face": "serious",
+     "flip": true
+    }
+   ],
+   "voiceover": "ബാബു ഫോണുമായി നേരെ സ്റ്റേഷനിലേക്ക് ഓടി. മീര മെസ്സേജ് പലവട്ടം വായിച്ചു.",
+   "voiceover_en": "Babu ran straight to the station with his phone. Meera read the message again and again.",
+   "delivery": "quick and breathless at first, then slower and thoughtful on 'പലവട്ടം വായിച്ചു'",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "loc": "police_station",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.95,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "phone",
+     "talk": true
+    }
+   ],
+   "voiceover": "ആരോ നമ്മളെ അങ്ങോട്ട് വിളിക്കുകയാണ്. ശരി… നമ്മൾ പോകും. പക്ഷേ ഒറ്റയ്ക്കല്ല.",
+   "voiceover_en": "Someone is calling us there. Fine… we'll go. But not alone.",
+   "delivery": "Meera's voice: calm and low, a small pause after 'ശരി…', firm resolve on 'ഒറ്റയ്ക്കല്ല'"
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "cut",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "fog"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"710\" cy=\"1522\" rx=\"230\" ry=\"22\" fill=\"#05070b\" opacity=\".6\"/><rect x=\"560\" y=\"1300\" width=\"300\" height=\"222\" fill=\"#4b4f57\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M560 1350 H860 M560 1400 H860 M560 1450 H860 M620 1300 V1350 M720 1300 V1350 M800 1300 V1350 M590 1350 V1400 M660 1350 V1400 M780 1350 V1400 M620 1400 V1450 M800 1400 V1450 M590 1450 V1522 M800 1450 V1522\" stroke=\"#2c3036\" stroke-width=\"4\"/><path d=\"M535 1312 L640 1240 L660 1262 L690 1228 L710 1210 L885 1312Z\" fill=\"#3a2a22\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M650 1258 L668 1290 L700 1250Z\" fill=\"#0b0d12\"/><rect x=\"595\" y=\"1360\" width=\"52\" height=\"46\" fill=\"#0a0c10\" stroke=\"#0b0d12\" stroke-width=\"5\"/><rect x=\"690\" y=\"1392\" width=\"78\" height=\"130\" fill=\"#0a0806\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M692 1400 L736 1396 L746 1520 L700 1522Z\" fill=\"#5a3a26\" stroke=\"#0b0d12\" stroke-width=\"5\" transform=\"rotate(-9 700 1520)\"/><ellipse cx=\"580\" cy=\"1310\" rx=\"34\" ry=\"12\" fill=\"#2f4a2a\"/><ellipse cx=\"845\" cy=\"1490\" rx=\"30\" ry=\"26\" fill=\"#2f4a2a\"/><ellipse cx=\"610\" cy=\"1505\" rx=\"40\" ry=\"18\" fill=\"#2f4a2a\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#0b0d12\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#e8e2d0\" stroke-width=\"14\" stroke-dasharray=\"30 30\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#c8202f\" stroke-width=\"14\" stroke-dasharray=\"30 30\" stroke-dashoffset=\"30\"/><rect x=\"852\" y=\"1478\" width=\"26\" height=\"46\" fill=\"#3a3f48\" stroke=\"#0b0d12\" stroke-width=\"4\"/></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 300,
+     "s": 0.8,
+     "pose": "kneel",
+     "face": "serious"
+    },
+    {
+     "id": "babu",
+     "x": 150,
+     "s": 0.76,
+     "pose": "scared",
+     "face": "scared"
+    }
+   ],
+   "voiceover": "രാത്രി പതിനൊന്ന് മണി. ഒമ്പതാം വളവിൽ തോരാത്ത മഴ. ലൈറ്റില്ല, സൈറണില്ല. ടോൾ ഹൗസിനടുത്ത് മീരയും ബാബുവും പതുങ്ങി.",
+   "voiceover_en": "Eleven at night. Endless rain at bend nine. No lights, no siren. Meera and Babu crouched near the toll house.",
+   "delivery": "slow, atmospheric, hushed; weight on 'ലൈറ്റില്ല, സൈറണില്ല'",
+   "sfx": [
+    {
+     "name": "thunder_far",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "fog"
+   ],
+   "chars": [
+    {
+     "id": "babu",
+     "x": 540,
+     "s": 0.95,
+     "pose": "scared",
+     "face": "scared",
+     "talk": true
+    }
+   ],
+   "voiceover": "<whispers> മാഡം… പതിനൊന്ന് നാൽപ്പത്. അവസാന ബസ് ഈ വളവ് കടക്കുന്ന സമയം!",
+   "voiceover_en": "Madam… eleven forty. That's when the last bus passes this bend!",
+   "delivery": "Babu's voice: trembling whisper, words tumbling faster, stress on 'അവസാന ബസ്'"
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "fog"
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 0.95,
+     "pose": "kneel",
+     "face": "serious",
+     "talk": true
+    }
+   ],
+   "voiceover": "ശ്… ആര് വന്നാലും, ഞാൻ പറയാതെ അനങ്ങരുത്.",
+   "voiceover_en": "Shh… whoever comes, don't move until I say so.",
+   "delivery": "Meera's voice: near-whisper, steady and commanding, slow on 'അനങ്ങരുത്'"
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "wide",
+   "camera": "pan-right",
+   "transition": "flash",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "fog",
+    "flash"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"710\" cy=\"1522\" rx=\"230\" ry=\"22\" fill=\"#05070b\" opacity=\".6\"/><rect x=\"560\" y=\"1300\" width=\"300\" height=\"222\" fill=\"#4b4f57\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M560 1350 H860 M560 1400 H860 M560 1450 H860 M620 1300 V1350 M720 1300 V1350 M800 1300 V1350 M590 1350 V1400 M660 1350 V1400 M780 1350 V1400 M620 1400 V1450 M800 1400 V1450 M590 1450 V1522 M800 1450 V1522\" stroke=\"#2c3036\" stroke-width=\"4\"/><path d=\"M535 1312 L640 1240 L660 1262 L690 1228 L710 1210 L885 1312Z\" fill=\"#3a2a22\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M650 1258 L668 1290 L700 1250Z\" fill=\"#0b0d12\"/><rect x=\"595\" y=\"1360\" width=\"52\" height=\"46\" fill=\"#0a0c10\" stroke=\"#0b0d12\" stroke-width=\"5\"/><rect x=\"690\" y=\"1392\" width=\"78\" height=\"130\" fill=\"#0a0806\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M692 1400 L736 1396 L746 1520 L700 1522Z\" fill=\"#5a3a26\" stroke=\"#0b0d12\" stroke-width=\"5\" transform=\"rotate(-9 700 1520)\"/><ellipse cx=\"580\" cy=\"1310\" rx=\"34\" ry=\"12\" fill=\"#2f4a2a\"/><ellipse cx=\"845\" cy=\"1490\" rx=\"30\" ry=\"26\" fill=\"#2f4a2a\"/><ellipse cx=\"610\" cy=\"1505\" rx=\"40\" ry=\"18\" fill=\"#2f4a2a\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#0b0d12\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#e8e2d0\" stroke-width=\"14\" stroke-dasharray=\"30 30\"/><path d=\"M866 1500 L1040 1462\" stroke=\"#c8202f\" stroke-width=\"14\" stroke-dasharray=\"30 30\" stroke-dashoffset=\"30\"/><rect x=\"852\" y=\"1478\" width=\"26\" height=\"46\" fill=\"#3a3f48\" stroke=\"#0b0d12\" stroke-width=\"4\"/></svg>",
+   "voiceover": "റോഡിൽ ആരുമില്ല. മഴയും കാടും… പിന്നെ, മീരയുടെ നെഞ്ചിടിപ്പും.",
+   "voiceover_en": "Nobody on the road. Only rain and forest… and Meera's pounding heart.",
+   "delivery": "very slow, tense, lingering; a long beat before 'നെഞ്ചിടിപ്പും'",
+   "sfx": [
+    "thunder",
+    {
+     "name": "heartbeat",
+     "at": 0.6,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "fog"
+   ],
+   "vehicle": {
+    "type": "bus",
+    "from": -900,
+    "to": 420,
+    "s": 0.9,
+    "y": 1640,
+    "stop": true,
+    "heads": 0
+   },
+   "voiceover": "പെട്ടെന്ന്… മൂടൽമഞ്ഞിനുള്ളിൽ രണ്ട് വെളിച്ചം. അവസാന ബസ്! കൃത്യം പതിനൊന്ന് നാൽപ്പതിന്!",
+   "voiceover_en": "Suddenly… two lights inside the fog. The last bus! At exactly eleven forty!",
+   "delivery": "sudden jolt on 'പെട്ടെന്ന്', then rising tension, sharp lift on 'കൃത്യം പതിനൊന്ന് നാൽപ്പതിന്!'",
+   "sfx": [
+    {
+     "name": "brake",
+     "at": 0.85,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "fog"
+   ],
+   "focus_xy": [
+    700,
+    1420
+   ],
+   "vehicle": {
+    "type": "bus",
+    "from": 420,
+    "to": 420,
+    "s": 0.9,
+    "y": 1640,
+    "door": "open",
+    "heads": 0
+   },
+   "voiceover": "ആരും കൈ കാണിച്ചില്ല. എന്നിട്ടും ബസ് നിന്നു. <short pause> വാതിൽ മെല്ലെ തുറന്നു.",
+   "voiceover_en": "Nobody waved it down. Yet the bus stopped. The door slowly opened.",
+   "delivery": "slow and eerie, low voice; a pause, then 'വാതിൽ മെല്ലെ തുറന്നു' almost whispered",
+   "sfx": [
+    {
+     "name": "door",
+     "at": 0.7,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "wide",
+   "camera": "pan-right",
+   "transition": "cut",
+   "flicker": true,
+   "seats": {},
+   "chars": [
+    {
+     "id": "meera",
+     "x": 880,
+     "s": 0.9,
+     "pose": "search",
+     "face": "serious",
+     "prop": "torch",
+     "flip": true,
+     "aim_at": [
+      400,
+      1250
+     ],
+     "enter": "right"
+    }
+   ],
+   "voiceover": "മീര ടോർച്ചുമായി അകത്തു കയറി. സീറ്റുകൾ എല്ലാം കാലി. ഒരു യാത്രക്കാരൻ പോലുമില്ല.",
+   "voiceover_en": "Meera climbed in with her torch. Every seat empty. Not a single passenger.",
+   "delivery": "tense, careful, quiet; slower on 'ഒരു യാത്രക്കാരൻ പോലുമില്ല'",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.3
+    },
+    {
+     "name": "steps",
+     "at": 0.8
+    }
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "flicker": true,
+   "chars": [
+    {
+     "id": "babu",
+     "x": 540,
+     "s": 0.95,
+     "pose": "scared",
+     "face": "shock",
+     "talk": true
+    }
+   ],
+   "voiceover": "മാഡം… ഇന്ന് കണ്ടക്ടർ ഞാനല്ല. പിന്നെ ആർക്കു വേണ്ടി ഇവിടെ നിർത്തി?",
+   "voiceover_en": "Madam… I'm not the conductor tonight. Then who did it stop here for?",
+   "delivery": "Babu's voice: shaky and confused, rising fear on the question",
+   "sfx": [
+    {
+     "name": "thunder_far",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "black",
+   "flicker": true,
+   "focus_xy": [
+    580,
+    980
+   ],
+   "seats": {
+    "cast": {
+     "14": {
+      "id": "rajan",
+      "face": "hidden"
+     }
+    },
+    "highlight": 14
+   },
+   "chars": [
+    {
+     "id": "meera",
+     "x": 900,
+     "s": 0.9,
+     "pose": "search",
+     "face": "shock",
+     "prop": "torch",
+     "flip": true,
+     "aim_at": [
+      470,
+      1010
+     ]
+    }
+   ],
+   "voiceover": "പെട്ടെന്ന് ടോർച്ച് വെളിച്ചം… <long pause> പതിനാലാം സീറ്റിൽ… ആരോ ഇരിക്കുന്നു!",
+   "voiceover_en": "Suddenly, the torchlight… in seat fourteen… someone is sitting!",
+   "delivery": "near-whisper, very slow, long pause, then 'ആരോ ഇരിക്കുന്നു!' hits hard",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.85,
+     "frac": true
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "പതിനാലാം സീറ്റിൽ **ആരോ!**",
+  "scene": 11,
+  "at": 0.9
+ },
+ "caption": "ആരും കൈ കാണിച്ചില്ല… എന്നിട്ടും അവസാന ബസ് ഒമ്പതാം വളവിൽ നിന്നു! 😨\nകാലിയായ ബസിൽ പതിനാലാം സീറ്റിൽ ഇരിക്കുന്നത് ആരായിരിക്കും? നിങ്ങളുടെ ഊഹം കമന്റ് ചെയ്യൂ 👇\nഭാഗം 9 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "പതിനാലാം സീറ്റിൽ ആര്? രാജനോ, ഷാൾക്കാരനോ, അതോ മറ്റാരെങ്കിലും? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamthriller",
+  "#mysterystory",
+  "#avasanabus",
+  "#keralastories",
+  "#malayalamreels",
+  "#crimethriller"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original fiction, labelled as fiction on screen and in the caption. No real people, banks, companies or cases; the bend and the toll house are neutral fictional settings on a ghat road. SI Meera runs a calm, lawful stake-out (no weapons drawn, no violence, no chase); nobody is hurt and the danger is only implied by a hidden figure in a seat. No gore, drugs, self-harm, brands, politics, religion or community references; nothing is mocked."
+ }
+}
