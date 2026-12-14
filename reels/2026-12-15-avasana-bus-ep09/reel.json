@@ -1,0 +1,369 @@
+{
+ "series": "avasana-bus",
+ "episode": 9,
+ "title": "അവസാന ബസ് | ഭാഗം 9: പതിനാലാം സീറ്റിലെ രഹസ്യം",
+ "title_en": "The Secret of Seat Fourteen",
+ "summary_en": "In the empty last bus at bend nine, SI Meera's torch lights up the person in seat fourteen: it is Rajan, the missing bank cashier, alive. Rajan says he is no thief and that he himself sent Babu the message so he could tell the police everything. He had found out that manager Varghese was secretly stealing the villagers' deposits, and from that day a man followed him: the 'old man' in the grey shawl, who was really Varghese's driver Kunjumon in disguise. Rajan escaped through the emergency window at bend nine in the dark, because someone slowed the bus for him: driver Suku, his own cousin. Just as Rajan says the proof against Varghese is safe, blinding headlights appear: Kunjumon's car is blocking the road.",
+ "publish_at": "2026-12-15T16:00:00+05:30",
+ "voice_style": "a gripping radio-drama storyteller in a confession episode: hushed shock at the reveal, a tired, urgent, honest voice for Rajan, calm steel for Meera, a deep quiet voice for Suku, building fast to a sudden, punchy danger at the end",
+ "explain_en": "1) Recap: inside the empty bus, seat 14 lit up with a hooded figure, face hidden. 2) Hard cut: close-up of Rajan in his dark hood and glasses, a tired face in the torchlight. 3) Medium shot: Meera with her torch on the right, shocked, facing Rajan on the left: 'Rajan, you're alive!' 4) Close-up of Rajan: he is not a thief; he sent the message. 5) White flash to a memory: the bank, Rajan reading a file in shock while manager Varghese stands with arms crossed, smirking. 6) Flash: memory of the bus that night, Rajan in seat 14 with his umbrella, the 'old man' in the grey shawl lit up in seat 17 with a sly look; Rajan's voice reveals he is Kunjumon, Varghese's driver. 7) Close-up insert of the red-framed emergency window and its scratched latch. 8) The rainy ghat road at bend nine: the bus passes, its lights go out for a moment as it goes by (thunder). 9) Hard cut: inside the bus, driver Suku walks in from the left and confesses he slowed the bus — Rajan is his cousin; Babu stands shocked on the right. 10) Close-up of a stunned Babu: 'Suku-chetta… you?' 11) Close-up of Rajan: 'The proof against Varghese is safe. Right now it is…' 12) Dip to black: blinding headlights of a dark car blocking the road on the ghat, a shadowy driver inside; deep boom. End card: 'To be continued… Part 10 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "bus_inside",
+   "shot": "medium",
+   "camera": "push-in",
+   "flicker": true,
+   "focus_xy": [
+    580,
+    980
+   ],
+   "seats": {
+    "cast": {
+     "14": {
+      "id": "rajan",
+      "face": "hidden"
+     }
+    },
+    "highlight": 14
+   },
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… ആളില്ലാത്ത ബസിൽ, പതിനാലാം സീറ്റിൽ ഒരാൾ. ആരാണയാൾ?",
+   "voiceover_en": "In the last part… in the empty bus, someone in seat fourteen. Who is he?",
+   "delivery": "low, hushed recap, slow; the final question hangs in the air",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "flicker": true,
+   "chars": [
+    {
+     "id": "rajan",
+     "x": 540,
+     "s": 0.95,
+     "pose": "idle",
+     "face": "sad"
+    }
+   ],
+   "voiceover": "ആ രൂപം മെല്ലെ തല ഉയർത്തി. ടോർച്ച് വെളിച്ചത്തിൽ… കണ്ണട വെച്ച, ക്ഷീണിച്ച ഒരു മുഖം.",
+   "voiceover_en": "The figure slowly raised its head. In the torchlight… a tired face with glasses.",
+   "delivery": "slow, almost a whisper, then a soft reveal on 'ക്ഷീണിച്ച ഒരു മുഖം'",
+   "sfx": [
+    "hit"
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "medium",
+   "camera": "slow-push",
+   "flicker": true,
+   "chars": [
+    {
+     "id": "rajan",
+     "x": 380,
+     "s": 0.9,
+     "pose": "idle",
+     "face": "sad"
+    },
+    {
+     "id": "meera",
+     "x": 720,
+     "s": 0.9,
+     "pose": "search",
+     "face": "shock",
+     "prop": "torch",
+     "flip": true,
+     "aim_at": [
+      380,
+      1150
+     ],
+     "talk": true
+    }
+   ],
+   "voiceover": "<gasp> രാജൻ! നിങ്ങൾ… ജീവനോടെ!",
+   "voiceover_en": "Rajan! You're… alive!",
+   "delivery": "Meera's voice: genuine shock, a catch of breath, then strong on 'ജീവനോടെ!'",
+   "focus_xy": [
+    550,
+    1250
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "flicker": true,
+   "chars": [
+    {
+     "id": "rajan",
+     "x": 540,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "sad",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഞാൻ കള്ളനല്ല മാഡം. ആ മെസ്സേജ് അയച്ചത് ഞാനാ. എല്ലാം നിങ്ങളോട് നേരിട്ട് പറയാൻ.",
+   "voiceover_en": "I'm not a thief, madam. I sent that message. To tell you everything face to face.",
+   "delivery": "Rajan's voice: tired, hoarse, urgent and honest; weight on 'ഞാൻ കള്ളനല്ല'"
+  },
+  {
+   "loc": "bank",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "flash",
+   "chars": [
+    {
+     "id": "rajan",
+     "x": 300,
+     "s": 0.88,
+     "pose": "read",
+     "face": "shock",
+     "prop": "file"
+    },
+    {
+     "id": "varghese",
+     "x": 780,
+     "s": 0.88,
+     "pose": "cross",
+     "face": "sly",
+     "flip": true
+    }
+   ],
+   "voiceover": "ബാങ്കിൽ നാട്ടുകാരുടെ പണം മാനേജർ വർഗീസ് മാസങ്ങളായി തട്ടുന്നത് ഞാൻ കണ്ടുപിടിച്ചു.",
+   "voiceover_en": "I found out that manager Varghese had been stealing the villagers' money at the bank for months.",
+   "delivery": "Rajan's voice, remembering: low and bitter, slow on 'മാസങ്ങളായി തട്ടുന്നത്'",
+   "sfx": [
+    "paper"
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "medium",
+   "camera": "pan-right",
+   "transition": "flash",
+   "focus_xy": [
+    640,
+    980
+   ],
+   "seats": {
+    "filled": [
+     10,
+     11,
+     12,
+     15,
+     18
+    ],
+    "cast": {
+     "14": {
+      "id": "rajan",
+      "face": "scared",
+      "prop": "umbrella"
+     },
+     "17": {
+      "id": "shawl_man",
+      "face": "sly"
+     }
+    },
+    "highlight": 17
+   },
+   "voiceover": "അന്നുമുതൽ ഒരാൾ എന്റെ പിന്നാലെ. ബസിലെ ആ ഷാളിട്ട വൃദ്ധൻ… അയാൾ വൃദ്ധനല്ല. വർഗീസിന്റെ ഡ്രൈവർ, കുഞ്ഞുമോൻ!",
+   "voiceover_en": "From that day, someone followed me. That old man in the shawl on the bus… he's no old man. He's Varghese's driver, Kunjumon!",
+   "delivery": "Rajan's voice: fearful, faster; a pause after 'വൃദ്ധൻ…', then 'കുഞ്ഞുമോൻ!' lands hard",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.8,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "wide",
+   "camera": "push-in",
+   "insert": {
+    "type": "latch"
+   },
+   "voiceover": "ബസ് നിർത്താതെ എങ്ങനെ ഇറങ്ങി? രാജൻ പതിനാലാം സീറ്റിനടുത്തുള്ള എമർജൻസി ജനൽ ചൂണ്ടി.",
+   "voiceover_en": "How did he get off without the bus stopping? Rajan pointed at the emergency window beside seat fourteen.",
+   "delivery": "curious, building; slower and pointed on 'എമർജൻസി ജനൽ'",
+   "sfx": [
+    {
+     "name": "scrape",
+     "at": 0.5,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "wide",
+   "camera": "pan-right",
+   "mood": "rain",
+   "fx": [
+    "rain",
+    "fog"
+   ],
+   "vehicle": {
+    "type": "bus",
+    "from": -760,
+    "to": 900,
+    "s": 0.9,
+    "y": 1640,
+    "heads": 8,
+    "blackout": true
+   },
+   "voiceover": "ഒമ്പതാം വളവിൽ, ലൈറ്റ് അണഞ്ഞ ഇരുട്ടിൽ ബസ് ഒന്ന് പതുക്കെയായി. ആ നിമിഷം രാജൻ പുറത്തേക്ക്.",
+   "voiceover_en": "At bend nine, in the dark when the lights went out, the bus slowed for a moment. In that moment Rajan was out.",
+   "delivery": "tense, quick and low, a hush on 'ആ ഇരുട്ടിൽ', faster on the escape",
+   "sfx": [
+    {
+     "name": "thunder",
+     "at": 0.45,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "cut",
+   "flicker": true,
+   "chars": [
+    {
+     "id": "suku",
+     "x": 380,
+     "s": 0.9,
+     "pose": "idle",
+     "face": "serious",
+     "talk": true,
+     "enter": "left"
+    },
+    {
+     "id": "babu",
+     "x": 720,
+     "s": 0.88,
+     "pose": "scared",
+     "face": "shock",
+     "flip": true
+    }
+   ],
+   "voiceover": "ബസ് പതുക്കെയാക്കിയത് ഞാനാ, ബാബൂ. രാജൻ എന്റെ ഇളയച്ഛന്റെ മോനാ.",
+   "voiceover_en": "I'm the one who slowed the bus, Babu. Rajan is my uncle's son.",
+   "delivery": "Suku's voice: deep, quiet and heavy, slow; a guilty weight on 'ഇളയച്ഛന്റെ മോനാ'",
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1
+    }
+   ],
+   "focus_xy": [
+    550,
+    1250
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "flicker": true,
+   "chars": [
+    {
+     "id": "babu",
+     "x": 540,
+     "s": 0.95,
+     "pose": "scared",
+     "face": "shock",
+     "talk": true
+    }
+   ],
+   "voiceover": "<gasp> സുകുവേട്ടാ… നിങ്ങളോ? എന്നോടൊരു വാക്കു പോലും പറഞ്ഞില്ലല്ലോ!",
+   "voiceover_en": "Suku-chetta… you? You never told me a single word!",
+   "delivery": "Babu's voice: stunned, then hurt and rising, stress on 'നിങ്ങളോ?'"
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "flicker": true,
+   "chars": [
+    {
+     "id": "rajan",
+     "x": 540,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "serious",
+     "talk": true
+    }
+   ],
+   "voiceover": "മാഡം, വർഗീസിനെതിരെയുള്ള തെളിവ് സുരക്ഷിതമാണ്. അത് ഇപ്പോൾ…",
+   "voiceover_en": "Madam, the proof against Varghese is safe. Right now it is…",
+   "delivery": "Rajan's voice: low and urgent, almost whispering, cut off mid-sentence after 'ഇപ്പോൾ…'"
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "black",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "fog",
+    "shake"
+   ],
+   "focus_xy": [
+    700,
+    1450
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"hl\"><stop offset=\"0\" stop-color=\"#fffbe6\"/><stop offset=\".25\" stop-color=\"#fff2b0\" stop-opacity=\".9\"/><stop offset=\"1\" stop-color=\"#ffe9a0\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"bm\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff4c2\" stop-opacity=\".55\"/><stop offset=\"1\" stop-color=\"#fff4c2\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M590 1480 L250 1920 L560 1920 L640 1480Z M810 1480 L1080 1830 L1080 1920 L860 1920 L770 1480Z\" fill=\"url(#bm)\"/><ellipse cx=\"700\" cy=\"1580\" rx=\"200\" ry=\"20\" fill=\"#05070b\" opacity=\".7\"/><rect x=\"575\" y=\"1530\" width=\"40\" height=\"50\" rx=\"8\" fill=\"#0b0d12\"/><rect x=\"785\" y=\"1530\" width=\"40\" height=\"50\" rx=\"8\" fill=\"#0b0d12\"/><path d=\"M610 1330 L790 1330 L830 1420 L570 1420Z\" fill=\"#1b1f26\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M622 1342 L778 1342 L808 1412 L592 1412Z\" fill=\"#2a3442\"/><ellipse cx=\"700\" cy=\"1392\" rx=\"26\" ry=\"30\" fill=\"#07080b\"/><path d=\"M662 1412 Q700 1370 738 1412Z\" fill=\"#07080b\"/><rect x=\"545\" y=\"1418\" width=\"310\" height=\"122\" rx=\"18\" fill=\"#22262e\" stroke=\"#0b0d12\" stroke-width=\"7\"/><rect x=\"650\" y=\"1470\" width=\"100\" height=\"40\" rx=\"6\" fill=\"#0e1015\" stroke=\"#0b0d12\" stroke-width=\"4\"/><path d=\"M660 1480 H740 M660 1490 H740 M660 1500 H740\" stroke=\"#2c3138\" stroke-width=\"3\"/><rect x=\"560\" y=\"1515\" width=\"280\" height=\"16\" rx=\"6\" fill=\"#14171c\"/><circle cx=\"600\" cy=\"1470\" r=\"150\" fill=\"url(#hl)\"/><circle cx=\"800\" cy=\"1470\" r=\"150\" fill=\"url(#hl)\"/><circle cx=\"600\" cy=\"1470\" r=\"30\" fill=\"#fffdf2\" stroke=\"#0b0d12\" stroke-width=\"5\"/><circle cx=\"800\" cy=\"1470\" r=\"30\" fill=\"#fffdf2\" stroke=\"#0b0d12\" stroke-width=\"5\"/></svg>",
+   "voiceover": "പെട്ടെന്ന്… കണ്ണഞ്ചിക്കുന്ന ഹെഡ്‌ലൈറ്റ്! <long pause> കുഞ്ഞുമോന്റെ കാർ… റോഡ് തടഞ്ഞ് നിൽക്കുന്നു!",
+   "voiceover_en": "Suddenly… blinding headlights! Kunjumon's car… blocking the road!",
+   "delivery": "sudden jolt on 'പെട്ടെന്ന്…', long pause, then a near-whisper building to a hard hit on 'റോഡ് തടഞ്ഞ് നിൽക്കുന്നു!'",
+   "sfx": [
+    {
+     "name": "brake",
+     "at": 0.15
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.4,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.85,
+     "frac": true
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "പതിനാലാം സീറ്റിൽ **രാജൻ!**",
+  "scene": 1,
+  "at": 0.9
+ },
+ "caption": "കാണാതായ രാജൻ ജീവനോടെ! 😱 ഷാളിട്ട വൃദ്ധന്റെയും ഡ്രൈവർ സുകുവിന്റെയും രഹസ്യം പുറത്ത്.\nരാജൻ പറഞ്ഞ ആ തെളിവ് ഇപ്പോൾ എവിടെയായിരിക്കും? നിങ്ങളുടെ ഊഹം കമന്റ് ചെയ്യൂ 👇\nഅവസാന ഭാഗം, ഭാഗം 10 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "വർഗീസിനെതിരെയുള്ള തെളിവ് എവിടെ ഒളിപ്പിച്ചിരിക്കും? ആദ്യ ഭാഗം മുതൽ ഒരു സൂചനയുണ്ട്… 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamthriller",
+  "#mysterystory",
+  "#avasanabus",
+  "#keralastories",
+  "#malayalamreels",
+  "#crimethriller"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original fiction, labelled as fiction on screen and in the caption. No real people, banks, companies or cases; the bank is a fictional unnamed co-operative bank and the bend is a neutral fictional setting. The fraud is only named (money stolen from deposits), with no method shown. SI Meera is shown as calm and professional. The escape is described only in general terms (the bus slowed in the dark), not as a step-by-step method. No weapons, violence, gore, drugs or self-harm; the danger is only implied by a car's headlights blocking the road. No brands, politics, religion or community references; nothing is mocked."
+ }
+}
