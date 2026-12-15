@@ -1,0 +1,365 @@
+{
+ "series": "avasana-bus",
+ "episode": 10,
+ "title": "അവസാന ബസ് | ഭാഗം 10: കുടയിലെ രഹസ്യം",
+ "title_en": "The Secret in the Umbrella",
+ "summary_en": "Kunjumon's car blocks the road, but SI Meera was not alone: police lights flash on from the forest and Kunjumon is trapped. He smirks that without proof they can do nothing to his boss. Rajan reveals the proof was with Babu from the very first night: Meera twists off the umbrella's hollow handle and finds a pen drive holding all of manager Varghese's false accounts. The last puzzles are solved: the tenth head on the CCTV was Rajan's hood hung on his propped-up umbrella, and the train ticket in Babu's name was Rajan's way to send the only witness safely out of town. Varghese is arrested, Rajan goes home to Sheela, and the last bus runs on time again — while a new story is teased for tomorrow.",
+ "publish_at": "2026-12-16T16:00:00+05:30",
+ "voice_style": "a radio-drama storyteller in the grand finale: tense at first, triumphant when the police lights flash, a sly mocking voice for Kunjumon, breathless at the pen drive reveal, a clever explaining tone for the solved puzzles, then warm and emotional, ending mysterious for the next story",
+ "explain_en": "1) Recap: blinding headlights of Kunjumon's car blocking the rainy ghat road. 2) Hard cut, wide: red-blue police lights flash; Meera on the left points at the 'old man' Kunjumon, who stands scared on the right. 3) Close-up of Kunjumon smirking, arms crossed: 'Without proof what will you do to my boss?' 4) Hard cut inside the bus: Rajan points at Babu, who is holding the black umbrella. 5) Close-up of a stunned Babu holding the umbrella. 6) Hard cut: dimmed close-up of the umbrella with its handle twisted off — a blue pen drive rising out of the hollow handle, ringed in red. 7) Insert: the highway CCTV monitor at bend 7, the extra tenth head ringed in red (explained: Rajan's hood on the propped umbrella). 8) Insert: the train ticket in Babu's name, rows circled (explained: to send the only witness to safety). 9) Hard cut, the bank with police lights: Meera with a file points at manager Varghese, who is shocked — arrested. 10) Rajan's house at night: Rajan home, waving, Sheela smiling with happy tears. 11) Lakkidi bus stop in the rain: Babu waving and Suku smiling as the bus pulls away. 12) Dip to black: the bus drives away up the foggy ghat; tease of a new story tomorrow at 4 PM. End card: 'അവസാനിച്ചു'.",
+ "scenes": [
+  {
+   "loc": "ghat_bend",
+   "shot": "medium",
+   "camera": "push-in",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "fog"
+   ],
+   "focus_xy": [
+    700,
+    1450
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"hl\"><stop offset=\"0\" stop-color=\"#fffbe6\"/><stop offset=\".25\" stop-color=\"#fff2b0\" stop-opacity=\".9\"/><stop offset=\"1\" stop-color=\"#ffe9a0\" stop-opacity=\"0\"/></radialGradient><linearGradient id=\"bm\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff4c2\" stop-opacity=\".55\"/><stop offset=\"1\" stop-color=\"#fff4c2\" stop-opacity=\"0\"/></linearGradient></defs><path d=\"M590 1480 L250 1920 L560 1920 L640 1480Z M810 1480 L1080 1830 L1080 1920 L860 1920 L770 1480Z\" fill=\"url(#bm)\"/><ellipse cx=\"700\" cy=\"1580\" rx=\"200\" ry=\"20\" fill=\"#05070b\" opacity=\".7\"/><rect x=\"575\" y=\"1530\" width=\"40\" height=\"50\" rx=\"8\" fill=\"#0b0d12\"/><rect x=\"785\" y=\"1530\" width=\"40\" height=\"50\" rx=\"8\" fill=\"#0b0d12\"/><path d=\"M610 1330 L790 1330 L830 1420 L570 1420Z\" fill=\"#1b1f26\" stroke=\"#0b0d12\" stroke-width=\"6\"/><path d=\"M622 1342 L778 1342 L808 1412 L592 1412Z\" fill=\"#2a3442\"/><ellipse cx=\"700\" cy=\"1392\" rx=\"26\" ry=\"30\" fill=\"#07080b\"/><path d=\"M662 1412 Q700 1370 738 1412Z\" fill=\"#07080b\"/><rect x=\"545\" y=\"1418\" width=\"310\" height=\"122\" rx=\"18\" fill=\"#22262e\" stroke=\"#0b0d12\" stroke-width=\"7\"/><rect x=\"650\" y=\"1470\" width=\"100\" height=\"40\" rx=\"6\" fill=\"#0e1015\" stroke=\"#0b0d12\" stroke-width=\"4\"/><path d=\"M660 1480 H740 M660 1490 H740 M660 1500 H740\" stroke=\"#2c3138\" stroke-width=\"3\"/><rect x=\"560\" y=\"1515\" width=\"280\" height=\"16\" rx=\"6\" fill=\"#14171c\"/><circle cx=\"600\" cy=\"1470\" r=\"150\" fill=\"url(#hl)\"/><circle cx=\"800\" cy=\"1470\" r=\"150\" fill=\"url(#hl)\"/><circle cx=\"600\" cy=\"1470\" r=\"30\" fill=\"#fffdf2\" stroke=\"#0b0d12\" stroke-width=\"5\"/><circle cx=\"800\" cy=\"1470\" r=\"30\" fill=\"#fffdf2\" stroke=\"#0b0d12\" stroke-width=\"5\"/></svg>",
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… കുഞ്ഞുമോന്റെ കാർ റോഡ് തടഞ്ഞു. രാജൻ രക്ഷപ്പെടുമോ?",
+   "voiceover_en": "In the last part… Kunjumon's car blocked the road. Will Rajan escape?",
+   "delivery": "low, tense recap, quick; the question hangs, stress on 'രക്ഷപ്പെടുമോ?'",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "wide",
+   "camera": "pull-out",
+   "transition": "cut",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "police"
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 300,
+     "s": 0.9,
+     "pose": "point",
+     "face": "serious"
+    },
+    {
+     "id": "shawl_man",
+     "x": 770,
+     "s": 0.88,
+     "pose": "scared",
+     "face": "scared",
+     "flip": true
+    }
+   ],
+   "voiceover": "പക്ഷേ മീര തനിച്ചല്ലായിരുന്നു. കാട്ടിൽ പോലീസ് ലൈറ്റുകൾ തെളിഞ്ഞു. കുഞ്ഞുമോൻ കുടുങ്ങി!",
+   "voiceover_en": "But Meera wasn't alone. Police lights flashed on in the forest. Kunjumon was trapped!",
+   "delivery": "a confident lift, faster and rising; triumphant hit on 'കുഞ്ഞുമോൻ കുടുങ്ങി!'",
+   "sfx": [
+    "hit"
+   ]
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "police"
+   ],
+   "chars": [
+    {
+     "id": "shawl_man",
+     "x": 540,
+     "s": 0.95,
+     "pose": "cross",
+     "face": "smirk",
+     "talk": true
+    }
+   ],
+   "voiceover": "അയാൾ ചിരിച്ചു. തെളിവില്ലാതെ എന്റെ മുതലാളിയെ എന്തു ചെയ്യും, മാഡം?",
+   "voiceover_en": "He smirked. Without proof, what will you do to my boss, madam?",
+   "delivery": "Kunjumon's voice: slow, oily, mocking; sneer on 'തെളിവില്ലാതെ'"
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "cut",
+   "flicker": true,
+   "focus_xy": [
+    550,
+    1250
+   ],
+   "chars": [
+    {
+     "id": "rajan",
+     "x": 380,
+     "s": 0.9,
+     "pose": "gesture",
+     "face": "serious",
+     "talk": true
+    },
+    {
+     "id": "babu",
+     "x": 720,
+     "s": 0.88,
+     "pose": "point",
+     "face": "neutral",
+     "prop": "umbrella",
+     "flip": true
+    }
+   ],
+   "voiceover": "രാജൻ ചോദിച്ചു. ബാബുവേട്ടാ, ഞാൻ സീറ്റിൽ വെച്ച ആ കുട… എവിടെ?",
+   "voiceover_en": "Rajan asked: Babu-chetta, that umbrella I left on the seat… where is it?",
+   "delivery": "Rajan's voice: calm, knowing, a small smile; pause after 'ആ കുട…', light on 'എവിടെ?'"
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "flicker": true,
+   "chars": [
+    {
+     "id": "babu",
+     "x": 540,
+     "s": 0.95,
+     "pose": "think",
+     "face": "shock",
+     "prop": "umbrella"
+    }
+   ],
+   "voiceover": "<gasp> ആദ്യ രാത്രി മുതൽ ആ കുട ബാബുവിന്റെ കയ്യിൽ!",
+   "voiceover_en": "From the very first night, that umbrella was in Babu's hands!",
+   "delivery": "sudden realisation, wide-eyed, stress on 'ആദ്യ രാത്രി മുതൽ', rising to the end"
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "night",
+   "fx": [
+    "rain",
+    "norays"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"g\"><stop offset=\"0\" stop-color=\"#fff2b0\" stop-opacity=\".75\"/><stop offset=\"1\" stop-color=\"#fff2b0\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"1080\" height=\"1920\" fill=\"#05070b\" opacity=\".62\"/><circle cx=\"540\" cy=\"940\" r=\"330\" fill=\"url(#g)\"/><path d=\"M380 330 L540 250 L700 330 L560 760 L520 760Z\" fill=\"#14161b\" stroke=\"#0b0d12\" stroke-width=\"8\"/><path d=\"M450 340 L530 720 M630 340 L550 720\" stroke=\"#2a2e36\" stroke-width=\"6\"/><rect x=\"522\" y=\"740\" width=\"36\" height=\"120\" rx=\"6\" fill=\"#4a4f58\" stroke=\"#0b0d12\" stroke-width=\"6\"/><rect x=\"510\" y=\"850\" width=\"60\" height=\"26\" rx=\"5\" fill=\"#8a8f98\" stroke=\"#0b0d12\" stroke-width=\"5\"/><path d=\"M500 1110 L500 1440 Q500 1600 640 1600 Q760 1600 760 1480\" fill=\"none\" stroke=\"#0b0d12\" stroke-width=\"96\" stroke-linecap=\"round\"/><path d=\"M500 1110 L500 1440 Q500 1600 640 1600 Q760 1600 760 1480\" fill=\"none\" stroke=\"#3a2a1e\" stroke-width=\"80\" stroke-linecap=\"round\"/><ellipse cx=\"500\" cy=\"1110\" rx=\"40\" ry=\"14\" fill=\"#0b0d12\"/><rect x=\"474\" y=\"930\" width=\"52\" height=\"150\" rx=\"10\" fill=\"#2e6fd1\" stroke=\"#0b0d12\" stroke-width=\"7\"/><rect x=\"484\" y=\"900\" width=\"32\" height=\"38\" rx=\"3\" fill=\"#d8dce2\" stroke=\"#0b0d12\" stroke-width=\"5\"/><rect x=\"490\" y=\"910\" width=\"7\" height=\"9\" fill=\"#0b0d12\"/><rect x=\"503\" y=\"910\" width=\"7\" height=\"9\" fill=\"#0b0d12\"/><circle cx=\"500\" cy=\"1050\" r=\"7\" fill=\"#9fd3f2\"/><circle cx=\"500\" cy=\"990\" r=\"170\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"10\" opacity=\".9\"/></svg>",
+   "voiceover": "മീര കുടയുടെ പിടി ഊരി. ഉള്ളിൽ… ഒരു പെൻഡ്രൈവ്! വർഗീസിന്റെ കള്ളക്കണക്കുകൾ മുഴുവൻ!",
+   "voiceover_en": "Meera pulled the umbrella handle off. Inside… a pen drive! All of Varghese's false accounts!",
+   "delivery": "slow, near-whisper; long pause at 'ഉള്ളിൽ…', then 'പെൻഡ്രൈവ്!' bursts out",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.2,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.55,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "wide",
+   "camera": "push-in",
+   "insert": {
+    "type": "cctv",
+    "cam": "CAM 07",
+    "time": "23:49:31",
+    "label": "BEND 7",
+    "heads": 9,
+    "extra": [
+     9
+    ]
+   },
+   "voiceover": "ക്യാമറയിലെ പത്താമത്തെ തലയോ? സീറ്റിലെ കുടയിൽ തൂക്കിയ രാജന്റെ ഹുഡ്!",
+   "voiceover_en": "And the tenth head on the camera? Rajan's hood, hung on the umbrella on the seat!",
+   "delivery": "storyteller explaining a trick, a sly smile in the voice, stress on 'ഹുഡ്'",
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "loc": "bus_inside",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "cut",
+   "insert": {
+    "type": "ticket",
+    "title": "TRAIN TICKET",
+    "rows": [
+     [
+      "DATE",
+      "08-12-2026"
+     ],
+     [
+      "NAME",
+      "BABU"
+     ]
+    ]
+   },
+   "voiceover": "ആ ടിക്കറ്റോ? കുഞ്ഞുമോനെ കണ്ട ഏക സാക്ഷിയായ ബാബുവിനെ രക്ഷിക്കാൻ!",
+   "voiceover_en": "And the ticket? To protect Babu, the only witness who had seen Kunjumon!",
+   "delivery": "warm, revealing; slow on 'ഒരേയൊരു സാക്ഷി', gentle on 'സുരക്ഷിതമായി'"
+  },
+  {
+   "loc": "bank",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "cut",
+   "fx": [
+    "police"
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 300,
+     "s": 0.9,
+     "pose": "point",
+     "face": "serious",
+     "prop": "file"
+    },
+    {
+     "id": "varghese",
+     "x": 770,
+     "s": 0.88,
+     "pose": "scared",
+     "face": "shock",
+     "flip": true
+    }
+   ],
+   "voiceover": "പിറ്റേന്ന് ബാങ്കിൽ പോലീസ്. മാനേജർ വർഗീസ് അറസ്റ്റിൽ. ആ ചിരി മാഞ്ഞു.",
+   "voiceover_en": "The next day, police at the bank. Manager Varghese arrested. That smile was gone.",
+   "delivery": "firm, steady, justice served; weight on 'അറസ്റ്റിൽ', a quiet satisfied close",
+   "sfx": [
+    "hit"
+   ]
+  },
+  {
+   "loc": "rajan_house",
+   "shot": "medium",
+   "camera": "slow-push",
+   "chars": [
+    {
+     "id": "rajan",
+     "x": 400,
+     "s": 0.9,
+     "pose": "wave",
+     "face": "happy"
+    },
+    {
+     "id": "sheela",
+     "x": 680,
+     "s": 0.88,
+     "pose": "idle",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "രാജൻ വീട്ടിലെത്തി. ഷീലയുടെ കണ്ണിൽ കണ്ണീർ… ഇത്തവണ സന്തോഷത്തിന്റെ.",
+   "voiceover_en": "Rajan came home. Tears in Sheela's eyes… this time, tears of joy.",
+   "delivery": "soft, warm and emotional, slower; tender lift on 'സന്തോഷത്തിന്റെ'",
+   "focus_xy": [
+    540,
+    1250
+   ]
+  },
+  {
+   "loc": "bus_stop",
+   "shot": "wide",
+   "camera": "static",
+   "mood": "rain",
+   "fx": [
+    "rain"
+   ],
+   "vehicle": {
+    "type": "bus",
+    "from": 780,
+    "to": 1400,
+    "s": 0.9,
+    "y": 1640,
+    "heads": 6
+   },
+   "chars": [
+    {
+     "id": "babu",
+     "x": 230,
+     "s": 0.85,
+     "pose": "wave",
+     "face": "happy"
+    },
+    {
+     "id": "suku",
+     "x": 420,
+     "s": 0.85,
+     "pose": "idle",
+     "face": "happy"
+    }
+   ],
+   "voiceover": "ബാബുവും സുകുവും ചിരിച്ചു. അവസാന ബസ് വീണ്ടും ചുരം കയറി.",
+   "voiceover_en": "Babu and Suku smiled. The last bus climbed the ghat once again.",
+   "delivery": "relaxed and warm, a gentle smile; easy pace, settling down"
+  },
+  {
+   "loc": "ghat_bend",
+   "shot": "wide",
+   "camera": "pull-out",
+   "transition": "black",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "vehicle": {
+    "type": "bus",
+    "from": 200,
+    "to": 1500,
+    "s": 0.9,
+    "y": 1640,
+    "heads": 8
+   },
+   "voiceover": "പക്ഷേ കഥകൾ തീരുന്നില്ല… <long pause> പുതിയ കഥ, നാളെ!",
+   "voiceover_en": "But the stories never end… A new story, tomorrow!",
+   "delivery": "mysterious, low and slow, long pause, then an inviting lift on 'പുതിയ കഥ'",
+   "sfx": [
+    {
+     "name": "thunder_far",
+     "at": 0.3,
+     "frac": true
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "തെളിവ് **കുടയിൽ!**",
+  "scene": 5,
+  "at": 0.9
+ },
+ "caption": "അവസാന ബസിന്റെ രഹസ്യം ഒടുവിൽ പുറത്ത്! 🔥 തെളിവ് ആദ്യ ദിവസം മുതൽ ബാബുവിന്റെ കയ്യിൽ തന്നെയായിരുന്നു.\nകുടയാണ് തെളിവെന്ന് നിങ്ങൾ ഊഹിച്ചിരുന്നോ? കമന്റ് ചെയ്യൂ 👇\nപുതിയ കഥ, ഭാഗം 1 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "അടുത്ത കഥ ഏത് തരത്തിലുള്ളതാകണം? ത്രില്ലർ, കോമഡി, ഹൊറർ… കമന്റ് ചെയ്യൂ! 👇",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamthriller",
+  "#mysterystory",
+  "#avasanabus",
+  "#keralastories",
+  "#malayalamreels",
+  "#crimethriller"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original fiction, labelled as fiction on screen and in the caption. No real people, banks, companies or cases; the bank is a fictional unnamed co-operative bank. Police are shown as calm, competent and respectful; the culprits Kunjumon and Varghese are caught and arrested, so crime is not glamorised. No weapons, violence, handcuffs, gore, drugs or self-harm; the arrest is shown only by police lights and a shocked face. The fraud is named only in general terms (false accounts), with no method. No brands, politics, religion or community references; nothing is mocked."
+ }
+}
