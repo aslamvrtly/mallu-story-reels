@@ -120,6 +120,11 @@ Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, `delivery`, optional `
 - `enter` / `exit`: walk in from / out to `left` or `right` during the scene.
 
 ## New series
+**Topic:** read `story_ideas.md` first. Use the first unticked idea under "Aslam's picks". If there is none,
+use the first unticked idea under "Claude's suggestions" that is a different genre from the story that just ended. Only if
+nothing fits, invent a fresh premise. Keep what Aslam wrote (genre, setting, twist) and fill in the rest. If an idea would
+break the safety rules, skip it and add a short note under it saying why. Tick the idea used (`[x]`), add ` → <slug>` after it,
+and when "Claude's suggestions" has fewer than 3 unticked ideas left, add new ones in a range of genres.
 Write `series/<slug>/series.json` (copy the shape of `series/avasana-bus/series.json`):
 `slug, status:"active", title (Malayalam, 2–3 words, intriguing), title_en, genre, episodes_total, started, logline_en,
 look (setting/atmosphere words for the image prompts), solution_en (SECRET, the full answer), clues_en (one per episode),
