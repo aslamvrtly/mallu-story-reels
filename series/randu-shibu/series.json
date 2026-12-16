@@ -1,0 +1,237 @@
+{
+ "slug": "randu-shibu",
+ "status": "active",
+ "title": "രണ്ട് ഷിബു",
+ "title_en": "Two Shibus",
+ "genre": "comedy (light mystery)",
+ "episodes_total": 10,
+ "started": "2026-12-17",
+ "logline_en": "Pappan, the proudest marriage broker in a small Thrissur-side town, has never made a mistake in 300 weddings. On a Sunday morning two wedding parties arrive at the same Mullappoo Auditorium for the same 11 o'clock slot, both grooms are called Shibu, and both hall receipts carry Pappan's own signature.",
+ "look": "Sunny small-town Kerala wedding day: decorated auditorium with marigold and jasmine garlands, coconut palms, sadya kitchen with big brass vessels, bright cheerful colours, warm morning light.",
+ "solution_en": "SECRET (never reveal before episode 10). Pappan never made the second booking. His daughter Revathi, who runs his office (phone, bookings, receipt book, office seal), made it. She loves Shibu (\"Gulf Shibu\", back from a job in Dubai, kind and practical). A year ago Pappan rejected Gulf Shibu's proposal for Revathi over the phone, only because of a horoscope chart, without ever meeting him (his horoscope sits in Pappan's own 'rejected' file). Revathi knew Pappan was arranging Software Shibu's wedding at Mullappoo Auditorium on 20 December at 11:00. She booked the same hall, same day, through Pappan's office in the name 'Shibu', and signed the receipt 'for Pappan' in her green ink with her little flower curl on the P. Hall manager Kuttan heard 'Shibu wedding, Pappan's office' twice and thought it was one booking being confirmed again, so the register has only one line. Revathi's plan: her father would be forced to be at the hall all day, fix everything with his own hands, and finally see the real Shibu. She is the hidden 'second bride' in the green room; the Gulf side's 'uncle Vasu' is Shibu's real uncle, who agreed to play along. In the end Pappan sees Shibu quietly save the other wedding (he shares his payasam and fixes the generator), learns the truth, forgives her, and gives her away himself: two weddings, one stage, 11:00 and 11:45. Revathi apologises to everyone and pays Kuttan the second hall fee from her own savings.",
+ "clues_en": [
+  "Ep1: Revathi runs Pappan's office - phone, bookings, accounts; the register has only one line for two weddings",
+  "Ep2: the Gulf family never met Pappan; 'a young lady from Pappan's office' handled their booking on the phone",
+  "Ep3: the second wedding card says only 'R weds Shibu'",
+  "Ep4: the other bride helped Anju with her hair and knew Pappan's office very well",
+  "Ep5: Gulf Shibu knows the name of Pappan's house dog, Tiger",
+  "Ep6: the second receipt's signature is in green ink with a flower curl on the P (Revathi's green pen)",
+  "Ep7: Gulf Shibu's horoscope is in Pappan's own 'rejected' file, stapled to Revathi's",
+  "Ep8: Gulf Shibu quietly saves Software Shibu's wedding - Pappan sees his good heart",
+  "Ep9: the second bride is Revathi",
+  "Ep10: Revathi explains the plan; Kuttan's single register line"
+ ],
+ "cast": {
+  "pappan": {
+   "name": "പപ്പൻ",
+   "name_en": "Pappan",
+   "role_en": "marriage broker, 56, proud, fast-talking, never admits a mistake",
+   "look": {
+    "skin": 2,
+    "hair": "bald",
+    "mustache": true,
+    "shirt": "#f4f1e6",
+    "lower": "lungi",
+    "lungi": "#fbf8ee"
+   }
+  },
+  "revathi": {
+   "name": "രേവതി",
+   "name_en": "Revathi",
+   "role_en": "Pappan's daughter, 26, runs his office, clever and calm",
+   "look": {
+    "skin": 1,
+    "hair": "long",
+    "hair_color": "#120c08",
+    "outfit": "saree",
+    "saree": "#2e8b57",
+    "blouse": "#1f5f3c",
+    "border": "#f2c94c"
+   }
+  },
+  "shibu_soft": {
+   "name": "സോഫ്റ്റ്‌വെയർ ഷിബു",
+   "name_en": "Software Shibu",
+   "role_en": "groom 1, 29, Bangalore software engineer, nervous and polite",
+   "look": {
+    "skin": 0,
+    "hair": "side",
+    "hair_color": "#1c1410",
+    "glasses": true,
+    "shirt": "#5b8def",
+    "pants": "#2b2b33"
+   }
+  },
+  "shibu_gulf": {
+   "name": "ഗൾഫ് ഷിബു",
+   "name_en": "Gulf Shibu",
+   "role_en": "groom 2, 31, back from a job in Dubai, cheerful, kind, practical",
+   "look": {
+    "skin": 2,
+    "hair": "curly",
+    "hair_color": "#1a120c",
+    "mustache": true,
+    "beard": true,
+    "shirt": "#e6b422",
+    "pants": "#f2f2f2"
+   }
+  },
+  "ammini": {
+   "name": "അമ്മിണി",
+   "name_en": "Ammini",
+   "role_en": "Software Shibu's mother, 58, loud and bossy, loves payasam",
+   "look": {
+    "skin": 1,
+    "hair": "bun",
+    "hair_color": "#8a8a8a",
+    "glasses": true,
+    "outfit": "saree",
+    "saree": "#b03a48",
+    "blouse": "#7a2232",
+    "border": "#e6c34a"
+   }
+  },
+  "vasu": {
+   "name": "വാസു അമ്മാവൻ",
+   "name_en": "Uncle Vasu",
+   "role_en": "Gulf Shibu's uncle, 62, booming voice, stubborn",
+   "look": {
+    "skin": 3,
+    "hair": "white",
+    "mustache": true,
+    "shirt": "#8a5a3a",
+    "lower": "lungi",
+    "lungi": "#1f6f8b",
+    "cap": "towel"
+   }
+  },
+  "kuttan": {
+   "name": "കുട്ടൻ",
+   "name_en": "Kuttan",
+   "role_en": "auditorium manager, 45, sleepy, always caught in the middle",
+   "look": {
+    "skin": 2,
+    "hair": "short",
+    "hair_color": "#1c1410",
+    "beard": true,
+    "shirt": "#d98c3a",
+    "pants": "#3b3b44"
+   }
+  },
+  "anju": {
+   "name": "അഞ്ജു",
+   "name_en": "Anju",
+   "role_en": "Software Shibu's bride, 25, sweet, wants a calm wedding",
+   "look": {
+    "skin": 1,
+    "hair": "long",
+    "hair_color": "#120c08",
+    "outfit": "saree",
+    "saree": "#f0d9a0",
+    "blouse": "#c0392b",
+    "border": "#c0392b",
+    "bindi": true
+   }
+  }
+ },
+ "locations": {
+  "junction": {
+   "set": "bus_stop",
+   "mood": "day",
+   "fx": [
+    "norays"
+   ],
+   "note": "code-drawn: town junction with tea shop and shelter; the guest buses arrive here, next to the hall"
+  },
+  "hall_front": {
+   "prompt": "front entrance of a small-town Kerala wedding auditorium on a sunny morning, a big entrance arch decorated with marigold and jasmine garlands and banana stems, a red carpet path, coconut palms, empty paved forecourt",
+   "mood": "day",
+   "fx": [],
+   "ground_y": 1700
+  },
+  "hall_inside": {
+   "prompt": "inside a Kerala wedding auditorium in the morning, a decorated stage with a flower backdrop and two empty chairs, rows of empty plastic chairs, ceiling fans, string lights, empty aisle",
+   "mood": "indoor",
+   "fx": [],
+   "ground_y": 1700
+  },
+  "hall_office": {
+   "prompt": "a small cluttered auditorium office in Kerala, a wooden desk with a thick register book and an old landline phone, a wall calendar, a steel cupboard, ceiling fan, a window with daylight",
+   "mood": "indoor",
+   "fx": [],
+   "ground_y": 1700
+  },
+  "kitchen": {
+   "prompt": "a big open wedding kitchen shed behind a Kerala auditorium, huge brass and aluminium cooking vessels on firewood stoves, stacks of banana leaves, steam and smoke, morning sunlight",
+   "mood": "day",
+   "fx": [
+    "dust"
+   ],
+   "ground_y": 1700
+  },
+  "green_room": {
+   "prompt": "a bride's dressing room in a Kerala auditorium, a large mirror with bulbs around it, a dressing table, a closed wooden door, flower garlands hanging, warm light",
+   "mood": "indoor",
+   "fx": [],
+   "ground_y": 1700
+  },
+  "pappan_office": {
+   "prompt": "a small marriage broker's office on the verandah of an old tiled Kerala house, a wooden desk with diaries and an old telephone, many framed wedding photos on the wall, a wall clock, morning light, red oxide floor",
+   "mood": "day",
+   "fx": [],
+   "ground_y": 1700
+  }
+ },
+ "episodes": [
+  {
+   "n": 1,
+   "outline_en": "Hook: one hall, one day, two weddings, both grooms named Shibu. Meet Pappan (300 weddings, never a mistake) and his daughter Revathi, who runs his office. Sunday 10 am: Software Shibu's bus arrives at Mullappoo Auditorium, then a second wedding bus from the other side. The two Shibus meet. Ammini and Uncle Vasu fight over the hall; manager Kuttan's register has only one line: 'Shibu'. Both families show receipts: same date, same time.",
+   "cliffhanger_en": "Both receipts are signed by Pappan himself."
+  },
+  {
+   "n": 2,
+   "outline_en": "Pappan swears he booked only one wedding. He calls Revathi - no answer. The Gulf family says they never met Pappan; 'a young lady from your office' handled it on the phone. Pappan blames Kuttan. Kuttan's solution: hang a curtain down the middle of the hall. Two families, two halves, one stage.",
+   "cliffhanger_en": "Both families booked the same sadya cook, and there is only one kitchen."
+  },
+  {
+   "n": 3,
+   "outline_en": "Kitchen chaos: one cook, two menus; Ammini wants extra payasam, Vasu wants it sweeter. Pappan plays referee with a ladle. He finds the second wedding card: it only says 'R weds Shibu'. Who is R? Nobody has seen the second bride - she is 'getting ready in the green room'.",
+   "cliffhanger_en": "Ammini screams: Anju, Software Shibu's bride, is missing from the green room."
+  },
+  {
+   "n": 4,
+   "outline_en": "Everyone searches. Pappan finds Anju hiding behind the kitchen shed: she just wants a calm wedding. She says the other bride is lovely - she did Anju's hair and 'knew your office very well, Pappan chetta'. Pappan is puzzled. Anju comes back.",
+   "cliffhanger_en": "Vasu and Ammini agree: whichever groom reaches the stage first gets the 11 o'clock slot. A race!"
+  },
+  {
+   "n": 5,
+   "outline_en": "The Shibu race through the hall: chairs, garlands, a flower-petal shower; both fall into the flower backdrop. Pappan pulls them out. Gulf Shibu, laughing, says 'Pappan chettan's house dog Tiger chased me once' - how does he know Tiger?",
+   "cliffhanger_en": "Kuttan whispers: the advance for the second wedding was paid at Pappan's own office."
+  },
+  {
+   "n": 6,
+   "outline_en": "Pappan studies the second receipt closely: green ink, and a little flower curl on the P - he never signs like that. He remembers who always uses a green pen. He refuses to believe it and dials Revathi again.",
+   "cliffhanger_en": "Revathi's ringtone rings... from inside the bride's green room."
+  },
+  {
+   "n": 7,
+   "outline_en": "The green room door is locked; Uncle Vasu blocks it. Pappan runs back to his office for his diary and finds his old 'rejected' file: Gulf Shibu's horoscope, rejected a year ago by phone, without meeting him.",
+   "cliffhanger_en": "Stapled to Shibu's horoscope is the girl's horoscope: Revathi's."
+  },
+  {
+   "n": 8,
+   "outline_en": "Pappan returns angry, but Software Shibu's wedding is collapsing: the generator dies and the payasam runs short; Ammini threatens to leave. Gulf Shibu quietly fixes the generator and sends his side's payasam over. Pappan watches him and goes silent.",
+   "cliffhanger_en": "The green room door slowly opens..."
+  },
+  {
+   "n": 9,
+   "outline_en": "The second bride steps out in a green-gold saree: Revathi. The whole hall gasps. She admits: 'Yes, Acha. I booked it, in your name.' Pappan cannot speak.",
+   "cliffhanger_en": "Revathi asks: 'Will you give me away today?' - and Pappan turns and walks out of the hall."
+  },
+  {
+   "n": 10,
+   "outline_en": "Pappan comes back with two garlands. Revathi explains everything: the horoscope rejection, the same-day booking so her father would have to be there and see the real Shibu, Kuttan's single register line. She apologises and pays Kuttan the second fee from her savings. Two weddings on one stage, 11:00 and 11:45; Pappan gives his daughter away. Pappan: '300 weddings... the 301st is the best.' Tease the next story.",
+   "cliffhanger_en": "The End. Tease the next story."
+  }
+ ]
+}

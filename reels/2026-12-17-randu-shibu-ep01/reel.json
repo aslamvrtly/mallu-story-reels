@@ -1,0 +1,360 @@
+{
+ "series": "randu-shibu",
+ "episode": 1,
+ "title": "രണ്ട് ഷിബു | ഭാഗം 1: ഒരേ ഹാൾ",
+ "title_en": "Same Hall",
+ "summary_en": "Pappan is the biggest marriage broker in town: three hundred weddings and, he says, not a single mistake. His daughter Revathi runs his office, handling the phone, the bookings and the accounts. On Sunday morning Software Shibu's wedding bus arrives at Mullappoo Auditorium, and then a second wedding bus pulls up from the other side. Its groom is also called Shibu, and both families claim the hall for 11 o'clock. Manager Kuttan's register has just one line, 'Shibu', and both receipts show the same date, time and hall. Then everyone looks at the signature: on both receipts it is Pappan's own.",
+ "publish_at": "2026-12-17T16:00:00+05:30",
+ "voice_style": "a warm, playful Malayalam comedy storyteller with great comic timing: bright and festive for the wedding, mock-thriller suspense for the mix-up, distinct funny voices for boastful Pappan, the two Shibus and the shouting families",
+ "explain_en": "1) Medium shot at the decorated auditorium entrance: Pappan in the middle, shocked, with the two grooms (Software Shibu in blue, Gulf Shibu in yellow) pointing at each other. 2) Wide shot of Pappan's office with framed wedding photos on the wall; Pappan stands proudly, hands on hips. 3) Hard cut to a close-up of Pappan boasting. 4) Medium shot: Pappan on the phone, and his daughter Revathi (green saree) holding the office file with a sly little smile. 5) Town junction in daylight: the first wedding bus pulls in, the door opens and guests walk out. 6) Hard cut: a second bus arrives from the other side and stops. 7) The two Shibus face each other at the hall entrance; Software Shibu waves, Gulf Shibu is stunned. 8) In the hall office, Ammini and Uncle Vasu point and shout at a frightened Kuttan. 9) The hall register fills the screen: '20-12-2026' and 'SHIBU' are circled in red, just one line. 10) A receipt fills the screen: date, time and 'MULLAPPOO' circled. 11) Dip to black: the receipt again, 'SHIBU' then 'SIGN: PAPPAN' circled, with a heartbeat. 12) Hard cut to an extreme close-up of Pappan's shocked face. End card: 'To be continued… Part 2 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "hall_front",
+   "shot": "medium",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 330,
+     "s": 0.85,
+     "pose": "point",
+     "face": "angry",
+     "look_at": "right"
+    },
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 0.9,
+     "pose": "scared",
+     "face": "shock"
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 750,
+     "s": 0.85,
+     "pose": "point",
+     "face": "angry",
+     "flip": true
+    }
+   ],
+   "voiceover": "ഒരു ഹാൾ. ഒരു ദിവസം. ഒരേ സമയത്ത് രണ്ട് കല്യാണം! <short pause> രണ്ട് ചെക്കന്മാരുടെയും പേര്… ഷിബു!",
+   "voiceover_en": "One hall. One day. Two weddings at the same time! And both grooms are named… Shibu!",
+   "delivery": "playful and punchy, a beat after each short phrase; comic disbelief, big lift on 'ഷിബു!'",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.85,
+     "frac": true
+    }
+   ],
+   "focus_xy": [
+    540,
+    1250
+   ]
+  },
+  {
+   "loc": "pappan_office",
+   "shot": "wide",
+   "camera": "slow-push",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(110 520)\"><rect width=\"120\" height=\"150\" fill=\"#f3e6c0\" stroke=\"#5a3a1c\" stroke-width=\"10\"/><circle cx=\"40\" cy=\"62\" r=\"18\" fill=\"#3b2a20\"/><circle cx=\"80\" cy=\"62\" r=\"18\" fill=\"#3b2a20\"/><path d=\"M14 150 q26 -60 52 0 M54 150 q26 -60 52 0\" fill=\"#7a2232\"/></g><g transform=\"translate(290 480)\"><rect width=\"120\" height=\"150\" fill=\"#f3e6c0\" stroke=\"#5a3a1c\" stroke-width=\"10\"/><circle cx=\"40\" cy=\"62\" r=\"18\" fill=\"#3b2a20\"/><circle cx=\"80\" cy=\"62\" r=\"18\" fill=\"#3b2a20\"/><path d=\"M14 150 q26 -60 52 0 M54 150 q26 -60 52 0\" fill=\"#7a2232\"/></g><g transform=\"translate(470 540)\"><rect width=\"120\" height=\"150\" fill=\"#f3e6c0\" stroke=\"#5a3a1c\" stroke-width=\"10\"/><circle cx=\"40\" cy=\"62\" r=\"18\" fill=\"#3b2a20\"/><circle cx=\"80\" cy=\"62\" r=\"18\" fill=\"#3b2a20\"/><path d=\"M14 150 q26 -60 52 0 M54 150 q26 -60 52 0\" fill=\"#7a2232\"/></g><g transform=\"translate(650 480)\"><rect width=\"120\" height=\"150\" fill=\"#f3e6c0\" stroke=\"#5a3a1c\" stroke-width=\"10\"/><circle cx=\"40\" cy=\"62\" r=\"18\" fill=\"#3b2a20\"/><circle cx=\"80\" cy=\"62\" r=\"18\" fill=\"#3b2a20\"/><path d=\"M14 150 q26 -60 52 0 M54 150 q26 -60 52 0\" fill=\"#7a2232\"/></g><g transform=\"translate(830 520)\"><rect width=\"120\" height=\"150\" fill=\"#f3e6c0\" stroke=\"#5a3a1c\" stroke-width=\"10\"/><circle cx=\"40\" cy=\"62\" r=\"18\" fill=\"#3b2a20\"/><circle cx=\"80\" cy=\"62\" r=\"18\" fill=\"#3b2a20\"/><path d=\"M14 150 q26 -60 52 0 M54 150 q26 -60 52 0\" fill=\"#7a2232\"/></g></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 0.95,
+     "pose": "hips",
+     "face": "smirk"
+    }
+   ],
+   "voiceover": "ഇത് പപ്പൻ. നാട്ടിലെ ഏറ്റവും വലിയ കല്യാണ ബ്രോക്കർ. മുന്നൂറ് കല്യാണം ഉറപ്പിച്ച ആള്.",
+   "voiceover_en": "This is Pappan. The biggest marriage broker in town. The man who has fixed three hundred weddings.",
+   "delivery": "warm, amused storyteller introducing a local legend; stress 'മുന്നൂറ്' with mock respect"
+  },
+  {
+   "loc": "pappan_office",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "happy",
+     "talk": true
+    }
+   ],
+   "voiceover": "പപ്പൻ ഒരു കല്യാണം ഉറപ്പിച്ചാൽ, അത് ഉറപ്പാ! ഇന്നുവരെ ഒരു തെറ്റും പറ്റിയിട്ടില്ല!",
+   "voiceover_en": "When Pappan fixes a wedding, it's fixed! Not a single mistake till today!",
+   "delivery": "Pappan's voice: boastful, loud and proud, chest out, slapping each word; smug on 'ഒരു തെറ്റും'"
+  },
+  {
+   "loc": "pappan_office",
+   "shot": "medium",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 420,
+     "s": 0.92,
+     "pose": "phone",
+     "face": "happy",
+     "prop": "phone"
+    },
+    {
+     "id": "revathi",
+     "x": 690,
+     "s": 0.9,
+     "pose": "hold",
+     "face": "sly",
+     "prop": "file",
+     "flip": true
+    }
+   ],
+   "voiceover": "ഓഫീസ് നോക്കുന്നത് മകൾ രേവതിയാണ്. ഫോണും ബുക്കിംഗും കണക്കും എല്ലാം അവളുടെ കയ്യിലാ.",
+   "voiceover_en": "His daughter Revathi runs the office. The phone, the bookings, the accounts, everything is in her hands.",
+   "delivery": "lighter, knowing and a little sly, slowing on 'എല്ലാം അവളുടെ കയ്യിലാ' as if hinting at something",
+   "focus_xy": [
+    555,
+    1280
+   ]
+  },
+  {
+   "loc": "junction",
+   "shot": "wide",
+   "camera": "static",
+   "transition": "fade",
+   "vehicle": {
+    "type": "bus",
+    "from": -900,
+    "to": 260,
+    "s": 0.8,
+    "door": "open",
+    "stop": true,
+    "heads": 6
+   },
+   "crowd": {
+    "n": 6,
+    "rows": 2,
+    "from": 580,
+    "x0": 650,
+    "x1": 990,
+    "y": 1780,
+    "s": 0.46,
+    "delay": 0.5,
+    "gap": 0.3,
+    "row_gap": 60
+   },
+   "voiceover": "ഞായറാഴ്ച രാവിലെ പത്തുമണി. സോഫ്റ്റ്‌വെയർ ഷിബുവിന്റെ കല്യാണ ബസ് ഹാളിന് മുന്നിലെത്തി.",
+   "voiceover_en": "Sunday, ten in the morning. Software Shibu's wedding bus pulled up in front of the hall.",
+   "delivery": "bright and cheerful, festive pace, like a wedding morning; easy and happy"
+  },
+  {
+   "loc": "junction",
+   "shot": "wide",
+   "camera": "pan-left",
+   "transition": "cut",
+   "vehicle": {
+    "type": "bus",
+    "from": 1900,
+    "to": 700,
+    "s": 0.8,
+    "door": "closed",
+    "stop": true,
+    "heads": 7,
+    "dir": -1
+   },
+   "voiceover": "അപ്പോഴതാ… എതിരെനിന്ന് വേറൊരു ബസ്! അതിലും നിറയെ കല്യാണക്കാർ!",
+   "voiceover_en": "And then… another bus from the opposite side! That one full of wedding guests too!",
+   "delivery": "sudden surprise, faster; comic double-take on 'വേറൊരു ബസ്!'",
+   "sfx": [
+    "brake"
+   ]
+  },
+  {
+   "loc": "hall_front",
+   "shot": "medium",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 370,
+     "s": 0.95,
+     "pose": "wave",
+     "face": "happy"
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 710,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "shock",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "voiceover": "രണ്ട് ചെക്കന്മാരും മുഖാമുഖം. ഞാൻ ഷിബു… <short pause> ഞാനും ഷിബു!",
+   "voiceover_en": "The two grooms face to face. 'I'm Shibu…' 'I'm Shibu too!'",
+   "delivery": "comic timing: first 'ഞാൻ ഷിബു' polite and shy, pause, then 'ഞാനും ഷിബു!' bewildered and louder",
+   "focus_xy": [
+    540,
+    1250
+   ]
+  },
+  {
+   "loc": "hall_office",
+   "shot": "wide",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 250,
+     "s": 0.92,
+     "pose": "point",
+     "face": "angry",
+     "talk": true
+    },
+    {
+     "id": "kuttan",
+     "x": 540,
+     "s": 0.9,
+     "pose": "scared",
+     "face": "scared"
+    },
+    {
+     "id": "vasu",
+     "x": 830,
+     "s": 0.95,
+     "pose": "point",
+     "face": "angry",
+     "flip": true
+    }
+   ],
+   "voiceover": "ഹാൾ ഞങ്ങളുടേതാ! അല്ല, ഞങ്ങളുടേത്! പാവം മാനേജർ കുട്ടൻ നടുക്ക് പെട്ടു.",
+   "voiceover_en": "'The hall is ours!' 'No, it's ours!' Poor manager Kuttan got stuck in the middle.",
+   "delivery": "two shouting voices, sharp and quick; then the narrator drops to pity and humour on 'പാവം… കുട്ടൻ'"
+  },
+  {
+   "loc": "hall_office",
+   "camera": "push-in",
+   "transition": "cut",
+   "insert": {
+    "type": "ticket",
+    "title": "HALL REGISTER",
+    "rows": [
+     [
+      "DATE",
+      "20-12-2026"
+     ],
+     [
+      "NAME",
+      "SHIBU"
+     ]
+    ]
+   },
+   "voiceover": "കുട്ടൻ രജിസ്റ്റർ തുറന്നു. ഡിസംബർ ഇരുപത്… ഒരൊറ്റ വരി. പേര്, ഷിബു.",
+   "voiceover_en": "Kuttan opened the register. December twentieth… just one line. Name: Shibu.",
+   "delivery": "slower, reading carefully; puzzled pause after 'ഒരൊറ്റ വരി', flat comic 'പേര്, ഷിബു'",
+   "sfx": [
+    "paper"
+   ]
+  },
+  {
+   "loc": "hall_office",
+   "camera": "static",
+   "transition": "cut",
+   "insert": {
+    "type": "ticket",
+    "title": "RECEIPT",
+    "rows": [
+     [
+      "DATE",
+      "20-12-2026"
+     ],
+     [
+      "TIME",
+      "11:00 AM"
+     ],
+     [
+      "HALL",
+      "MULLAPPOO"
+     ]
+    ]
+   },
+   "voiceover": "രണ്ട് കുടുംബവും രസീത് എടുത്തുകാട്ടി. ഒരേ തീയതി. ഒരേ സമയം. ഒരേ ഹാൾ.",
+   "voiceover_en": "Both families pulled out their receipts. Same date. Same time. Same hall.",
+   "delivery": "building tension like a mock thriller; 'ഒരേ' hit harder each time"
+  },
+  {
+   "loc": "hall_office",
+   "camera": "push-in",
+   "transition": "black",
+   "insert": {
+    "type": "ticket",
+    "title": "RECEIPT",
+    "rows": [
+     [
+      "NAME",
+      "SHIBU"
+     ],
+     [
+      "SIGN",
+      "PAPPAN"
+     ]
+    ]
+   },
+   "voiceover": "എല്ലാവരും താഴേക്ക് നോക്കി. ബുക്ക് ചെയ്ത ആളുടെ ഒപ്പ്… <long pause>",
+   "voiceover_en": "Everyone looked down. The signature of the person who booked it…",
+   "delivery": "near-whisper, slow suspense, dragging the last words into a long pause",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.5,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "pappan_office",
+   "shot": "extreme",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "scared",
+     "face": "shock"
+    }
+   ],
+   "voiceover": "പപ്പൻ! <short pause> രണ്ട് രസീതിലും… പപ്പന്റെ സ്വന്തം ഒപ്പ്!",
+   "voiceover_en": "Pappan! On both receipts… Pappan's own signature!",
+   "delivery": "'പപ്പൻ!' explodes, then slow and dramatic, comic doom on 'സ്വന്തം ഒപ്പ്!'",
+   "sfx": [
+    "boom"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "ഒരു ഹാൾ, **രണ്ട് ഷിബു!**",
+  "scene": 0,
+  "at": 0.6
+ },
+ "caption": "ഒരു ഹാൾ, ഒരേ ദിവസം, രണ്ട് കല്യാണം… രണ്ട് ചെക്കനും പേര് ഷിബു! 😂\nതെറ്റ് പറ്റിയത് പപ്പനോ, അതോ വേറെ ആർക്കെങ്കിലുമോ? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 2 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "നിങ്ങളുടെ നാട്ടിൽ ഇങ്ങനെ ഒരു കല്യാണ കൺഫ്യൂഷൻ ഉണ്ടായിട്ടുണ്ടോ? 😄",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamcomedy",
+  "#randushibu",
+  "#keralawedding",
+  "#keralastories",
+  "#malayalamreels",
+  "#comedystory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original light comedy, labelled as fiction on screen and in the caption. No real people, companies or brands; the auditorium and town are fictional. No religious ceremony, caste or community details; the families are not mocked for who they are, the humour is the mix-up. No violence, weapons, alcohol or unsafe acts; the shouting is comic and nobody is hurt."
+ }
+}
