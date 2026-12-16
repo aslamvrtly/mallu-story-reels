@@ -12,10 +12,10 @@ The safety rules in CLAUDE.md still apply to every idea (original fiction, no re
 
 ## Aslam's picks
 <!-- Add your ideas here, one per line, top = next. -->
+- [ ] Comedy: a small-town wedding broker books two families into the same hall on the same day, and both grooms are called Shibu.
 
 ## Claude's suggestions (used only when "Aslam's picks" is empty)
 - [ ] Horror-lite / mystery: in an old tharavadu, a wooden cradle rocks by itself every night at 2:12. The answer is human, not a ghost.
-- [ ] Comedy: a small-town wedding broker books two families into the same hall on the same day, and both grooms are called Shibu.
 - [ ] Adventure: a fisher boy at a Kerala harbour finds an old brass compass that points away from north, towards a forgotten island.
 - [ ] Family drama: a retired postman starts delivering letters that were lost 20 years ago, and each one changes a family.
 - [ ] Fantasy / sci-fi: a transistor radio in a tea-estate bungalow picks up tomorrow's local news.
