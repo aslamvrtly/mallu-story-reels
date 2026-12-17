@@ -1,0 +1,358 @@
+{
+ "series": "randu-shibu",
+ "episode": 2,
+ "title": "രണ്ട് ഷിബു | ഭാഗം 2: നടുക്കൊരു കർട്ടൻ",
+ "title_en": "A Curtain in the Middle",
+ "summary_en": "Pappan swears he booked only one wedding, Software Shibu's. He calls his daughter Revathi, who runs his office, but she does not pick up. Uncle Vasu says the Gulf family has never even met Pappan: a young lady from Pappan's office booked everything for them on the phone. Pappan frowns, but instead of admitting anything he blames hall manager Kuttan for writing only one line in the register. Kuttan's solution is a big curtain down the middle of the hall: two families, two halves, one stage. Then Kuttan checks the sadya bookings: both families booked the same cook, Velayudhan, and there is only one kitchen.",
+ "publish_at": "2026-12-18T16:00:00+05:30",
+ "voice_style": "a warm, playful Malayalam comedy storyteller with sharp comic timing: mock-thriller hushes for the mix-up, a loud offended Pappan, a booming stubborn Uncle Vasu, a sleepy sheepish Kuttan",
+ "explain_en": "1) Close-up of Pappan in the hall office holding the receipt, shocked (recap). 2) Hard cut, medium shot: Pappan swears angrily at a frightened Kuttan that he booked only one wedding. 3) Close-up at the hall entrance: Pappan on the phone; it rings and rings (buzz sounds), nobody answers. 4) Medium shot: Uncle Vasu points and booms at Pappan, Gulf Shibu standing behind with crossed arms. 5) Close-up of Uncle Vasu explaining that a young lady from Pappan's office booked it by phone. 6) Hard cut to an extreme close-up of Pappan thinking, frowning. 7) In the hall office, Pappan points and blames Kuttan, who shrugs. 8) Close-up of Kuttan thinking: 'There is a way, sir…'. 9) Hard cut to the hall: a big red curtain hangs down the middle, Ammini on one side and Uncle Vasu on the other, both with arms crossed. 10) Medium shot: Pappan proud with hands on hips, Kuttan smiling, the curtain between them. 11) Dip to black: the sadya booking slip fills the screen, 'ORDER 1 VELAYUDHAN' and 'ORDER 2 VELAYUDHAN' circled one after another, heartbeat. 12) Hard cut to the kitchen: Pappan and Kuttan shocked next to one big brass vessel on a firewood stove. End card: 'To be continued… Part 3 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "hall_office",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "hold",
+     "face": "shock",
+     "prop": "ticket"
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… രണ്ട് രസീതിലും പപ്പന്റെ ഒപ്പ്! <short pause> പക്ഷേ, പപ്പൻ ഒപ്പിട്ടോ?",
+   "voiceover_en": "Last time… Pappan's signature on both receipts! But did Pappan sign them?",
+   "delivery": "intimate recap, playful mock suspense; 'ഒപ്പിട്ടോ?' left hanging as a real question"
+  },
+  {
+   "loc": "hall_office",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 430,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "angry",
+     "talk": true
+    },
+    {
+     "id": "kuttan",
+     "x": 720,
+     "s": 0.9,
+     "pose": "scared",
+     "face": "scared",
+     "flip": true
+    }
+   ],
+   "focus_xy": [
+    575,
+    1260
+   ],
+   "voiceover": "ഇല്ല! ഞാൻ ഒരൊറ്റ കല്യാണമേ ബുക്ക് ചെയ്തുള്ളൂ! സോഫ്റ്റ്‌വെയർ ഷിബുവിന്റെ മാത്രം! സത്യം!",
+   "voiceover_en": "No! I booked only one wedding! Only Software Shibu's! I swear!",
+   "delivery": "Pappan's voice: loud, offended, swearing it; hits 'ഒരൊറ്റ' and 'സത്യം!' hard"
+  },
+  {
+   "loc": "hall_front",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "phone",
+     "face": "serious",
+     "prop": "phone"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "buzz",
+     "at": 0.3,
+     "frac": true
+    },
+    {
+     "name": "buzz",
+     "at": 0.6,
+     "frac": true
+    }
+   ],
+   "voiceover": "പപ്പൻ ഉടനെ മകൾ രേവതിയെ വിളിച്ചു. ബെല്ലടിക്കുന്നുണ്ട്… <short pause> പക്ഷേ ആരും എടുക്കുന്നില്ല.",
+   "voiceover_en": "Pappan immediately called his daughter Revathi. It's ringing… but nobody picks up.",
+   "delivery": "quicker, then slowing with each ring; puzzled and a little worried on 'ആരും എടുക്കുന്നില്ല'"
+  },
+  {
+   "loc": "hall_front",
+   "shot": "medium",
+   "camera": "pan-right",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 340,
+     "s": 0.92,
+     "pose": "phone",
+     "face": "sad",
+     "prop": "phone"
+    },
+    {
+     "id": "vasu",
+     "x": 570,
+     "s": 0.95,
+     "pose": "point",
+     "face": "angry",
+     "flip": true,
+     "talk": true
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 790,
+     "s": 0.88,
+     "pose": "cross",
+     "face": "neutral",
+     "flip": true
+    }
+   ],
+   "focus_xy": [
+    565,
+    1250
+   ],
+   "voiceover": "വാസു അമ്മാവൻ ഇടഞ്ഞു: ഞങ്ങൾ നിങ്ങളെ കണ്ടിട്ടു പോലുമില്ല!",
+   "voiceover_en": "Uncle Vasu flared up: 'We have never even seen you!'",
+   "delivery": "Uncle Vasu's voice: booming, deep and stubborn, every word like a drumbeat",
+   "sfx": [
+    "hit"
+   ]
+  },
+  {
+   "loc": "hall_front",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "vasu",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "serious",
+     "talk": true
+    }
+   ],
+   "voiceover": "എല്ലാം ഫോണിലാ നടന്നത്. നിങ്ങളുടെ ഓഫീസിലെ ഒരു പെൺകുട്ടിയാ ബുക്ക് ചെയ്തത്.",
+   "voiceover_en": "It was all done on the phone. A young lady from your office made the booking.",
+   "delivery": "Vasu's voice, a little calmer, matter-of-fact; slow and clear on 'ഓഫീസിലെ ഒരു പെൺകുട്ടി'"
+  },
+  {
+   "loc": "hall_front",
+   "shot": "extreme",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "think",
+     "face": "serious"
+    }
+   ],
+   "voiceover": "ഓഫീസിലെ പെൺകുട്ടിയോ? <short pause> പപ്പന്റെ നെറ്റി ചുളിഞ്ഞു. പക്ഷേ, തെറ്റ് സമ്മതിക്കാനോ? ഇല്ല!",
+   "voiceover_en": "A girl from the office? Pappan frowned. But admit a mistake? Never!",
+   "delivery": "slow and thoughtful at first, then a comic snap: 'ഇല്ല!' quick and stubborn"
+  },
+  {
+   "loc": "hall_office",
+   "shot": "medium",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 400,
+     "s": 0.95,
+     "pose": "point",
+     "face": "angry",
+     "talk": true
+    },
+    {
+     "id": "kuttan",
+     "x": 720,
+     "s": 0.9,
+     "pose": "shrug",
+     "face": "sad",
+     "flip": true
+    }
+   ],
+   "focus_xy": [
+    560,
+    1260
+   ],
+   "voiceover": "എല്ലാം ഈ കുട്ടന്റെ പണിയാ! രജിസ്റ്ററിൽ ഒറ്റ വരി!",
+   "voiceover_en": "This is all Kuttan's doing! Just one line in the register!",
+   "delivery": "Pappan's voice: blaming, fast and theatrical, finger-wagging on 'കുട്ടന്റെ പണിയാ!'"
+  },
+  {
+   "loc": "hall_office",
+   "shot": "close",
+   "camera": "slow-push",
+   "chars": [
+    {
+     "id": "kuttan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "think",
+     "face": "neutral",
+     "talk": true
+    }
+   ],
+   "voiceover": "പാവം കുട്ടൻ തല ചൊറിഞ്ഞു. എന്നിട്ട് പതുക്കെ പറഞ്ഞു: ഒരു വഴിയുണ്ട്, സാറേ…",
+   "voiceover_en": "Poor Kuttan scratched his head. Then he said softly: 'There is a way, sir…'",
+   "delivery": "sleepy, slow and sheepish Kuttan; soft, sly lift on 'ഒരു വഴിയുണ്ട്'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "pull-out",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"380\" y=\"560\" width=\"320\" height=\"22\" rx=\"8\" fill=\"#5a3a1c\" stroke=\"#2a1a0c\" stroke-width=\"6\"/><path d=\"M440 582 H640 L660 1740 H420 Z\" fill=\"#9b1d2e\" stroke=\"#4a0c14\" stroke-width=\"8\"/><path d=\"M480 590 L470 1740 M520 590 L520 1740 M560 590 L570 1740 M600 590 L615 1740\" stroke=\"#6e1220\" stroke-width=\"10\"/><path d=\"M420 1740 H660\" stroke=\"#e6b422\" stroke-width=\"16\"/><circle cx=\"440\" cy=\"590\" r=\"10\" fill=\"#e6b422\"/><circle cx=\"640\" cy=\"590\" r=\"10\" fill=\"#e6b422\"/></svg>",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 250,
+     "s": 0.95,
+     "pose": "cross",
+     "face": "angry"
+    },
+    {
+     "id": "vasu",
+     "x": 830,
+     "s": 0.95,
+     "pose": "cross",
+     "face": "angry",
+     "flip": true
+    }
+   ],
+   "voiceover": "ഹാളിന്റെ നടുക്ക് ഒരു കർട്ടൻ! ഇപ്പുറം ഒരു കുടുംബം. അപ്പുറം മറ്റേ കുടുംബം.",
+   "voiceover_en": "A curtain down the middle of the hall! One family on this side. The other family on that side.",
+   "delivery": "bright comic reveal, like unveiling a grand invention; a beat between 'ഇപ്പുറം' and 'അപ്പുറം'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "push-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"380\" y=\"560\" width=\"320\" height=\"22\" rx=\"8\" fill=\"#5a3a1c\" stroke=\"#2a1a0c\" stroke-width=\"6\"/><path d=\"M440 582 H640 L660 1740 H420 Z\" fill=\"#9b1d2e\" stroke=\"#4a0c14\" stroke-width=\"8\"/><path d=\"M480 590 L470 1740 M520 590 L520 1740 M560 590 L570 1740 M600 590 L615 1740\" stroke=\"#6e1220\" stroke-width=\"10\"/><path d=\"M420 1740 H660\" stroke=\"#e6b422\" stroke-width=\"16\"/><circle cx=\"440\" cy=\"590\" r=\"10\" fill=\"#e6b422\"/><circle cx=\"640\" cy=\"590\" r=\"10\" fill=\"#e6b422\"/></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 330,
+     "s": 0.92,
+     "pose": "hips",
+     "face": "happy"
+    },
+    {
+     "id": "kuttan",
+     "x": 760,
+     "s": 0.88,
+     "pose": "idle",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "focus_xy": [
+    540,
+    1240
+   ],
+   "voiceover": "രണ്ട് പകുതി, ഒരു സ്റ്റേജ്. ഹാവൂ… പ്രശ്നം തീർന്നു! പപ്പൻ നെഞ്ചുവിരിച്ചു.",
+   "voiceover_en": "Two halves, one stage. Phew… problem solved! Pappan puffed out his chest.",
+   "delivery": "relieved sigh on 'ഹാവൂ', then smug and proud, slowing down happily"
+  },
+  {
+   "loc": "kitchen",
+   "camera": "push-in",
+   "transition": "black",
+   "insert": {
+    "type": "ticket",
+    "title": "SADYA BOOKING",
+    "rows": [
+     [
+      "ORDER 1",
+      "VELAYUDHAN"
+     ],
+     [
+      "ORDER 2",
+      "VELAYUDHAN"
+     ]
+    ]
+   },
+   "sfx": [
+    "paper",
+    {
+     "name": "heartbeat",
+     "at": 0.6,
+     "frac": true
+    }
+   ],
+   "voiceover": "അപ്പോഴാ കുട്ടൻ സദ്യയുടെ ബുക്കിംഗ് നോക്കിയത്. ഓർഡർ ഒന്ന്… ഓർഡർ രണ്ട്…",
+   "voiceover_en": "That's when Kuttan checked the sadya bookings. Order one… order two…",
+   "delivery": "mock-thriller hush, slow, reading each order with a growing dread"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"455\" y=\"1500\" width=\"210\" height=\"200\" fill=\"#6b4a32\" stroke=\"#2a1a0c\" stroke-width=\"8\"/><path d=\"M480 1700 l30 -60 l30 60 M580 1700 l30 -60 l30 60\" fill=\"#f2a33a\"/><path d=\"M420 1420 Q560 1550 700 1420 Z\" fill=\"#c9952e\" stroke=\"#5a3a10\" stroke-width=\"10\"/><ellipse cx=\"560\" cy=\"1420\" rx=\"140\" ry=\"24\" fill=\"#e8c25a\" stroke=\"#5a3a10\" stroke-width=\"8\"/><path d=\"M520 1380 q-20 -50 10 -100 M590 1380 q20 -60 -10 -120\" stroke=\"#ffffff\" stroke-width=\"10\" fill=\"none\" opacity=\".5\"/></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 360,
+     "s": 0.92,
+     "pose": "scared",
+     "face": "shock"
+    },
+    {
+     "id": "kuttan",
+     "x": 790,
+     "s": 0.88,
+     "pose": "scared",
+     "face": "shock",
+     "flip": true
+    }
+   ],
+   "focus_xy": [
+    560,
+    1290
+   ],
+   "sfx": [
+    "boom"
+   ],
+   "voiceover": "രണ്ടിലും ഒരേ പാചകക്കാരൻ, വേലായുധൻ! <short pause> അടുക്കളയോ… ഒന്നേയുള്ളൂ!",
+   "voiceover_en": "Both have the same cook, Velayudhan! And the kitchen… there is only one!",
+   "delivery": "shocked lift on 'ഒരേ പാചകക്കാരൻ', pause, then comic doom on 'ഒന്നേയുള്ളൂ!'"
+  }
+ ],
+ "thumbnail": {
+  "text": "ഒരു അടുക്കള, **രണ്ട് സദ്യ!**",
+  "scene": 11,
+  "at": 0.6
+ },
+ "caption": "ഹാൾ നടുക്ക് കർട്ടനിട്ട് പകുത്തു… പക്ഷേ അടുക്കള ഒന്നേയുള്ളൂ, പാചകക്കാരനും ഒരാൾ! 😂\n'ഓഫീസിലെ ആ പെൺകുട്ടി' ആരായിരിക്കും? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 3 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ഒരേ പാചകക്കാരൻ, രണ്ട് സദ്യ… വേലായുധൻ എന്ത് ചെയ്യും? 😄",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamcomedy",
+  "#randushibu",
+  "#keralawedding",
+  "#keralastories",
+  "#malayalamreels",
+  "#comedystory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original light comedy, labelled as fiction on screen and in the caption. No real people, companies, brands or places; the hall, cook and families are fictional. No religious ceremony, caste or community details; the humour is the double booking, not who the families are. No violence, weapons, alcohol or unsafe acts; the arguing and blaming are comic and nobody is hurt."
+ }
+}
