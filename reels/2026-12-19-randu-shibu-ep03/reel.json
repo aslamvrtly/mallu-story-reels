@@ -1,0 +1,327 @@
+{
+ "series": "randu-shibu",
+ "episode": 3,
+ "title": "രണ്ട് ഷിബു | ഭാഗം 3: ആരാണീ 'ആർ'?",
+ "title_en": "Who Is R?",
+ "summary_en": "The two families go to war in the single kitchen: Ammini wants double payasam, and Uncle Vasu says it is not sweet enough. Pappan jumps in like a referee and splits it: one pot with double payasam, the other with double sweetness. Back in the hall he finds the other family's wedding card on a chair. The groom is Shibu, but the bride's name is just one letter: R. Nobody has seen this bride; Uncle Vasu says she is getting ready in the green room and will come out only at the auspicious time. Then a scream comes from the green room: Ammini finds the chair empty - Anju, Software Shibu's bride, is missing.",
+ "publish_at": "2026-12-19T16:00:00+05:30",
+ "voice_style": "a warm, playful Malayalam comedy storyteller with sharp comic timing: boxing-announcer energy for the kitchen war, bossy shrill Ammini, booming stubborn Uncle Vasu, smug Pappan, a mock-thriller hush for the wedding card, and real panic at the end",
+ "explain_en": "1) Close-up in the kitchen: Pappan shocked next to the big brass payasam pot (recap). 2) Hard cut, wide: Ammini on the left and Uncle Vasu on the right, arms crossed, the payasam pot on the firewood stove between them. 3) Close-up of Ammini pointing and demanding double payasam. 4) Hard cut, close-up of Uncle Vasu complaining it isn't sweet enough. 5) Medium shot: Pappan steps in between them like a referee. 6) Medium shot: a smug Pappan between two payasam pots announces his solution: one pot double payasam, the other double sweet. 7) Back in the curtained hall, Pappan reads a wedding card. 8) Hard cut: the card fills the screen, 'GROOM SHIBU' and 'BRIDE R' circled one after the other. 9) Extreme close-up of Pappan thinking: who is R? 10) Medium shot: Uncle Vasu laughs that the bride is getting ready in the green room, Gulf Shibu smirking, Pappan shrugging. 11) Dip to black: the green room, Ammini rushes in shocked; the bride's stool with a jasmine garland is empty. 12) Hard cut, close-up of Ammini wailing that Anju is missing. End card: 'To be continued… Part 4 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "kitchen",
+   "shot": "close",
+   "camera": "push-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(540 1500) scale(1.0)\"><rect x=\"-110\" y=\"0\" width=\"220\" height=\"200\" fill=\"#6b4a32\" stroke=\"#2a1a0c\" stroke-width=\"8\"/><path d=\"M-80 200 l30 -60 l30 60 M30 200 l30 -60 l30 60\" fill=\"#f2a33a\"/><path d=\"M-150 -70 Q0 70 150 -70 Z\" fill=\"#c9952e\" stroke=\"#5a3a10\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"150\" ry=\"26\" fill=\"#b8743a\" stroke=\"#5a3a10\" stroke-width=\"8\"/><path d=\"M40 -80 L150 -300\" stroke=\"#8a6a3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-40 -110 q-20 -50 10 -100 M30 -110 q20 -60 -10 -120\" stroke=\"#ffffff\" stroke-width=\"10\" fill=\"none\" opacity=\".5\"/></g></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "scared",
+     "face": "shock"
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… രണ്ട് സദ്യ, ഒരേ പാചകക്കാരൻ, ഒറ്റ അടുക്കള! <short pause> ഇനി എന്ത് ചെയ്യും?",
+   "voiceover_en": "Last time… two feasts, the same cook, one kitchen! What now?",
+   "delivery": "playful recap, quick list, then a comic worried lift on 'ഇനി എന്ത് ചെയ്യും?'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "wide",
+   "camera": "pull-out",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(540 1500) scale(1.0)\"><rect x=\"-110\" y=\"0\" width=\"220\" height=\"200\" fill=\"#6b4a32\" stroke=\"#2a1a0c\" stroke-width=\"8\"/><path d=\"M-80 200 l30 -60 l30 60 M30 200 l30 -60 l30 60\" fill=\"#f2a33a\"/><path d=\"M-150 -70 Q0 70 150 -70 Z\" fill=\"#c9952e\" stroke=\"#5a3a10\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"150\" ry=\"26\" fill=\"#b8743a\" stroke=\"#5a3a10\" stroke-width=\"8\"/><path d=\"M40 -80 L150 -300\" stroke=\"#8a6a3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-40 -110 q-20 -50 10 -100 M30 -110 q20 -60 -10 -120\" stroke=\"#ffffff\" stroke-width=\"10\" fill=\"none\" opacity=\".5\"/></g></svg>",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 230,
+     "s": 0.92,
+     "pose": "cross",
+     "face": "angry"
+    },
+    {
+     "id": "vasu",
+     "x": 850,
+     "s": 0.92,
+     "pose": "cross",
+     "face": "angry",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    "hit"
+   ],
+   "voiceover": "പത്തുമിനിറ്റിനകം അടുക്കളയിൽ യുദ്ധം തുടങ്ങി! ഇപ്പുറം അമ്മിണി. അപ്പുറം വാസു അമ്മാവൻ. നടുക്ക് പായസച്ചെമ്പ്.",
+   "voiceover_en": "Within ten minutes a war broke out in the kitchen! Ammini on this side. Uncle Vasu on that side. The payasam pot in the middle.",
+   "delivery": "like a boxing announcer, building energy; a beat between 'ഇപ്പുറം' and 'അപ്പുറം'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 540,
+     "s": 1.0,
+     "pose": "point",
+     "face": "angry",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഞങ്ങൾക്ക് പായസം ഇരട്ടി വേണം! ഒരു തുള്ളി കുറഞ്ഞാൽ… കല്യാണമില്ല!",
+   "voiceover_en": "We want double payasam! If it's one drop short… there's no wedding!",
+   "delivery": "Ammini's voice: loud, bossy, shrill; stress 'ഇരട്ടി', short pause, then 'കല്യാണമില്ല!' like a threat"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "vasu",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "angry",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഇത് പായസമോ, കഞ്ഞിവെള്ളമോ? മധുരം പോരാ! ഇനിയും ശർക്കര ഇട്!",
+   "voiceover_en": "Is this payasam or rice water? Not sweet enough! Put in more jaggery!",
+   "delivery": "Uncle Vasu's voice: deep booming, mocking on 'കഞ്ഞിവെള്ളമോ?', hammering 'ശർക്കര ഇട്!'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "medium",
+   "camera": "slow-push",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 300,
+     "s": 0.9,
+     "pose": "point",
+     "face": "angry"
+    },
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 0.95,
+     "pose": "shrug",
+     "face": "serious"
+    },
+    {
+     "id": "vasu",
+     "x": 780,
+     "s": 0.9,
+     "pose": "point",
+     "face": "angry",
+     "flip": true
+    }
+   ],
+   "focus": "pappan",
+   "voiceover": "പപ്പൻ രണ്ടുപേർക്കും നടുവിൽ ചാടിക്കയറി. ഒരു ഫുട്ബോൾ റഫറിയെപ്പോലെ!",
+   "voiceover_en": "Pappan jumped in between the two of them. Like a football referee!",
+   "delivery": "fast and bouncy, comic; a proud flourish on 'റഫറിയെപ്പോലെ!'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "medium",
+   "camera": "push-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(300 1540) scale(0.62)\"><rect x=\"-110\" y=\"0\" width=\"220\" height=\"200\" fill=\"#6b4a32\" stroke=\"#2a1a0c\" stroke-width=\"8\"/><path d=\"M-80 200 l30 -60 l30 60 M30 200 l30 -60 l30 60\" fill=\"#f2a33a\"/><path d=\"M-150 -70 Q0 70 150 -70 Z\" fill=\"#c9952e\" stroke=\"#5a3a10\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"150\" ry=\"26\" fill=\"#b8743a\" stroke=\"#5a3a10\" stroke-width=\"8\"/><path d=\"M40 -80 L150 -300\" stroke=\"#8a6a3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-40 -110 q-20 -50 10 -100 M30 -110 q20 -60 -10 -120\" stroke=\"#ffffff\" stroke-width=\"10\" fill=\"none\" opacity=\".5\"/></g><g transform=\"translate(780 1540) scale(0.62)\"><rect x=\"-110\" y=\"0\" width=\"220\" height=\"200\" fill=\"#6b4a32\" stroke=\"#2a1a0c\" stroke-width=\"8\"/><path d=\"M-80 200 l30 -60 l30 60 M30 200 l30 -60 l30 60\" fill=\"#f2a33a\"/><path d=\"M-150 -70 Q0 70 150 -70 Z\" fill=\"#c9952e\" stroke=\"#5a3a10\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"150\" ry=\"26\" fill=\"#b8743a\" stroke=\"#5a3a10\" stroke-width=\"8\"/><path d=\"M40 -80 L150 -300\" stroke=\"#8a6a3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-40 -110 q-20 -50 10 -100 M30 -110 q20 -60 -10 -120\" stroke=\"#ffffff\" stroke-width=\"10\" fill=\"none\" opacity=\".5\"/></g></svg>",
+   "focus_xy": [
+    540,
+    1300
+   ],
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "happy",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഒരു ചെമ്പിൽ ഇരട്ടി പായസം! മറ്റേ ചെമ്പിൽ ഇരട്ടി മധുരം! <short pause> ഇപ്പോ പ്രശ്നം തീർന്നില്ലേ?",
+   "voiceover_en": "Double payasam in one pot! Double sweetness in the other pot! Now isn't the problem solved?",
+   "delivery": "Pappan's voice: smug, show-off salesman, slow and pleased on 'തീർന്നില്ലേ?'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "push-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"380\" y=\"560\" width=\"320\" height=\"22\" rx=\"8\" fill=\"#5a3a1c\" stroke=\"#2a1a0c\" stroke-width=\"6\"/><path d=\"M440 582 H640 L660 1740 H420 Z\" fill=\"#9b1d2e\" stroke=\"#4a0c14\" stroke-width=\"8\"/><path d=\"M480 590 L470 1740 M520 590 L520 1740 M560 590 L570 1740 M600 590 L615 1740\" stroke=\"#6e1220\" stroke-width=\"10\"/><path d=\"M420 1740 H660\" stroke=\"#e6b422\" stroke-width=\"16\"/><circle cx=\"440\" cy=\"590\" r=\"10\" fill=\"#e6b422\"/><circle cx=\"640\" cy=\"590\" r=\"10\" fill=\"#e6b422\"/></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 760,
+     "s": 0.95,
+     "pose": "read",
+     "face": "neutral",
+     "prop": "letter"
+    }
+   ],
+   "focus": "pappan",
+   "sfx": [
+    "paper"
+   ],
+   "voiceover": "ഹാളിൽ തിരിച്ചെത്തിയ പപ്പന് ഒരു കല്യാണക്കുറി കിട്ടി. മറ്റേ കൂട്ടരുടേത്.",
+   "voiceover_en": "Back in the hall, Pappan got hold of a wedding card. The other family's.",
+   "delivery": "calmer storyteller, slowing down, curious; lower on 'മറ്റേ കൂട്ടരുടേത്'"
+  },
+  {
+   "loc": "hall_inside",
+   "camera": "push-in",
+   "transition": "cut",
+   "insert": {
+    "type": "ticket",
+    "title": "WEDDING CARD",
+    "rows": [
+     [
+      "GROOM",
+      "SHIBU"
+     ],
+     [
+      "BRIDE",
+      "R"
+     ]
+    ]
+   },
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.6,
+     "frac": true
+    }
+   ],
+   "voiceover": "ചെക്കൻ… ഷിബു. പെണ്ണ്…? <short pause> വെറും ഒരൊറ്റ അക്ഷരം. ആർ!",
+   "voiceover_en": "Groom… Shibu. Bride…? Just one single letter. R!",
+   "delivery": "mock-thriller hush, reading slowly; pause, then 'ആർ!' snaps out puzzled"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "extreme",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "think",
+     "face": "serious"
+    }
+   ],
+   "voiceover": "ആർ? <short pause> ആരാണീ ആർ? പേരില്ല, ഫോട്ടോയില്ല. പപ്പന്റെ തല പുകഞ്ഞു.",
+   "voiceover_en": "R? Who is this R? No name, no photo. Pappan's head was spinning.",
+   "delivery": "playing with the pun 'ആർ / ആരാണ്', slow and baffled, then quick comic 'തല പുകഞ്ഞു'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "pan-left",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 300,
+     "s": 0.92,
+     "pose": "shrug",
+     "face": "sad"
+    },
+    {
+     "id": "vasu",
+     "x": 560,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "happy",
+     "flip": true,
+     "talk": true
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 800,
+     "s": 0.88,
+     "pose": "idle",
+     "face": "smirk",
+     "flip": true
+    }
+   ],
+   "focus": "vasu",
+   "voiceover": "വാസു അമ്മാവൻ ചിരിച്ചു: പെണ്ണ് ഗ്രീൻ റൂമിൽ ഒരുങ്ങുകയാ. മുഹൂർത്തത്തിനേ പുറത്തിറങ്ങൂ!",
+   "voiceover_en": "Uncle Vasu laughed: 'The bride is getting ready in the green room. She'll come out only at the auspicious time!'",
+   "delivery": "Vasu's voice: booming but teasing, a sly chuckle, slow on 'മുഹൂർത്തത്തിനേ'"
+  },
+  {
+   "loc": "green_room",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "black",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"640\" y=\"1440\" width=\"220\" height=\"40\" rx=\"10\" fill=\"#7a2f3a\" stroke=\"#2a1010\" stroke-width=\"8\"/><path d=\"M660 1480 L650 1700 M840 1480 L850 1700\" stroke=\"#3a2010\" stroke-width=\"16\"/><path d=\"M660 1450 q90 80 180 0\" stroke=\"#f4f1e6\" stroke-width=\"18\" fill=\"none\" stroke-dasharray=\"4 18\" stroke-linecap=\"round\"/><path d=\"M670 1440 q80 90 170 0\" stroke=\"#f2a33a\" stroke-width=\"14\" fill=\"none\" stroke-dasharray=\"2 20\" stroke-linecap=\"round\"/></svg>",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 360,
+     "s": 0.95,
+     "pose": "scared",
+     "face": "shock",
+     "enter": "left"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 0.15,
+     "frac": true
+    }
+   ],
+   "voiceover": "പെട്ടെന്ന്… <gasp> ഗ്രീൻ റൂമിൽ നിന്ന് ഒരു നിലവിളി! കസേര കാലി!",
+   "voiceover_en": "Suddenly… a scream from the green room! The chair is empty!",
+   "delivery": "sudden drop to a tense whisper, a gasp, then rising alarm on 'കസേര കാലി!'"
+  },
+  {
+   "loc": "green_room",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 540,
+     "s": 1.0,
+     "pose": "scared",
+     "face": "shock",
+     "talk": true
+    }
+   ],
+   "sfx": [
+    "hit"
+   ],
+   "voiceover": "അയ്യോ! എന്റെ അഞ്ജു മോള്… <long pause> കാണാനില്ല!",
+   "voiceover_en": "Oh no! My Anju… is missing!",
+   "delivery": "Ammini's voice: panicked wail on 'അയ്യോ!', trembling, long pause, then 'കാണാനില്ല!' hits hard"
+  }
+ ],
+ "thumbnail": {
+  "text": "പെണ്ണിന്റെ പേര് **വെറും 'ആർ'!**",
+  "scene": 7,
+  "at": 0.85
+ },
+ "caption": "ഒരു അടുക്കള, രണ്ട് പായസം, ഒരു റഫറി… പിന്നെ പേരില്ലാത്ത ഒരു പെണ്ണും! 😂\n'ആർ' ആരായിരിക്കും? അഞ്ജു എവിടെ പോയി? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 4 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "R = ? നിങ്ങളുടെ ഊഹം പറയൂ 😄",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamcomedy",
+  "#randushibu",
+  "#keralawedding",
+  "#keralastories",
+  "#malayalamreels",
+  "#comedystory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original light comedy, labelled as fiction on screen and in the caption. No real people, companies, brands or places; the families, hall and cook are fictional. No religious ritual, caste or community details; the humour is about payasam and the double booking. The 'missing bride' is a comic cliffhanger (she is only hiding for a calm moment, as the next episode shows), with no danger, crime or violence implied. Nobody is hurt; no weapons, alcohol or unsafe acts."
+ }
+}
