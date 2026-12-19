@@ -1,0 +1,370 @@
+{
+ "series": "randu-shibu",
+ "episode": 4,
+ "title": "രണ്ട് ഷിബു | ഭാഗം 4: ഒളിച്ച കല്യാണപ്പെണ്ണ്",
+ "title_en": "The Hiding Bride",
+ "summary_en": "Everyone searches the hall for Anju, Software Shibu's missing bride, and poor Shibu is drenched in sweat. Pappan finds her sitting by the firewood pile behind the kitchen: she was only scared of all the shouting and wants a calm wedding. Pappan promises to sort everything out. Anju tells him the other bride is a lovely girl who did her hair this morning, and that she knows everything about Pappan's office. Pappan is puzzled. Anju goes back, but there is still only one auspicious time, eleven o'clock, and for the first time Ammini and Uncle Vasu agree on something: whichever Shibu reaches the stage first gets the slot. A race!",
+ "publish_at": "2026-12-20T16:00:00+05:30",
+ "voice_style": "a warm, playful Malayalam comedy storyteller with sharp comic timing: frantic search energy, a soft teary Anju, a warm-then-proud Pappan, mock-thriller hushes for the clue, and race-announcer glee at the end",
+ "explain_en": "1) Close-up of Ammini in the green room, shocked (recap: Anju is missing). 2) Hard cut, wide in the curtained hall: a scared Software Shibu and Kuttan bent over, searching. 3) Hard cut to the kitchen yard: Pappan walks in from the left and finds Anju crouching sadly next to a firewood pile. 4) Close-up of Anju, sad, saying she just wants a peaceful wedding. 5) Medium shot: Pappan smiles and promises to fix everything, Anju listening. 6) Close-up of Anju, smiling, saying the other bride did her hair. 7) Medium shot: Anju tells Pappan the other bride knows everything about his office. 8) Hard cut to an extreme close-up of Pappan, shocked and thinking. 9) In the hall, Ammini and Software Shibu wave happily as Anju returns. 10) Wide shot: a big clock at eleven above the hall, Ammini and Uncle Vasu with arms crossed on either side, clock ticks. 11) Dip to black: Ammini and Uncle Vasu point at each other with sly smiles - they agree. 12) Hard cut: the two Shibus in running poses at a dashed white start line. End card: 'To be continued… Part 5 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "green_room",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 540,
+     "s": 1.0,
+     "pose": "scared",
+     "face": "shock"
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… കല്യാണപ്പെണ്ണ് അഞ്ജുവിനെ കാണാനില്ല! <short pause> അവൾ എവിടെ പോയി?",
+   "voiceover_en": "Last time… the bride, Anju, was missing! Where did she go?",
+   "delivery": "quick tense recap, worried; a real open question on 'എവിടെ പോയി?'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "pan-right",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"380\" y=\"560\" width=\"320\" height=\"22\" rx=\"8\" fill=\"#5a3a1c\" stroke=\"#2a1a0c\" stroke-width=\"6\"/><path d=\"M440 582 H640 L660 1740 H420 Z\" fill=\"#9b1d2e\" stroke=\"#4a0c14\" stroke-width=\"8\"/><path d=\"M480 590 L470 1740 M520 590 L520 1740 M560 590 L570 1740 M600 590 L615 1740\" stroke=\"#6e1220\" stroke-width=\"10\"/><path d=\"M420 1740 H660\" stroke=\"#e6b422\" stroke-width=\"16\"/><circle cx=\"440\" cy=\"590\" r=\"10\" fill=\"#e6b422\"/><circle cx=\"640\" cy=\"590\" r=\"10\" fill=\"#e6b422\"/></svg>",
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 250,
+     "s": 0.9,
+     "pose": "search",
+     "face": "scared"
+    },
+    {
+     "id": "kuttan",
+     "x": 830,
+     "s": 0.9,
+     "pose": "search",
+     "face": "scared",
+     "flip": true
+    }
+   ],
+   "voiceover": "ഹാള് മുഴുവൻ തിരച്ചിൽ! കസേരയ്ക്കടിയിൽ, കർട്ടന്റെ പിന്നിൽ പോലും! ഷിബു വിയർത്തു കുളിച്ചു.",
+   "voiceover_en": "A search all over the hall! Under the chairs, even behind the curtain! Shibu was drenched in sweat.",
+   "delivery": "fast and frantic, comic panic, each place quicker than the last; lift on 'പോലും!'",
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "loc": "kitchen",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g fill=\"#7a4e2c\" stroke=\"#3a2010\" stroke-width=\"6\"><rect x=\"880\" y=\"1600\" width=\"190\" height=\"34\" rx=\"16\"/><rect x=\"890\" y=\"1566\" width=\"180\" height=\"34\" rx=\"16\"/><rect x=\"900\" y=\"1532\" width=\"170\" height=\"34\" rx=\"16\"/><rect x=\"910\" y=\"1498\" width=\"160\" height=\"34\" rx=\"16\"/></g><g fill=\"#c48a5a\"><circle cx=\"890\" cy=\"1617\" r=\"10\"/><circle cx=\"900\" cy=\"1583\" r=\"10\"/><circle cx=\"910\" cy=\"1549\" r=\"10\"/><circle cx=\"920\" cy=\"1515\" r=\"10\"/></g></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 300,
+     "s": 0.92,
+     "pose": "walk",
+     "face": "serious",
+     "enter": "left"
+    },
+    {
+     "id": "anju",
+     "x": 760,
+     "s": 0.9,
+     "pose": "kneel",
+     "face": "sad",
+     "flip": true
+    }
+   ],
+   "voiceover": "പപ്പൻ അടുക്കളയുടെ പിന്നിലെത്തി. വിറകുകൂനയുടെ അടുത്ത്… <short pause> അഞ്ജു!",
+   "voiceover_en": "Pappan reached the back of the kitchen. Next to the firewood pile… Anju!",
+   "delivery": "slow, sneaking detective pace, dropping low; pause, then 'അഞ്ജു!' with relief"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "anju",
+     "x": 540,
+     "s": 1.0,
+     "pose": "idle",
+     "face": "sad",
+     "talk": true
+    }
+   ],
+   "voiceover": "പേടിയായി, പപ്പൻ ചേട്ടാ. ഈ ബഹളം വേണ്ട. സമാധാനമുള്ള ഒരു കല്യാണം… അത്ര മതി.",
+   "voiceover_en": "I got scared, Pappan chetta. I don't want this noise. A peaceful wedding… that's all.",
+   "delivery": "Anju's voice: soft, sweet, a little teary; slow and quiet on 'അത്ര മതി'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "medium",
+   "camera": "slow-push",
+   "focus_xy": [
+    560,
+    1260
+   ],
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 400,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "happy",
+     "talk": true
+    },
+    {
+     "id": "anju",
+     "x": 720,
+     "s": 0.9,
+     "pose": "idle",
+     "face": "neutral",
+     "flip": true
+    }
+   ],
+   "voiceover": "പേടിക്കണ്ട മോളേ! ഇത് പപ്പൻ ഉറപ്പിച്ച കല്യാണമാ. ഞാൻ ശരിയാക്കാം!",
+   "voiceover_en": "'Don't be scared, dear! This is a wedding Pappan fixed. I'll sort it out!'",
+   "delivery": "Pappan's voice: warm and fatherly, then puffed-up pride on 'പപ്പൻ ഉറപ്പിച്ച'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "anju",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "happy",
+     "talk": true
+    }
+   ],
+   "voiceover": "മറ്റേ പെണ്ണ് നല്ല കുട്ടിയാ. രാവിലെ എന്റെ മുടി കെട്ടിത്തന്നത് അവളാ!",
+   "voiceover_en": "'The other bride is a lovely girl. She's the one who did my hair this morning!'",
+   "delivery": "brighter, Anju smiling through tears, chatty and fond; warm on 'നല്ല കുട്ടിയാ'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "medium",
+   "camera": "push-in",
+   "focus_xy": [
+    560,
+    1260
+   ],
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 400,
+     "s": 0.95,
+     "pose": "idle",
+     "face": "neutral"
+    },
+    {
+     "id": "anju",
+     "x": 720,
+     "s": 0.92,
+     "pose": "point",
+     "face": "neutral",
+     "flip": true,
+     "talk": true
+    }
+   ],
+   "voiceover": "പിന്നെ ഒരു കാര്യം… <short pause> പപ്പൻ ചേട്ടന്റെ ഓഫീസിനെപ്പറ്റി അവൾക്ക് എല്ലാം അറിയാം!",
+   "voiceover_en": "And one more thing… she knows everything about your office, Pappan chetta!",
+   "delivery": "Anju's voice: innocent and chatty, slowing down; stress 'എല്ലാം അറിയാം' as a hint"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "extreme",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "think",
+     "face": "shock"
+    }
+   ],
+   "voiceover": "എന്റെ ഓഫീസോ? <short pause> പപ്പന്റെ മീശ ഒന്നു വിറച്ചു. ആരാണീ പെണ്ണ്?",
+   "voiceover_en": "My office? Pappan's moustache twitched. Who is this girl?",
+   "delivery": "puzzled, slow, mock-thriller hush; comic beat on 'മീശ ഒന്നു വിറച്ചു'",
+   "sfx": [
+    "hit"
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "pan-left",
+   "focus": "anju",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 340,
+     "s": 0.85,
+     "pose": "wave",
+     "face": "happy"
+    },
+    {
+     "id": "anju",
+     "x": 540,
+     "s": 0.86,
+     "pose": "idle",
+     "face": "happy"
+    },
+    {
+     "id": "shibu_soft",
+     "x": 740,
+     "s": 0.85,
+     "pose": "wave",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "അഞ്ജു തിരിച്ചെത്തി. അമ്മിണിക്ക് ആശ്വാസം. ഷിബുവിന് വലിയ ചിരി.",
+   "voiceover_en": "Anju came back. Relief for Ammini. A big smile for Shibu.",
+   "delivery": "warm, relieved and happy, light and bouncy; a soft sigh of relief"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "tilt-up",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"540\" cy=\"640\" r=\"120\" fill=\"#fbf8ee\" stroke=\"#5a3a1c\" stroke-width=\"16\"/><g stroke=\"#3a2a20\" stroke-width=\"10\" stroke-linecap=\"round\"><path d=\"M540 538 V556 M540 724 V742 M438 640 H456 M624 640 H642\"/></g><path d=\"M540 640 L492 556\" stroke=\"#1a120c\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M540 640 V548\" stroke=\"#c0392b\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"540\" cy=\"640\" r=\"12\" fill=\"#1a120c\"/></svg>",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 250,
+     "s": 0.92,
+     "pose": "cross",
+     "face": "angry"
+    },
+    {
+     "id": "vasu",
+     "x": 830,
+     "s": 0.95,
+     "pose": "cross",
+     "face": "angry",
+     "flip": true
+    }
+   ],
+   "voiceover": "പക്ഷേ മുഹൂർത്തം പതിനൊന്ന് മണിക്ക്. രണ്ട് കല്യാണം, ഒരൊറ്റ മുഹൂർത്തം!",
+   "voiceover_en": "But the auspicious time is eleven o'clock. Two weddings, a single auspicious time!",
+   "delivery": "tension creeps back, slower; tick-tock rhythm, stress 'ഒരൊറ്റ മുഹൂർത്തം!'",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.2,
+     "frac": true
+    },
+    {
+     "name": "tick",
+     "at": 0.4,
+     "frac": true
+    },
+    {
+     "name": "tick",
+     "at": 0.6,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "black",
+   "focus_xy": [
+    540,
+    1250
+   ],
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 370,
+     "s": 0.92,
+     "pose": "point",
+     "face": "smirk"
+    },
+    {
+     "id": "vasu",
+     "x": 710,
+     "s": 0.95,
+     "pose": "point",
+     "face": "smirk",
+     "flip": true
+    }
+   ],
+   "voiceover": "അപ്പോൾ ആദ്യമായി… <short pause> അമ്മിണിയും വാസു അമ്മാവനും ഒരു കാര്യത്തിൽ സമ്മതിച്ചു!",
+   "voiceover_en": "Then, for the first time… Ammini and Uncle Vasu agreed on something!",
+   "delivery": "mock-thriller hush building suspense, then a surprised comic lift on 'സമ്മതിച്ചു!'",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.3,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M120 1745 H960\" stroke=\"#ffffff\" stroke-width=\"14\" stroke-dasharray=\"40 26\" opacity=\".9\"/><g fill=\"#e6b422\" stroke=\"#7a5a10\" stroke-width=\"4\"><circle cx=\"200\" cy=\"1500\" r=\"14\"/><circle cx=\"880\" cy=\"1460\" r=\"12\"/><circle cx=\"540\" cy=\"1420\" r=\"10\"/></g></svg>",
+   "focus_xy": [
+    540,
+    1250
+   ],
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 380,
+     "s": 0.92,
+     "pose": "run",
+     "face": "shock"
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 700,
+     "s": 0.92,
+     "pose": "run",
+     "face": "happy"
+    }
+   ],
+   "voiceover": "ആദ്യം സ്റ്റേജിൽ ഓടിക്കയറുന്ന ഷിബുവിന് പതിനൊന്ന് മണി! <long pause> ഒരു ഓട്ടമത്സരം!",
+   "voiceover_en": "Whichever Shibu runs up onto the stage first gets eleven o'clock! A race!",
+   "delivery": "fast, like a race announcer; long pause, then 'ഒരു ഓട്ടമത്സരം!' explodes with comic glee",
+   "sfx": [
+    "boom"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "രണ്ട് ഷിബു, **ഒരു ഓട്ടം!**",
+  "scene": 11,
+  "at": 0.6
+ },
+ "caption": "കാണാതായ കല്യാണപ്പെണ്ണിനെ പപ്പൻ കണ്ടെത്തി… പക്ഷേ ഇനി രണ്ട് ഷിബുമാരുടെ ഓട്ടമത്സരം! 😂\nഅഞ്ജുവിന്റെ മുടി കെട്ടിക്കൊടുത്ത ആ 'മറ്റേ പെണ്ണ്' ആരായിരിക്കും? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 5 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ഓട്ടത്തിൽ ആര് ജയിക്കും? സോഫ്റ്റ്‌വെയർ ഷിബുവോ, ഗൾഫ് ഷിബുവോ? 😄",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamcomedy",
+  "#randushibu",
+  "#keralawedding",
+  "#keralastories",
+  "#malayalamreels",
+  "#comedystory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original light comedy, labelled as fiction on screen and in the caption. No real people, companies, brands or places; the families, hall and town are fictional. The 'missing bride' was only hiding from the noise and is found safe at once; no danger, crime or violence. No religious ritual, caste or community details. The race is a comic run across a hall, nothing dangerous or unsafe to copy; nobody is hurt, no weapons or alcohol."
+ }
+}
