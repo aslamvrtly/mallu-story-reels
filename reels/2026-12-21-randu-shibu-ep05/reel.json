@@ -1,0 +1,389 @@
+{
+ "series": "randu-shibu",
+ "episode": 5,
+ "title": "രണ്ട് ഷിബു | ഭാഗം 5: ഷിബു ഓട്ടം",
+ "title_en": "The Shibu Race",
+ "summary_en": "Kuttan starts the race and the two Shibus dash for the stage. Software Shibu leaps over the chairs and knocks them flying, Gulf Shibu ends up wearing a whole broken garland, and petals rain down from a tipped flower basket. They jump onto the stage at the same moment and the whole flower backdrop crashes down on them. Pappan pulls them out, and Gulf Shibu laughs that the last time he ran like that was when Pappan's dog Tiger chased him. Pappan has never met this man, so how does he know Tiger? Then Kuttan whispers the next shock: the advance for the second wedding was paid at Pappan's own office.",
+ "publish_at": "2026-12-21T16:00:00+05:30",
+ "voice_style": "a playful Malayalam comedy storyteller with sharp timing: sports-commentator energy for the race, slapstick beats for the crashes, a hearty Gulf Shibu laugh, then a mock-thriller hush and a sleepy-whisper Kuttan for the final reveal",
+ "explain_en": "1) Medium shot: the two Shibus in running poses at a dashed white start line (recap: first to the stage wins). 2) Hard cut, wide: Kuttan in the middle waving his hand like a starter, the Shibus on either side; three ticks, then footsteps. 3) Hard cut, medium: Software Shibu running, shocked, with white plastic chairs knocked over on the floor around him. 4) Medium: Gulf Shibu, shocked, with a broken orange-and-white garland drooping across him. 5) Wide: both Shibus running while orange and yellow petals fill the air; a tipped flower basket on the floor. 6) Hard cut with a shake: the green flower backdrop lies in a heap on the floor full of marigolds, with two pairs of legs (dark trousers and white trousers) sticking out. 7) Medium: Pappan, hands on hips and angry, between the two Shibus, petals all over the floor. 8) Close-up of Gulf Shibu laughing: 'The last time I ran like this was when Pappan chettan's Tiger chased me!' 9) White flash to Pappan's verandah office: Tiger, a big brown dog with a red collar, barking. 10) Hard cut, extreme close-up of Pappan, shocked: he has never seen this man, so how does he know Tiger? 11) Hard cut to the hall office: Kuttan walks in from the right and leans in to whisper to Pappan. 12) Dip to black: an 'ADVANCE RECEIPT' fills the screen - WEDDING: SHIBU, DATE: 20-12-2026, PAID AT: PAPPAN OFFICE, each circled in red. End card: 'To be continued… Part 6 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "push-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M120 1745 H960\" stroke=\"#ffffff\" stroke-width=\"14\" stroke-dasharray=\"40 26\" opacity=\".9\"/></svg>",
+   "focus_xy": [
+    540,
+    1250
+   ],
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 380,
+     "s": 0.92,
+     "pose": "run",
+     "face": "scared"
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 700,
+     "s": 0.92,
+     "pose": "run",
+     "face": "happy"
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… ആദ്യം സ്റ്റേജിൽ കയറുന്ന ഷിബുവിന് മുഹൂർത്തം! <short pause> ആര് ജയിക്കും?",
+   "voiceover_en": "Last time… whichever Shibu gets onto the stage first gets the auspicious time! Who will win?",
+   "delivery": "quick playful recap like a sports commentator; a teasing open question on 'ആര് ജയിക്കും?'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M120 1745 H960\" stroke=\"#ffffff\" stroke-width=\"14\" stroke-dasharray=\"40 26\" opacity=\".9\"/></svg>",
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 220,
+     "s": 0.88,
+     "pose": "run",
+     "face": "serious"
+    },
+    {
+     "id": "kuttan",
+     "x": 540,
+     "s": 0.9,
+     "pose": "wave",
+     "face": "neutral",
+     "talk": true
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 860,
+     "s": 0.88,
+     "pose": "run",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "കുട്ടൻ കൈ പൊക്കി. ഒന്ന്… രണ്ട്… മൂന്ന്! <short pause> ഓട്ടം തുടങ്ങി!",
+   "voiceover_en": "Kuttan raised his hand. One… two… three! The race was on!",
+   "delivery": "count slowly with mock seriousness, rising tension, then 'ഓട്ടം തുടങ്ങി!' bursts out fast",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.25,
+     "frac": true
+    },
+    {
+     "name": "tick",
+     "at": 0.42,
+     "frac": true
+    },
+    {
+     "name": "tick",
+     "at": 0.58,
+     "frac": true
+    },
+    {
+     "name": "steps",
+     "at": 0.75,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "pan-right",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(300 1600) rotate(-75)\"><rect x=\"-55\" y=\"-20\" width=\"110\" height=\"24\" rx=\"8\" fill=\"#f4f4f0\" stroke=\"#8a8a84\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-130\" width=\"100\" height=\"100\" rx=\"14\" fill=\"#f4f4f0\" stroke=\"#8a8a84\" stroke-width=\"5\"/><path d=\"M-30 -110 V-45 M0 -110 V-45 M30 -110 V-45\" stroke=\"#c9c9c2\" stroke-width=\"8\"/><path d=\"M-48 4 L-58 90 M48 4 L58 90\" stroke=\"#8a8a84\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g transform=\"translate(420 1650) rotate(80)\"><rect x=\"-55\" y=\"-20\" width=\"110\" height=\"24\" rx=\"8\" fill=\"#f4f4f0\" stroke=\"#8a8a84\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-130\" width=\"100\" height=\"100\" rx=\"14\" fill=\"#f4f4f0\" stroke=\"#8a8a84\" stroke-width=\"5\"/><path d=\"M-30 -110 V-45 M0 -110 V-45 M30 -110 V-45\" stroke=\"#c9c9c2\" stroke-width=\"8\"/><path d=\"M-48 4 L-58 90 M48 4 L58 90\" stroke=\"#8a8a84\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g transform=\"translate(700 1620) rotate(-100)\"><rect x=\"-55\" y=\"-20\" width=\"110\" height=\"24\" rx=\"8\" fill=\"#f4f4f0\" stroke=\"#8a8a84\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-130\" width=\"100\" height=\"100\" rx=\"14\" fill=\"#f4f4f0\" stroke=\"#8a8a84\" stroke-width=\"5\"/><path d=\"M-30 -110 V-45 M0 -110 V-45 M30 -110 V-45\" stroke=\"#c9c9c2\" stroke-width=\"8\"/><path d=\"M-48 4 L-58 90 M48 4 L58 90\" stroke=\"#8a8a84\" stroke-width=\"12\" stroke-linecap=\"round\"/></g><g transform=\"translate(820 1580) rotate(15)\"><rect x=\"-55\" y=\"-20\" width=\"110\" height=\"24\" rx=\"8\" fill=\"#f4f4f0\" stroke=\"#8a8a84\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-130\" width=\"100\" height=\"100\" rx=\"14\" fill=\"#f4f4f0\" stroke=\"#8a8a84\" stroke-width=\"5\"/><path d=\"M-30 -110 V-45 M0 -110 V-45 M30 -110 V-45\" stroke=\"#c9c9c2\" stroke-width=\"8\"/><path d=\"M-48 4 L-58 90 M48 4 L58 90\" stroke=\"#8a8a84\" stroke-width=\"12\" stroke-linecap=\"round\"/></g></svg>",
+   "focus_xy": [
+    540,
+    1300
+   ],
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 540,
+     "s": 0.95,
+     "pose": "run",
+     "face": "shock"
+    }
+   ],
+   "voiceover": "സോഫ്റ്റ്‌വെയർ ഷിബു കസേരകൾക്കു മുകളിലൂടെ ഒരു ചാട്ടം! കസേരകൾ ഠപ്പേന്ന് മറിഞ്ഞു!",
+   "voiceover_en": "Software Shibu leapt right over the chairs! The chairs went crashing over!",
+   "delivery": "fast, breathless comic action; a comic crash on 'ഠപ്പേന്ന്'",
+   "sfx": [
+    "hit",
+    {
+     "name": "scrape",
+     "at": 0.6,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "push-in",
+   "focus_xy": [
+    560,
+    1250
+   ],
+   "chars": [
+    {
+     "id": "shibu_gulf",
+     "x": 560,
+     "s": 0.95,
+     "pose": "scared",
+     "face": "shock"
+    }
+   ],
+   "voiceover": "ഗൾഫ് ഷിബു നേരെ തൂക്കിയിട്ട പൂമാലയിലേക്ക്! മാല പൊട്ടി… <short pause> മുഴുവൻ കഴുത്തിൽ!",
+   "voiceover_en": "Gulf Shibu ran straight into a hanging flower garland! The garland snapped… and all of it ended up round his neck!",
+   "delivery": "comic disaster, fast then a beat; dry punchline on 'മുഴുവൻ കഴുത്തിൽ!'",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"60\" cy=\"1000\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"92\" cy=\"1013\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"123\" cy=\"1027\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"155\" cy=\"1040\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"187\" cy=\"1053\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"218\" cy=\"1067\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"250\" cy=\"1080\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"278\" cy=\"1100\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"307\" cy=\"1120\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"335\" cy=\"1140\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"363\" cy=\"1160\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"392\" cy=\"1180\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"420\" cy=\"1200\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"430\" cy=\"1222\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"440\" cy=\"1243\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"450\" cy=\"1265\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"460\" cy=\"1287\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"470\" cy=\"1308\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"480\" cy=\"1330\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"493\" cy=\"1337\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"507\" cy=\"1343\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"520\" cy=\"1350\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"533\" cy=\"1357\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"547\" cy=\"1363\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"560\" cy=\"1370\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"573\" cy=\"1363\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"587\" cy=\"1357\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"600\" cy=\"1350\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"613\" cy=\"1343\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"627\" cy=\"1337\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"640\" cy=\"1330\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"650\" cy=\"1308\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"660\" cy=\"1287\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"670\" cy=\"1265\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"680\" cy=\"1243\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"690\" cy=\"1222\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"700\" cy=\"1200\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"727\" cy=\"1180\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"753\" cy=\"1160\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"780\" cy=\"1140\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"807\" cy=\"1120\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"833\" cy=\"1100\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"860\" cy=\"1080\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"887\" cy=\"1067\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"913\" cy=\"1053\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"940\" cy=\"1040\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"967\" cy=\"1027\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"993\" cy=\"1013\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/></svg>"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "tilt-down",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(150 1700) rotate(-35)\"><path d=\"M-90 -60 H90 L70 40 H-70 Z\" fill=\"#b07a3a\" stroke=\"#5a3a14\" stroke-width=\"7\"/><path d=\"M-80 -30 H80 M-75 0 H75\" stroke=\"#7a5020\" stroke-width=\"5\"/></g><ellipse cx=\"697\" cy=\"1023\" rx=\"15\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(119 697 1023)\"/><ellipse cx=\"854\" cy=\"1010\" rx=\"15\" ry=\"5\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(28 854 1010)\"/><ellipse cx=\"440\" cy=\"1460\" rx=\"16\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(139 440 1460)\"/><ellipse cx=\"164\" cy=\"1675\" rx=\"11\" ry=\"5\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(104 164 1675)\"/><ellipse cx=\"346\" cy=\"872\" rx=\"16\" ry=\"8\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(18 346 872)\"/><ellipse cx=\"202\" cy=\"1411\" rx=\"11\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(1 202 1411)\"/><ellipse cx=\"274\" cy=\"941\" rx=\"11\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(80 274 941)\"/><ellipse cx=\"263\" cy=\"1604\" rx=\"15\" ry=\"6\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(176 263 1604)\"/><ellipse cx=\"261\" cy=\"1284\" rx=\"12\" ry=\"5\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(106 261 1284)\"/><ellipse cx=\"229\" cy=\"798\" rx=\"12\" ry=\"5\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(77 229 798)\"/><ellipse cx=\"897\" cy=\"1700\" rx=\"10\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(79 897 1700)\"/><ellipse cx=\"423\" cy=\"1126\" rx=\"13\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(123 423 1126)\"/><ellipse cx=\"543\" cy=\"860\" rx=\"10\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(91 543 860)\"/><ellipse cx=\"925\" cy=\"1327\" rx=\"10\" ry=\"8\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(96 925 1327)\"/><ellipse cx=\"652\" cy=\"518\" rx=\"13\" ry=\"5\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(159 652 518)\"/><ellipse cx=\"261\" cy=\"743\" rx=\"16\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(88 261 743)\"/><ellipse cx=\"584\" cy=\"1226\" rx=\"14\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(27 584 1226)\"/><ellipse cx=\"663\" cy=\"1252\" rx=\"16\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(110 663 1252)\"/><ellipse cx=\"153\" cy=\"926\" rx=\"12\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(87 153 926)\"/><ellipse cx=\"342\" cy=\"1616\" rx=\"10\" ry=\"7\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(78 342 1616)\"/><ellipse cx=\"241\" cy=\"660\" rx=\"15\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(123 241 660)\"/><ellipse cx=\"225\" cy=\"599\" rx=\"10\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(60 225 599)\"/><ellipse cx=\"818\" cy=\"1204\" rx=\"16\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(166 818 1204)\"/><ellipse cx=\"491\" cy=\"798\" rx=\"10\" ry=\"5\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(85 491 798)\"/><ellipse cx=\"918\" cy=\"924\" rx=\"11\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(27 918 924)\"/><ellipse cx=\"232\" cy=\"1389\" rx=\"12\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(107 232 1389)\"/><ellipse cx=\"361\" cy=\"789\" rx=\"13\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(124 361 789)\"/><ellipse cx=\"765\" cy=\"1150\" rx=\"13\" ry=\"7\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(120 765 1150)\"/><ellipse cx=\"473\" cy=\"800\" rx=\"10\" ry=\"8\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(160 473 800)\"/><ellipse cx=\"1019\" cy=\"1522\" rx=\"16\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(22 1019 1522)\"/><ellipse cx=\"563\" cy=\"1057\" rx=\"14\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(91 563 1057)\"/><ellipse cx=\"771\" cy=\"570\" rx=\"16\" ry=\"7\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(143 771 570)\"/><ellipse cx=\"781\" cy=\"1075\" rx=\"16\" ry=\"8\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(176 781 1075)\"/><ellipse cx=\"793\" cy=\"1101\" rx=\"12\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(121 793 1101)\"/><ellipse cx=\"620\" cy=\"1013\" rx=\"12\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(73 620 1013)\"/><ellipse cx=\"896\" cy=\"1524\" rx=\"15\" ry=\"7\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(70 896 1524)\"/><ellipse cx=\"719\" cy=\"1207\" rx=\"15\" ry=\"8\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(44 719 1207)\"/><ellipse cx=\"950\" cy=\"1421\" rx=\"12\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(135 950 1421)\"/><ellipse cx=\"230\" cy=\"906\" rx=\"16\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(72 230 906)\"/><ellipse cx=\"768\" cy=\"661\" rx=\"15\" ry=\"8\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(157 768 661)\"/><ellipse cx=\"859\" cy=\"1689\" rx=\"14\" ry=\"8\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(159 859 1689)\"/><ellipse cx=\"626\" cy=\"1054\" rx=\"15\" ry=\"5\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(40 626 1054)\"/><ellipse cx=\"660\" cy=\"1403\" rx=\"14\" ry=\"6\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(175 660 1403)\"/><ellipse cx=\"244\" cy=\"585\" rx=\"13\" ry=\"6\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(13 244 585)\"/><ellipse cx=\"973\" cy=\"773\" rx=\"10\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(123 973 773)\"/><ellipse cx=\"258\" cy=\"1622\" rx=\"10\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(89 258 1622)\"/><ellipse cx=\"449\" cy=\"647\" rx=\"14\" ry=\"6\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(95 449 647)\"/><ellipse cx=\"60\" cy=\"1217\" rx=\"13\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(29 60 1217)\"/><ellipse cx=\"765\" cy=\"1620\" rx=\"12\" ry=\"5\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(24 765 1620)\"/><ellipse cx=\"362\" cy=\"1616\" rx=\"14\" ry=\"7\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(90 362 1616)\"/><ellipse cx=\"898\" cy=\"764\" rx=\"13\" ry=\"8\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(119 898 764)\"/><ellipse cx=\"205\" cy=\"821\" rx=\"14\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(50 205 821)\"/><ellipse cx=\"196\" cy=\"686\" rx=\"12\" ry=\"5\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(27 196 686)\"/><ellipse cx=\"393\" cy=\"1658\" rx=\"14\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(161 393 1658)\"/><ellipse cx=\"957\" cy=\"1655\" rx=\"13\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(57 957 1655)\"/><ellipse cx=\"565\" cy=\"1096\" rx=\"13\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(40 565 1096)\"/><ellipse cx=\"670\" cy=\"1032\" rx=\"15\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(64 670 1032)\"/><ellipse cx=\"485\" cy=\"540\" rx=\"12\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(73 485 540)\"/><ellipse cx=\"206\" cy=\"1476\" rx=\"10\" ry=\"5\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(62 206 1476)\"/><ellipse cx=\"360\" cy=\"581\" rx=\"16\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(3 360 581)\"/><ellipse cx=\"551\" cy=\"1590\" rx=\"14\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(121 551 1590)\"/><ellipse cx=\"860\" cy=\"575\" rx=\"11\" ry=\"8\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(39 860 575)\"/><ellipse cx=\"798\" cy=\"1085\" rx=\"12\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(132 798 1085)\"/><ellipse cx=\"720\" cy=\"742\" rx=\"10\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(72 720 742)\"/><ellipse cx=\"606\" cy=\"1188\" rx=\"14\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(118 606 1188)\"/><ellipse cx=\"418\" cy=\"1239\" rx=\"15\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(0 418 1239)\"/><ellipse cx=\"318\" cy=\"1633\" rx=\"13\" ry=\"5\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(3 318 1633)\"/><ellipse cx=\"499\" cy=\"1375\" rx=\"14\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(121 499 1375)\"/><ellipse cx=\"461\" cy=\"902\" rx=\"12\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(77 461 902)\"/><ellipse cx=\"916\" cy=\"506\" rx=\"15\" ry=\"8\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(165 916 506)\"/></svg>",
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 330,
+     "s": 0.85,
+     "pose": "run",
+     "face": "scared"
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 740,
+     "s": 0.85,
+     "pose": "run",
+     "face": "happy"
+    }
+   ],
+   "voiceover": "മറിഞ്ഞ പൂക്കൂടയിൽ നിന്ന് പൂവിതൾ മഴ! എന്നിട്ടും ഓട്ടം നിർത്തിയില്ല!",
+   "voiceover_en": "A rain of petals from a tipped-over flower basket! Still, they didn't stop running!",
+   "delivery": "wonder and glee on 'പൂവിതൾ മഴ', then fast and determined; stress 'നിർത്തിയില്ല!'",
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "cut",
+   "fx": [
+    "shake"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(0 -150)\"><path d=\"M150 1760 Q200 1560 380 1580 Q540 1480 700 1580 Q880 1560 930 1760 Z\" fill=\"#2e6b3a\" stroke=\"#173a1e\" stroke-width=\"8\"/><g stroke=\"#1a1410\" stroke-width=\"5\"><rect x=\"330\" y=\"1430\" width=\"46\" height=\"190\" rx=\"18\" fill=\"#2b2b33\" transform=\"rotate(-25 353 1620)\"/><rect x=\"400\" y=\"1440\" width=\"46\" height=\"180\" rx=\"18\" fill=\"#2b2b33\" transform=\"rotate(-8 423 1620)\"/><rect x=\"640\" y=\"1440\" width=\"46\" height=\"180\" rx=\"18\" fill=\"#f2f2f2\" transform=\"rotate(10 663 1620)\"/><rect x=\"710\" y=\"1430\" width=\"46\" height=\"190\" rx=\"18\" fill=\"#f2f2f2\" transform=\"rotate(28 733 1620)\"/></g><g fill=\"#3a2a1c\" stroke=\"#1a1410\" stroke-width=\"4\"><ellipse cx=\"290\" cy=\"1440\" rx=\"38\" ry=\"20\" transform=\"rotate(-25 290 1440)\"/><ellipse cx=\"400\" cy=\"1428\" rx=\"38\" ry=\"20\"/><ellipse cx=\"690\" cy=\"1428\" rx=\"38\" ry=\"20\"/><ellipse cx=\"800\" cy=\"1440\" rx=\"38\" ry=\"20\" transform=\"rotate(28 800 1440)\"/></g><circle cx=\"653\" cy=\"1679\" r=\"18\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"659\" cy=\"1740\" r=\"23\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"720\" cy=\"1639\" r=\"22\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"240\" cy=\"1658\" r=\"20\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"234\" cy=\"1606\" r=\"21\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"240\" cy=\"1703\" r=\"23\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"296\" cy=\"1631\" r=\"19\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"899\" cy=\"1634\" r=\"20\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"323\" cy=\"1646\" r=\"18\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"335\" cy=\"1617\" r=\"19\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"738\" cy=\"1627\" r=\"22\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"456\" cy=\"1614\" r=\"17\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"808\" cy=\"1634\" r=\"16\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"263\" cy=\"1680\" r=\"23\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"531\" cy=\"1695\" r=\"16\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"884\" cy=\"1675\" r=\"18\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"738\" cy=\"1740\" r=\"19\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"234\" cy=\"1741\" r=\"19\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"460\" cy=\"1732\" r=\"18\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"550\" cy=\"1716\" r=\"22\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"304\" cy=\"1604\" r=\"21\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"756\" cy=\"1609\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"688\" cy=\"1716\" r=\"19\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"643\" cy=\"1722\" r=\"21\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"713\" cy=\"1607\" r=\"24\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"224\" cy=\"1638\" r=\"22\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"288\" cy=\"1621\" r=\"23\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"313\" cy=\"1696\" r=\"21\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"466\" cy=\"1685\" r=\"21\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"557\" cy=\"1634\" r=\"21\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"816\" cy=\"1710\" r=\"21\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"776\" cy=\"1746\" r=\"19\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"575\" cy=\"1616\" r=\"17\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"203\" cy=\"1647\" r=\"19\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"210\" cy=\"1725\" r=\"23\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"170\" cy=\"1709\" r=\"23\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"804\" cy=\"1709\" r=\"21\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"642\" cy=\"1625\" r=\"19\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"839\" cy=\"1640\" r=\"17\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"564\" cy=\"1720\" r=\"18\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"282\" cy=\"1671\" r=\"18\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"858\" cy=\"1660\" r=\"16\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"202\" cy=\"1688\" r=\"21\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"230\" cy=\"1605\" r=\"23\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"329\" cy=\"1630\" r=\"21\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"634\" cy=\"1661\" r=\"18\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"375\" cy=\"1606\" r=\"19\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"802\" cy=\"1702\" r=\"21\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"358\" cy=\"1719\" r=\"21\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"238\" cy=\"1719\" r=\"18\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"349\" cy=\"1653\" r=\"16\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"447\" cy=\"1601\" r=\"23\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"633\" cy=\"1705\" r=\"18\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"204\" cy=\"1740\" r=\"24\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"266\" cy=\"1618\" r=\"19\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"264\" cy=\"1720\" r=\"16\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"829\" cy=\"1612\" r=\"23\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"231\" cy=\"1612\" r=\"20\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"626\" cy=\"1678\" r=\"16\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"369\" cy=\"1645\" r=\"24\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"362\" cy=\"1736\" r=\"19\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"491\" cy=\"1627\" r=\"17\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"782\" cy=\"1619\" r=\"19\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"621\" cy=\"1738\" r=\"21\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"603\" cy=\"1746\" r=\"22\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"182\" cy=\"1678\" r=\"23\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"737\" cy=\"1629\" r=\"18\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"664\" cy=\"1622\" r=\"20\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"490\" cy=\"1633\" r=\"18\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"652\" cy=\"1662\" r=\"17\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"3\"/><ellipse cx=\"740\" cy=\"1541\" rx=\"11\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(126 740 1541)\"/><ellipse cx=\"867\" cy=\"1327\" rx=\"10\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(95 867 1327)\"/><ellipse cx=\"250\" cy=\"1236\" rx=\"13\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(142 250 1236)\"/><ellipse cx=\"150\" cy=\"1346\" rx=\"15\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(113 150 1346)\"/><ellipse cx=\"296\" cy=\"1535\" rx=\"16\" ry=\"5\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(179 296 1535)\"/><ellipse cx=\"587\" cy=\"1337\" rx=\"10\" ry=\"8\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(82 587 1337)\"/><ellipse cx=\"217\" cy=\"1356\" rx=\"11\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(127 217 1356)\"/><ellipse cx=\"842\" cy=\"1365\" rx=\"12\" ry=\"5\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(138 842 1365)\"/><ellipse cx=\"906\" cy=\"1485\" rx=\"10\" ry=\"5\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(12 906 1485)\"/><ellipse cx=\"283\" cy=\"1382\" rx=\"13\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(59 283 1382)\"/><ellipse cx=\"690\" cy=\"1419\" rx=\"11\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(84 690 1419)\"/><ellipse cx=\"516\" cy=\"1206\" rx=\"11\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(68 516 1206)\"/><ellipse cx=\"693\" cy=\"1510\" rx=\"11\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(111 693 1510)\"/><ellipse cx=\"589\" cy=\"1260\" rx=\"12\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(58 589 1260)\"/><ellipse cx=\"622\" cy=\"1505\" rx=\"13\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(12 622 1505)\"/><ellipse cx=\"834\" cy=\"1282\" rx=\"14\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(152 834 1282)\"/><ellipse cx=\"151\" cy=\"1253\" rx=\"11\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(53 151 1253)\"/><ellipse cx=\"151\" cy=\"1216\" rx=\"14\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(180 151 1216)\"/><ellipse cx=\"512\" cy=\"1401\" rx=\"13\" ry=\"6\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(70 512 1401)\"/><ellipse cx=\"355\" cy=\"1355\" rx=\"14\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(93 355 1355)\"/><ellipse cx=\"510\" cy=\"1327\" rx=\"16\" ry=\"5\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(102 510 1327)\"/><ellipse cx=\"507\" cy=\"1273\" rx=\"11\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(97 507 1273)\"/><ellipse cx=\"188\" cy=\"1248\" rx=\"11\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(72 188 1248)\"/><ellipse cx=\"354\" cy=\"1365\" rx=\"13\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(50 354 1365)\"/><ellipse cx=\"535\" cy=\"1205\" rx=\"10\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(5 535 1205)\"/><ellipse cx=\"474\" cy=\"1547\" rx=\"10\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(128 474 1547)\"/><ellipse cx=\"637\" cy=\"1479\" rx=\"15\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(148 637 1479)\"/><ellipse cx=\"859\" cy=\"1485\" rx=\"15\" ry=\"5\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(106 859 1485)\"/><ellipse cx=\"521\" cy=\"1503\" rx=\"10\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(73 521 1503)\"/><ellipse cx=\"229\" cy=\"1213\" rx=\"10\" ry=\"7\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(78 229 1213)\"/></g></svg>",
+   "voiceover": "രണ്ടുപേരും ഒരേ നിമിഷം സ്റ്റേജിലേക്ക് ചാടി… <short pause> ധിം! പൂത്തോരണം മുഴുവൻ അവരുടെ മേലേക്ക്!",
+   "voiceover_en": "Both of them jumped onto the stage at the same moment… THUD! The whole flower backdrop came down on top of them!",
+   "delivery": "building slow-motion suspense, pause, 'ധിം!' hits hard, then comic dismay",
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 0.45,
+     "frac": true
+    },
+    {
+     "name": "hit",
+     "at": 0.47,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "pull-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"1011\" cy=\"1563\" rx=\"12\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(9 1011 1563)\"/><ellipse cx=\"831\" cy=\"1582\" rx=\"15\" ry=\"7\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(176 831 1582)\"/><ellipse cx=\"880\" cy=\"1774\" rx=\"15\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(132 880 1774)\"/><ellipse cx=\"154\" cy=\"1789\" rx=\"10\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(139 154 1789)\"/><ellipse cx=\"493\" cy=\"1660\" rx=\"10\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(45 493 1660)\"/><ellipse cx=\"828\" cy=\"1727\" rx=\"14\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(98 828 1727)\"/><ellipse cx=\"391\" cy=\"1587\" rx=\"16\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(25 391 1587)\"/><ellipse cx=\"277\" cy=\"1635\" rx=\"12\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(42 277 1635)\"/><ellipse cx=\"138\" cy=\"1721\" rx=\"13\" ry=\"6\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(167 138 1721)\"/><ellipse cx=\"124\" cy=\"1705\" rx=\"14\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(59 124 1705)\"/><ellipse cx=\"495\" cy=\"1683\" rx=\"14\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(107 495 1683)\"/><ellipse cx=\"347\" cy=\"1581\" rx=\"14\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(107 347 1581)\"/><ellipse cx=\"91\" cy=\"1598\" rx=\"10\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(111 91 1598)\"/><ellipse cx=\"254\" cy=\"1643\" rx=\"14\" ry=\"5\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(19 254 1643)\"/><ellipse cx=\"122\" cy=\"1684\" rx=\"11\" ry=\"5\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(48 122 1684)\"/><ellipse cx=\"930\" cy=\"1679\" rx=\"15\" ry=\"8\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(178 930 1679)\"/><ellipse cx=\"690\" cy=\"1775\" rx=\"16\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(0 690 1775)\"/><ellipse cx=\"258\" cy=\"1732\" rx=\"11\" ry=\"5\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(85 258 1732)\"/><ellipse cx=\"215\" cy=\"1654\" rx=\"14\" ry=\"5\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(82 215 1654)\"/><ellipse cx=\"895\" cy=\"1757\" rx=\"16\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(93 895 1757)\"/><ellipse cx=\"165\" cy=\"1768\" rx=\"10\" ry=\"6\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(82 165 1768)\"/><ellipse cx=\"443\" cy=\"1604\" rx=\"13\" ry=\"5\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(103 443 1604)\"/><ellipse cx=\"616\" cy=\"1679\" rx=\"13\" ry=\"5\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(152 616 1679)\"/><ellipse cx=\"443\" cy=\"1593\" rx=\"15\" ry=\"5\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(97 443 1593)\"/><ellipse cx=\"410\" cy=\"1750\" rx=\"10\" ry=\"8\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(4 410 1750)\"/><ellipse cx=\"179\" cy=\"1767\" rx=\"13\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(87 179 1767)\"/><ellipse cx=\"451\" cy=\"1596\" rx=\"12\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(147 451 1596)\"/><ellipse cx=\"172\" cy=\"1635\" rx=\"13\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(132 172 1635)\"/><ellipse cx=\"502\" cy=\"1572\" rx=\"11\" ry=\"8\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(69 502 1572)\"/><ellipse cx=\"742\" cy=\"1744\" rx=\"10\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(24 742 1744)\"/><ellipse cx=\"626\" cy=\"1682\" rx=\"13\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(62 626 1682)\"/><ellipse cx=\"154\" cy=\"1675\" rx=\"12\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(1 154 1675)\"/><ellipse cx=\"897\" cy=\"1756\" rx=\"11\" ry=\"7\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(5 897 1756)\"/><ellipse cx=\"316\" cy=\"1703\" rx=\"13\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(13 316 1703)\"/><ellipse cx=\"283\" cy=\"1609\" rx=\"16\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(120 283 1609)\"/><ellipse cx=\"591\" cy=\"1581\" rx=\"12\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(13 591 1581)\"/><ellipse cx=\"223\" cy=\"1660\" rx=\"16\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(55 223 1660)\"/><ellipse cx=\"84\" cy=\"1667\" rx=\"16\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(96 84 1667)\"/><ellipse cx=\"75\" cy=\"1768\" rx=\"16\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(37 75 1768)\"/><ellipse cx=\"370\" cy=\"1759\" rx=\"11\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(94 370 1759)\"/><ellipse cx=\"281\" cy=\"1660\" rx=\"13\" ry=\"6\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(35 281 1660)\"/><ellipse cx=\"541\" cy=\"1653\" rx=\"12\" ry=\"5\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(43 541 1653)\"/><ellipse cx=\"836\" cy=\"1677\" rx=\"10\" ry=\"5\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(9 836 1677)\"/><ellipse cx=\"978\" cy=\"1664\" rx=\"11\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(126 978 1664)\"/><ellipse cx=\"385\" cy=\"1713\" rx=\"13\" ry=\"6\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(60 385 1713)\"/><ellipse cx=\"139\" cy=\"1795\" rx=\"12\" ry=\"5\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(47 139 1795)\"/><ellipse cx=\"891\" cy=\"1669\" rx=\"10\" ry=\"7\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(167 891 1669)\"/><ellipse cx=\"441\" cy=\"1645\" rx=\"16\" ry=\"6\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(75 441 1645)\"/><ellipse cx=\"590\" cy=\"1789\" rx=\"15\" ry=\"5\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(28 590 1789)\"/><ellipse cx=\"168\" cy=\"1724\" rx=\"13\" ry=\"7\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(94 168 1724)\"/><ellipse cx=\"988\" cy=\"1682\" rx=\"14\" ry=\"8\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(145 988 1682)\"/><ellipse cx=\"203\" cy=\"1627\" rx=\"10\" ry=\"5\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(34 203 1627)\"/><ellipse cx=\"303\" cy=\"1683\" rx=\"15\" ry=\"5\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(3 303 1683)\"/><ellipse cx=\"849\" cy=\"1614\" rx=\"13\" ry=\"6\" fill=\"#f2c94c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(78 849 1614)\"/><ellipse cx=\"117\" cy=\"1765\" rx=\"14\" ry=\"6\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(177 117 1765)\"/><ellipse cx=\"454\" cy=\"1786\" rx=\"12\" ry=\"5\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(112 454 1786)\"/><ellipse cx=\"520\" cy=\"1586\" rx=\"15\" ry=\"5\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(145 520 1586)\"/><ellipse cx=\"602\" cy=\"1630\" rx=\"15\" ry=\"8\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(77 602 1630)\"/><ellipse cx=\"927\" cy=\"1602\" rx=\"14\" ry=\"5\" fill=\"#e8590c\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(14 927 1602)\"/><ellipse cx=\"813\" cy=\"1614\" rx=\"14\" ry=\"8\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"2\" transform=\"rotate(131 813 1614)\"/></svg>",
+   "focus": "pappan",
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 260,
+     "s": 0.88,
+     "pose": "scared",
+     "face": "shock"
+    },
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 0.95,
+     "pose": "hips",
+     "face": "angry"
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 820,
+     "s": 0.88,
+     "pose": "shrug",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "പപ്പൻ രണ്ടിനെയും വലിച്ചു പുറത്തെടുത്തു. തല നിറയെ ജമന്തിപ്പൂ!",
+   "voiceover_en": "Pappan pulled both of them out. Heads full of marigolds!",
+   "delivery": "huffy, exasperated narrator; a giggle in the voice on 'തല നിറയെ ജമന്തിപ്പൂ!'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "shibu_gulf",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "happy",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഹ ഹ ഹ! ഇങ്ങനെ ഓടിയത് പണ്ട് പപ്പൻ ചേട്ടന്റെ വീട്ടിലെ ടൈഗർ പിറകെ വന്നപ്പോഴാ!",
+   "voiceover_en": "Ha ha ha! The last time I ran like this was when Pappan chettan's Tiger chased me!",
+   "delivery": "Gulf Shibu's voice: big hearty laugh, easygoing and cheerful; casual on 'ടൈഗർ'"
+  },
+  {
+   "loc": "pappan_office",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "flash",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(420 1560) scale(1.3)\"><path d=\"M-170 -40 Q-230 -120 -200 -170\" stroke=\"#3a2412\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><ellipse cx=\"0\" cy=\"-60\" rx=\"180\" ry=\"80\" fill=\"#c98a3c\" stroke=\"#3a2412\" stroke-width=\"10\"/><rect x=\"-140\" y=\"-20\" width=\"40\" height=\"120\" rx=\"16\" fill=\"#c98a3c\" stroke=\"#3a2412\" stroke-width=\"9\"/><rect x=\"-70\" y=\"-10\" width=\"40\" height=\"110\" rx=\"16\" fill=\"#b0752e\" stroke=\"#3a2412\" stroke-width=\"9\"/><rect x=\"70\" y=\"-10\" width=\"40\" height=\"110\" rx=\"16\" fill=\"#b0752e\" stroke=\"#3a2412\" stroke-width=\"9\"/><rect x=\"120\" y=\"-20\" width=\"40\" height=\"120\" rx=\"16\" fill=\"#c98a3c\" stroke=\"#3a2412\" stroke-width=\"9\"/><ellipse cx=\"200\" cy=\"-160\" rx=\"95\" ry=\"80\" fill=\"#c98a3c\" stroke=\"#3a2412\" stroke-width=\"10\"/><path d=\"M150 -230 L170 -310 L215 -235 Z\" fill=\"#8a5a24\" stroke=\"#3a2412\" stroke-width=\"8\"/><path d=\"M225 -235 L265 -305 L275 -215 Z\" fill=\"#8a5a24\" stroke=\"#3a2412\" stroke-width=\"8\"/><ellipse cx=\"275\" cy=\"-130\" rx=\"55\" ry=\"40\" fill=\"#e0b070\" stroke=\"#3a2412\" stroke-width=\"8\"/><ellipse cx=\"318\" cy=\"-145\" rx=\"16\" ry=\"12\" fill=\"#1a1008\"/><circle cx=\"215\" cy=\"-180\" r=\"13\" fill=\"#1a1008\"/><path d=\"M250 -100 Q285 -80 320 -105\" stroke=\"#3a2412\" stroke-width=\"8\" fill=\"#a8323a\"/><path d=\"M110 -120 Q160 -95 120 -60\" stroke=\"#c0392b\" stroke-width=\"14\" fill=\"none\"/></g><g stroke=\"#3a2412\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M880 1250 l60 -30 M890 1300 l75 0 M880 1350 l60 30\"/></g></svg>",
+   "voiceover": "ടൈഗർ! <short pause> പപ്പന്റെ വീട്ടിലെ പട്ടി. വീട്ടിൽ വന്നവർക്കേ അവനെ അറിയൂ.",
+   "voiceover_en": "Tiger! Pappan's house dog. Only people who have been to the house know him.",
+   "delivery": "sudden mock-thriller hush; slow and meaningful, stress 'വന്നവർക്കേ'",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.1,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "extreme",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "think",
+     "face": "shock",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഇവനെ ഞാൻ ഇന്നേവരെ കണ്ടിട്ടില്ല… <short pause> പിന്നെ ഇവൻ എങ്ങനെ ടൈഗറിനെ അറിഞ്ഞു?",
+   "voiceover_en": "I have never seen this fellow before… so how does he know Tiger?",
+   "delivery": "Pappan's voice: low, suspicious, half to himself; slow puzzled stress on 'എങ്ങനെ'",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.3,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_office",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "cut",
+   "focus": "kuttan",
+   "focus_xy": [
+    560,
+    1250
+   ],
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 380,
+     "s": 0.95,
+     "pose": "think",
+     "face": "serious"
+    },
+    {
+     "id": "kuttan",
+     "x": 700,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "sly",
+     "talk": true,
+     "flip": true,
+     "enter": "right"
+    }
+   ],
+   "voiceover": "കുട്ടൻ പതുങ്ങി അടുത്തുവന്നു. <whispers> പപ്പൻ ചേട്ടാ… ഒരു കാര്യം!",
+   "voiceover_en": "Kuttan crept up close. 'Pappan chetta… one thing!'",
+   "delivery": "sneaky and slow; drop to Kuttan's sleepy near-whisper on 'ഒരു കാര്യം!'",
+   "sfx": [
+    "step"
+   ]
+  },
+  {
+   "loc": "hall_office",
+   "camera": "push-in",
+   "transition": "black",
+   "insert": {
+    "type": "ticket",
+    "title": "ADVANCE RECEIPT",
+    "rows": [
+     [
+      "WEDDING",
+      "SHIBU"
+     ],
+     [
+      "DATE",
+      "20-12-2026"
+     ],
+     [
+      "PAID AT",
+      "PAPPAN OFFICE"
+     ]
+    ]
+   },
+   "voiceover": "രണ്ടാമത്തെ കല്യാണത്തിന്റെ അഡ്വാൻസ്… <long pause> ചേട്ടന്റെ സ്വന്തം ഓഫീസിൽ വെച്ചാ അടച്ചത്!",
+   "voiceover_en": "The advance for the second wedding… was paid at your own office, chetta!",
+   "delivery": "Kuttan's whisper, very slow; long pause, then 'സ്വന്തം ഓഫീസിൽ' lands like a bombshell",
+   "sfx": [
+    "paper",
+    {
+     "name": "boom",
+     "at": 0.7,
+     "frac": true
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "പൂക്കൂമ്പാരത്തിൽ **രണ്ട് ഷിബു!**",
+  "scene": 5,
+  "at": 0.7
+ },
+ "caption": "ഓട്ടമത്സരം കഴിഞ്ഞപ്പോൾ സ്റ്റേജിൽ ഷിബുമാരില്ല, പൂക്കൂമ്പാരം മാത്രം! 😂\nഒരിക്കലും കാണാത്ത ഗൾഫ് ഷിബുവിന് പപ്പന്റെ പട്ടി ടൈഗറിനെ എങ്ങനെ അറിയാം? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 6 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "അഡ്വാൻസ് പപ്പന്റെ ഓഫീസിൽ അടച്ചത് ആരായിരിക്കും? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamcomedy",
+  "#randushibu",
+  "#keralawedding",
+  "#keralastories",
+  "#malayalamreels",
+  "#comedystory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original light comedy, labelled as fiction on screen and in the caption. No real people, companies, brands or places; the families, hall, office and dog are fictional. The race is harmless slapstick indoors: chairs tip over and a flower backdrop falls on a soft heap, nobody is hurt and Pappan pulls them out at once; nothing dangerous to copy. The dog is shown only as a friendly house dog. No violence, weapons, alcohol, religion, caste or community details; nobody is mocked."
+ }
+}
