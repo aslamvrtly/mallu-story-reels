@@ -1,0 +1,21 @@
+{
+ "at": "2026-12-20T14:36:12+00:00",
+ "status": "scheduled",
+ "ref": "2026-12-21-randu-shibu-ep05",
+ "posts": [
+  {
+   "id": "559a49adf8",
+   "status": "scheduled",
+   "platform": "Instagram",
+   "username": "oru.katha.parayatte_",
+   "at_iso": "2026-12-21T10:30:00Z"
+  },
+  {
+   "id": "56a84c331d",
+   "status": "scheduled",
+   "platform": "YouTube",
+   "username": "Oru Kadha Parayatte",
+   "at_iso": "2026-12-21T10:30:00Z"
+  }
+ ]
+}
