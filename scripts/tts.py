@@ -273,9 +273,46 @@ def align_cuts(sil, expect):
     return out[::-1]
 
 
+def pace_settings(cfg, reel):
+    """Pacing: config.json voice.pace, overridden per episode by reel.json "pace".
+    trim: cut the silence Gemini leaves before/after each line; max_pause: shorten any pause inside a line to this
+    many seconds (last_max_pause for the cliffhanger line); tempo: speed-up without changing pitch; gap: pause between lines."""
+    p = dict(cfg["voice"].get("pace") or {}); p.update(reel.get("pace") or {})
+    return p
+
+
+def tighten(pcm, tempo=1.0, max_pause=None, trim=True):
+    """Remove dead air from one voiced line and optionally speed it up (pitch kept)."""
+    f = []
+    if max_pause:
+        mp = float(max_pause)
+        f.append(f"silenceremove=stop_periods=-1:stop_duration={mp:.2f}:stop_threshold=-42dB:stop_silence={mp:.2f}")
+    if trim:
+        edge = "silenceremove=start_periods=1:start_threshold=-42dB:start_silence=0.06"
+        f += [edge, "areverse", edge, "areverse"]
+    if tempo and abs(float(tempo) - 1) > 0.005:
+        f.append(f"atempo={float(tempo):.3f}")
+    if not f:
+        return pcm
+    p = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-f", "s16le", "-ar", str(RATE), "-ac", "1",
+                        "-i", "pipe:0", "-af", ",".join(f), "-f", "s16le", "-ar", str(RATE), "-ac", "1", "pipe:1"],
+                       input=pcm, capture_output=True)
+    if p.returncode != 0 or len(p.stdout) < len(pcm) * 0.3:
+        print("pace filter failed, keeping the line as it is:", p.stderr[:200].decode(errors="ignore"), flush=True)
+        return pcm
+    return p.stdout
+
+
 def per_line_main(reel_dir, cfg, reel, parts):
     """Join the lines with short breaths of silence; every scene starts exactly when its line starts."""
-    gap = float(cfg["voice"].get("gap", 0.35))
+    pace = pace_settings(cfg, reel)
+    if pace:
+        before = sum(len(p) for p in parts) / 2 / RATE; n = len(parts)
+        parts = [tighten(p, pace.get("tempo", 1.0),
+                         pace.get("last_max_pause", pace.get("max_pause")) if i == n - 1 else pace.get("max_pause"),
+                         pace.get("trim", True)) for i, p in enumerate(parts)]
+        print(f"pace {pace}: lines {before:.1f}s -> {sum(len(p) for p in parts) / 2 / RATE:.1f}s", flush=True)
+    gap = float(pace.get("gap", cfg["voice"].get("gap", 0.35)))
     pad = lambda x: b"\x00\x00" * int(x * RATE)
     joined = b"".join(p + pad(float(s.get("gap_after", gap))) for p, s in zip(parts, reel["scenes"]))
     joined = joined[:len(joined) - int(gap * RATE) * 2]          # no trailing gap after the last line

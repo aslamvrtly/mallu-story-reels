@@ -326,5 +326,17 @@
  "compliance": {
   "checked": true,
   "notes": "Original light comedy, labelled as fiction on screen and in the caption. No real people, companies, brands or places; the hall, office and families are fictional. The 'mystery' is a harmless family mix-up about who signed a hall receipt; no crime method, nothing dangerous to copy, no violence, weapons, alcohol, religion, caste or community details. Nobody is mocked; the humour is Pappan's pride and denial."
- }
+ },
+ "pace": {
+  "trim": true,
+  "max_pause": 0.45,
+  "last_max_pause": 0.8,
+  "tempo": 1.1,
+  "gap": 0.15
+ },
+ "replace_post_ids": [
+  "9172e87ed1",
+  "26d23e41e6"
+ ],
+ "ref_suffix": "v2"
 }

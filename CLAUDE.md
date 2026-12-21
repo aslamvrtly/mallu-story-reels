@@ -62,6 +62,9 @@ sound tags where they really help: `<short pause>`, `<long pause>`, `<gasp>`, `<
 (max 1–2 per line; they are not spoken). Keep `delivery` short and concrete (one line, under ~25 words).
 The free voice quota is small: finished lines are cached, and when the quota runs out an episode that posts more than
 2.5 h later is deferred to the daily 08:20 UTC run (just after the quota resets) instead of using the weaker fallback voice.
+Pacing: `"pace": {"trim": true, "max_pause": 0.45, "last_max_pause": 0.8, "tempo": 1.1, "gap": 0.15}` (in reel.json, or as the
+default in `config.json` voice.pace) cuts the dead air Gemini leaves around each line, shortens long pauses inside a line,
+speeds the voice up slightly (pitch kept) and tightens the gap between shots. Works on cached lines, so no extra voice quota.
 Voice auditions: run the "Voice samples" workflow; it writes `samples/voices/<Voice>.mp3`.
 
 ## Sound effects (automatic)
