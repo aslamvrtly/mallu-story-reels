@@ -1,0 +1,330 @@
+{
+ "series": "randu-shibu",
+ "episode": 6,
+ "title": "രണ്ട് ഷിബു | ഭാഗം 6: പച്ച മഷി",
+ "title_en": "Green Ink",
+ "summary_en": "Pappan snatches the second wedding's receipt from Kuttan and studies the signature closely. It is in green ink, with a tiny flower curl on the first letter, and Pappan always signs with one straight line in blue. Side by side, the two receipts show that two different hands signed them. Kuttan wonders who still uses a green pen, and Pappan suddenly remembers the green pen and the flower doodles on his own office desk: they belong to his daughter Revathi. He refuses to believe it and calls her again, and in the silent hall a familiar ringtone starts playing. It is Revathi's ringtone, and it is coming from inside the bride's green room.",
+ "publish_at": "2026-12-22T16:00:00+05:30",
+ "voice_style": "a playful Malayalam comedy storyteller turned mock detective: hushed and curious over the receipt, a loudly offended and then stubbornly denying Pappan, a sleepy Kuttan, a soft memory tone, and a slow, whispered build to the ringtone reveal",
+ "explain_en": "1) Close-up of Pappan in the hall office holding a receipt, shocked (recap: the advance was paid at his own office - by whom?). 2) Hard cut, medium: Pappan, frowning, studies the receipt in his hands while an empty-handed Kuttan shrugs nervously. 3) Hard cut to a big receipt filling the frame: a green-ink signature whose first letter ends in a little green flower, ringed in red. 4) Close-up of Pappan, offended: he signs in blue, one straight line! 5) The two receipts side by side: the left one with a plain blue line, the right one with the green flowery signature ringed in red - two different hands. 6) Medium: Kuttan, scratching his head, asks who uses a green pen these days. 7) White flash to a memory: Pappan's office desk with an open diary covered in little green flower doodles and a green pen. 8) Medium: Revathi in that office, smiling over a file, the green pen and the flowery diary on the desk in front of her. 9) Hard cut, close-up of Pappan, arms crossed: 'My daughter would never do that!' 10) Close-up in the hall: Pappan calls Revathi again (dial beep, ringing). 11) Wide: Pappan on the phone and a frightened Kuttan turn toward a closed, garlanded door on the right; music notes float out of it. 12) Dip to black, then the green-room door fills the frame with music notes all around it and a glow under the door: Revathi's ringtone is coming from inside. End card: 'To be continued… Part 7 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "hall_office",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "hold",
+     "face": "shock",
+     "prop": "ticket"
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… രണ്ടാം കല്യാണത്തിന്റെ അഡ്വാൻസ് അടച്ചത് പപ്പന്റെ സ്വന്തം ഓഫീസിൽ! <short pause> ആര്?",
+   "voiceover_en": "Last time… the advance for the second wedding was paid at Pappan's own office! By whom?",
+   "delivery": "quick mock-thriller recap, hushed; let 'ആര്?' hang as a real question"
+  },
+  {
+   "loc": "hall_office",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "cut",
+   "focus": "pappan",
+   "focus_xy": [
+    560,
+    1260
+   ],
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 400,
+     "s": 0.95,
+     "pose": "read",
+     "face": "serious",
+     "prop": "ticket"
+    },
+    {
+     "id": "kuttan",
+     "x": 720,
+     "s": 0.9,
+     "pose": "shrug",
+     "face": "scared",
+     "flip": true
+    }
+   ],
+   "voiceover": "പപ്പൻ ആ രസീത് കുട്ടന്റെ കയ്യിൽ നിന്ന് തട്ടിപ്പറിച്ചു. മൂക്കോട് ചേർത്ത് ഒപ്പിലേക്ക് സൂക്ഷിച്ചു നോക്കി.",
+   "voiceover_en": "Pappan snatched the second receipt out of Kuttan's hand. He stared hard at the signature.",
+   "delivery": "brisk and comic on 'തട്ടിപ്പറിച്ചു', then slowing down, squinting, curious",
+   "sfx": [
+    "paper"
+   ]
+  },
+  {
+   "loc": "hall_office",
+   "camera": "push-in",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".45\"/><g transform=\"rotate(-3 540 960)\"><rect x=\"110\" y=\"520\" width=\"860\" height=\"900\" rx=\"10\" fill=\"#f3e6c0\" stroke=\"#6e5a22\" stroke-width=\"7\"/><rect x=\"110\" y=\"520\" width=\"860\" height=\"117\" fill=\"#2d5a3d\"/><rect x=\"150\" y=\"736\" width=\"189\" height=\"16\" rx=\"8\" fill=\"#b9a678\"/><rect x=\"497\" y=\"736\" width=\"258\" height=\"22\" rx=\"10\" fill=\"#3a3326\"/><rect x=\"150\" y=\"835\" width=\"275\" height=\"16\" rx=\"8\" fill=\"#b9a678\"/><rect x=\"497\" y=\"835\" width=\"344\" height=\"22\" rx=\"10\" fill=\"#3a3326\"/><rect x=\"150\" y=\"933\" width=\"189\" height=\"16\" rx=\"8\" fill=\"#b9a678\"/><rect x=\"497\" y=\"933\" width=\"258\" height=\"22\" rx=\"10\" fill=\"#3a3326\"/><path d=\"M150 1294 H930\" stroke=\"#6e5a22\" stroke-width=\"4\" stroke-dasharray=\"14 10\"/><path d=\"M300 1260 C300 1122 305 1060 325 1048 C475 1010 488 1172 320 1160 C412 1210 488 1172 538 1222 S638 1160 688 1235 S788 1172 850 1248\" stroke=\"#1f9d4a\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"337\" cy=\"1028\" r=\"22\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"320\" cy=\"1052\" r=\"22\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"292\" cy=\"1043\" r=\"22\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"292\" cy=\"1013\" r=\"22\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"320\" cy=\"1004\" r=\"22\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"312\" cy=\"1028\" r=\"13\" fill=\"#1f9d4a\"/><ellipse cx=\"315\" cy=\"1028\" rx=\"95\" ry=\"80\" fill=\"none\" stroke=\"#d41f2a\" stroke-width=\"10\"/></g></svg>",
+   "voiceover": "ഒപ്പ്… <short pause> പച്ച മഷിയിൽ! തുമ്പത്ത് ഒരു കുഞ്ഞു പൂവിന്റെ ചുരുൾ!",
+   "voiceover_en": "The signature… in green ink! And at its tip, a tiny flower curl!",
+   "delivery": "slow detective reveal; surprised lift on 'പച്ച മഷിയിൽ!', amused and soft on 'കുഞ്ഞു പൂവിന്റെ'",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.3,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_office",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "angry",
+     "talk": true,
+     "prop": "ticket"
+    }
+   ],
+   "voiceover": "ഞാനോ? പൂവിട്ട് ഒപ്പിടാനോ? പപ്പന്റെ ഒപ്പ് നീല മഷിയിൽ… നേരെ ഒരൊറ്റ വര!",
+   "voiceover_en": "Me? Sign with flowers? Pappan's signature is in blue ink… one straight line!",
+   "delivery": "Pappan's voice: deeply offended, loud and theatrical; proud and firm on 'ഒരൊറ്റ വര!'"
+  },
+  {
+   "loc": "hall_office",
+   "camera": "slow-push",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".45\"/><g transform=\"rotate(-4 290 1000)\"><rect x=\"80\" y=\"660\" width=\"420\" height=\"620\" rx=\"10\" fill=\"#f3e6c0\" stroke=\"#6e5a22\" stroke-width=\"7\"/><rect x=\"80\" y=\"660\" width=\"420\" height=\"80\" fill=\"#2d5a3d\"/><rect x=\"120\" y=\"808\" width=\"92\" height=\"16\" rx=\"8\" fill=\"#b9a678\"/><rect x=\"269\" y=\"808\" width=\"126\" height=\"22\" rx=\"10\" fill=\"#3a3326\"/><rect x=\"120\" y=\"877\" width=\"134\" height=\"16\" rx=\"8\" fill=\"#b9a678\"/><rect x=\"269\" y=\"877\" width=\"168\" height=\"22\" rx=\"10\" fill=\"#3a3326\"/><rect x=\"120\" y=\"945\" width=\"92\" height=\"16\" rx=\"8\" fill=\"#b9a678\"/><rect x=\"269\" y=\"945\" width=\"126\" height=\"22\" rx=\"10\" fill=\"#3a3326\"/><path d=\"M120 1193 H460\" stroke=\"#6e5a22\" stroke-width=\"4\" stroke-dasharray=\"14 10\"/><path d=\"M130 1150 L290 1115 L430 1140\" stroke=\"#2a4fb0\" stroke-width=\"11\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"rotate(4 790 1000)\"><rect x=\"580\" y=\"660\" width=\"420\" height=\"620\" rx=\"10\" fill=\"#f3e6c0\" stroke=\"#6e5a22\" stroke-width=\"7\"/><rect x=\"580\" y=\"660\" width=\"420\" height=\"80\" fill=\"#2d5a3d\"/><rect x=\"620\" y=\"808\" width=\"92\" height=\"16\" rx=\"8\" fill=\"#b9a678\"/><rect x=\"769\" y=\"808\" width=\"126\" height=\"22\" rx=\"10\" fill=\"#3a3326\"/><rect x=\"620\" y=\"877\" width=\"134\" height=\"16\" rx=\"8\" fill=\"#b9a678\"/><rect x=\"769\" y=\"877\" width=\"168\" height=\"22\" rx=\"10\" fill=\"#3a3326\"/><rect x=\"620\" y=\"945\" width=\"92\" height=\"16\" rx=\"8\" fill=\"#b9a678\"/><rect x=\"769\" y=\"945\" width=\"126\" height=\"22\" rx=\"10\" fill=\"#3a3326\"/><path d=\"M620 1193 H960\" stroke=\"#6e5a22\" stroke-width=\"4\" stroke-dasharray=\"14 10\"/><path d=\"M640 1170 C640 1095 645 1061 665 1054 C735 1034 742 1122 660 1116 C701 1143 742 1122 769 1150 S824 1116 851 1156 S905 1122 939 1163\" stroke=\"#1f9d4a\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"666\" cy=\"1044\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"656\" cy=\"1057\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"641\" cy=\"1052\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"641\" cy=\"1036\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"656\" cy=\"1031\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"652\" cy=\"1044\" r=\"7\" fill=\"#1f9d4a\"/><ellipse cx=\"650\" cy=\"1046\" rx=\"66\" ry=\"56\" fill=\"none\" stroke=\"#d41f2a\" stroke-width=\"9\"/></g></svg>",
+   "voiceover": "രണ്ട് രസീതും അടുത്തടുത്ത് വെച്ചു. ഒന്നിൽ നീല. മറ്റേതിൽ പച്ച. <short pause> ഒപ്പിട്ടത് രണ്ട് കൈകൾ!",
+   "voiceover_en": "He put the two receipts side by side. One in blue. The other in green. Two different hands signed them!",
+   "delivery": "calm and measured, a beat after each colour; the last line lands like a clue clicking into place",
+   "sfx": [
+    "paper"
+   ]
+  },
+  {
+   "loc": "hall_office",
+   "shot": "medium",
+   "camera": "push-in",
+   "focus": "kuttan",
+   "focus_xy": [
+    560,
+    1260
+   ],
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 380,
+     "s": 0.95,
+     "pose": "think",
+     "face": "serious"
+    },
+    {
+     "id": "kuttan",
+     "x": 710,
+     "s": 0.92,
+     "pose": "think",
+     "face": "neutral",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "voiceover": "കുട്ടൻ തല ചൊറിഞ്ഞു. ഈ കാലത്ത് പച്ച പേന ആരാ ചേട്ടാ ഉപയോഗിക്കുന്നത്?",
+   "voiceover_en": "Kuttan scratched his head. 'Who uses a green pen these days, chetta?'",
+   "delivery": "Kuttan's voice: sleepy, slow and innocent; a lazy rise on the question"
+  },
+  {
+   "loc": "pappan_office",
+   "camera": "push-in",
+   "transition": "flash",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#f4d9a0\" opacity=\".18\"/><path d=\"M0 1330 H1080 V1920 H0 Z\" fill=\"#7a4a26\" stroke=\"#3a2412\" stroke-width=\"8\"/><path d=\"M0 1330 H1080\" stroke=\"#a8703f\" stroke-width=\"14\"/><path d=\"M200 1420 L540 1400 L880 1420 L900 1760 L540 1740 L180 1760 Z\" fill=\"#fbf6e6\" stroke=\"#5a4a2a\" stroke-width=\"7\"/><path d=\"M540 1400 V1740\" stroke=\"#c9b98a\" stroke-width=\"8\"/><path d=\"M220 1470 H520\" stroke=\"#d9cfae\" stroke-width=\"4\"/><path d=\"M560 1470 H870\" stroke=\"#d9cfae\" stroke-width=\"4\"/><path d=\"M220 1530 H520\" stroke=\"#d9cfae\" stroke-width=\"4\"/><path d=\"M560 1530 H870\" stroke=\"#d9cfae\" stroke-width=\"4\"/><path d=\"M220 1590 H520\" stroke=\"#d9cfae\" stroke-width=\"4\"/><path d=\"M560 1590 H870\" stroke=\"#d9cfae\" stroke-width=\"4\"/><path d=\"M220 1650 H520\" stroke=\"#d9cfae\" stroke-width=\"4\"/><path d=\"M560 1650 H870\" stroke=\"#d9cfae\" stroke-width=\"4\"/><path d=\"M220 1700 H520\" stroke=\"#d9cfae\" stroke-width=\"4\"/><path d=\"M560 1700 H870\" stroke=\"#d9cfae\" stroke-width=\"4\"/><circle cx=\"313\" cy=\"1500\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"304\" cy=\"1512\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"290\" cy=\"1507\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"290\" cy=\"1493\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"304\" cy=\"1488\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"300\" cy=\"1500\" r=\"7\" fill=\"#1f9d4a\"/><circle cx=\"433\" cy=\"1560\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"424\" cy=\"1572\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"410\" cy=\"1567\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"410\" cy=\"1553\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"424\" cy=\"1548\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"420\" cy=\"1560\" r=\"7\" fill=\"#1f9d4a\"/><circle cx=\"573\" cy=\"1480\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"564\" cy=\"1492\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"550\" cy=\"1487\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"550\" cy=\"1473\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"564\" cy=\"1468\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"560\" cy=\"1480\" r=\"7\" fill=\"#1f9d4a\"/><circle cx=\"703\" cy=\"1580\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"694\" cy=\"1592\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"680\" cy=\"1587\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"680\" cy=\"1573\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"694\" cy=\"1568\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"690\" cy=\"1580\" r=\"7\" fill=\"#1f9d4a\"/><circle cx=\"813\" cy=\"1510\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"804\" cy=\"1522\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"790\" cy=\"1517\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"790\" cy=\"1503\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"804\" cy=\"1498\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"800\" cy=\"1510\" r=\"7\" fill=\"#1f9d4a\"/><circle cx=\"373\" cy=\"1640\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"364\" cy=\"1652\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"1647\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"350\" cy=\"1633\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"364\" cy=\"1628\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"360\" cy=\"1640\" r=\"7\" fill=\"#1f9d4a\"/><circle cx=\"753\" cy=\"1660\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"744\" cy=\"1672\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"730\" cy=\"1667\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"730\" cy=\"1653\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"744\" cy=\"1648\" r=\"11\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"740\" cy=\"1660\" r=\"7\" fill=\"#1f9d4a\"/><g transform=\"rotate(-28 700 1290)\"><rect x=\"560\" y=\"1270\" width=\"300\" height=\"34\" rx=\"14\" fill=\"#1f9d4a\" stroke=\"#0e4a22\" stroke-width=\"6\"/><path d=\"M860 1272 L910 1287 L860 1302 Z\" fill=\"#e8e2d0\" stroke=\"#0e4a22\" stroke-width=\"5\"/><rect x=\"600\" y=\"1262\" width=\"70\" height=\"50\" rx=\"10\" fill=\"#0e4a22\"/></g><rect x=\"110\" y=\"1190\" width=\"110\" height=\"160\" rx=\"12\" fill=\"#5a3a1c\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><rect x=\"130\" y=\"1100\" width=\"16\" height=\"110\" rx=\"6\" fill=\"#2a4fb0\"/><rect x=\"160\" y=\"1080\" width=\"16\" height=\"130\" rx=\"6\" fill=\"#c0392b\"/><rect x=\"190\" y=\"1110\" width=\"16\" height=\"100\" rx=\"6\" fill=\"#222\"/></svg>",
+   "voiceover": "പെട്ടെന്ന് ഒരു ഓർമ്മ. ഓഫീസ് മേശയിലെ പച്ച പേന. ഡയറി നിറയെ കുഞ്ഞു പൂക്കൾ!",
+   "voiceover_en": "Suddenly, a memory. The green pen on his office desk. A diary full of tiny flowers!",
+   "delivery": "dreamy memory tone, soft and slow; a little catch of realisation on 'കുഞ്ഞു പൂക്കൾ!'",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.05,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "pappan_office",
+   "shot": "medium",
+   "camera": "slow-push",
+   "focus_xy": [
+    510,
+    1320
+   ],
+   "chars": [
+    {
+     "id": "revathi",
+     "x": 330,
+     "s": 0.92,
+     "pose": "read",
+     "face": "happy",
+     "prop": "file"
+    }
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#f4d9a0\" opacity=\".16\"/><path d=\"M0 1500 H1080 V1920 H0 Z\" fill=\"#7a4a26\" stroke=\"#3a2412\" stroke-width=\"8\"/><path d=\"M0 1500 H1080\" stroke=\"#a8703f\" stroke-width=\"14\"/><path d=\"M480 1540 L660 1530 L840 1540 L850 1700 L660 1690 L470 1700 Z\" fill=\"#fbf6e6\" stroke=\"#5a4a2a\" stroke-width=\"6\"/><path d=\"M660 1530 V1690\" stroke=\"#c9b98a\" stroke-width=\"6\"/><circle cx=\"552\" cy=\"1590\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"544\" cy=\"1601\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"531\" cy=\"1597\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"531\" cy=\"1583\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"544\" cy=\"1579\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"540\" cy=\"1590\" r=\"6\" fill=\"#1f9d4a\"/><circle cx=\"622\" cy=\"1640\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"614\" cy=\"1651\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"601\" cy=\"1647\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"601\" cy=\"1633\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"614\" cy=\"1629\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"610\" cy=\"1640\" r=\"6\" fill=\"#1f9d4a\"/><circle cx=\"732\" cy=\"1580\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"724\" cy=\"1591\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"711\" cy=\"1587\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"711\" cy=\"1573\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"724\" cy=\"1569\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"720\" cy=\"1580\" r=\"6\" fill=\"#1f9d4a\"/><circle cx=\"802\" cy=\"1650\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"794\" cy=\"1661\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"781\" cy=\"1657\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"781\" cy=\"1643\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"794\" cy=\"1639\" r=\"10\" fill=\"#bfe8c8\" stroke=\"#1f9d4a\" stroke-width=\"6\"/><circle cx=\"790\" cy=\"1650\" r=\"6\" fill=\"#1f9d4a\"/><g transform=\"rotate(-12 620 1480)\"><rect x=\"560\" y=\"1462\" width=\"210\" height=\"28\" rx=\"12\" fill=\"#1f9d4a\" stroke=\"#0e4a22\" stroke-width=\"5\"/><path d=\"M770 1464 L805 1476 L770 1488 Z\" fill=\"#e8e2d0\" stroke=\"#0e4a22\" stroke-width=\"4\"/></g></svg>",
+   "voiceover": "ആ പച്ച പേനയും ആ പൂക്കളും… ഒരാളുടേതാണ്. <short pause> രേവതി!",
+   "voiceover_en": "That green pen and those flowers… belong to one person. Revathi!",
+   "delivery": "warm, slow, almost tender; long beat before 'രേവതി!', said with dawning shock"
+  },
+  {
+   "loc": "hall_office",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "cross",
+     "face": "angry",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഛേ! എന്റെ മോള് അങ്ങനെ ചെയ്യില്ല! അവൾ വീട്ടിലിരുന്ന് കണക്ക് നോക്കുകയാവും!",
+   "voiceover_en": "Chhe! My daughter would never do that! She must be at home doing the accounts!",
+   "delivery": "Pappan's voice: quick stubborn denial, waving it away, too loud to be sure",
+   "sfx": [
+    "hit"
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "phone",
+     "face": "serious",
+     "prop": "phone"
+    }
+   ],
+   "voiceover": "എന്നാലും… ഒന്ന് ഉറപ്പിക്കാൻ പപ്പൻ വീണ്ടും രേവതിയെ വിളിച്ചു.",
+   "voiceover_en": "Still… just to be sure, Pappan called Revathi again.",
+   "delivery": "slower and uneasy, half a sigh on 'എന്നാലും'; quiet tension",
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.45,
+     "frac": true
+    },
+    {
+     "name": "buzz",
+     "at": 0.75,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "pan-right",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 250,
+     "s": 0.9,
+     "pose": "phone",
+     "face": "serious",
+     "prop": "phone",
+     "look_at": "right"
+    },
+    {
+     "id": "kuttan",
+     "x": 460,
+     "s": 0.88,
+     "pose": "scared",
+     "face": "scared",
+     "look_at": "right"
+    }
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"600\" y=\"760\" width=\"480\" height=\"972\" fill=\"#eadcbc\" stroke=\"#8a7650\" stroke-width=\"6\"/><rect x=\"696\" y=\"1006\" width=\"288\" height=\"706\" fill=\"#5a3a1c\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><rect x=\"720\" y=\"1030\" width=\"240\" height=\"682\" fill=\"#8a5530\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><rect x=\"750\" y=\"1070\" width=\"180\" height=\"259\" rx=\"8\" fill=\"none\" stroke=\"#5a3a1c\" stroke-width=\"8\"/><rect x=\"750\" y=\"1371\" width=\"180\" height=\"286\" rx=\"8\" fill=\"none\" stroke=\"#5a3a1c\" stroke-width=\"8\"/><circle cx=\"920\" cy=\"1350\" r=\"14\" fill=\"#e6b422\" stroke=\"#2a1a0c\" stroke-width=\"5\"/><rect x=\"726\" y=\"1702\" width=\"228\" height=\"12\" fill=\"#bff5c8\" opacity=\".85\"/><circle cx=\"690\" cy=\"1000\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"709\" cy=\"1014\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"728\" cy=\"1027\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"746\" cy=\"1039\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"765\" cy=\"1049\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"784\" cy=\"1058\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"802\" cy=\"1065\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"821\" cy=\"1069\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"840\" cy=\"1070\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"859\" cy=\"1069\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"878\" cy=\"1065\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"896\" cy=\"1058\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"915\" cy=\"1049\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"934\" cy=\"1039\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"952\" cy=\"1027\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"971\" cy=\"1014\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"990\" cy=\"1000\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><rect x=\"790\" y=\"1120\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#f3e6c0\" stroke=\"#2a1a0c\" stroke-width=\"5\"/><circle cx=\"854\" cy=\"1155\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"844\" cy=\"1168\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"829\" cy=\"1163\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"829\" cy=\"1147\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"844\" cy=\"1142\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"840\" cy=\"1155\" r=\"7\" fill=\"#c0392b\"/><g transform=\"translate(660 980) scale(0.9)\"><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"16\" fill=\"#fff3c4\" stroke=\"#3a2412\" stroke-width=\"5\" transform=\"rotate(-20)\"/><path d=\"M18 -6 V-90 Q40 -70 52 -50\" stroke=\"#3a2412\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(560 880) scale(0.75)\"><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"16\" fill=\"#fff3c4\" stroke=\"#3a2412\" stroke-width=\"5\" transform=\"rotate(-20)\"/><path d=\"M18 -6 V-90 Q40 -70 52 -50\" stroke=\"#3a2412\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(760 860) scale(0.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"16\" fill=\"#fff3c4\" stroke=\"#3a2412\" stroke-width=\"5\" transform=\"rotate(-20)\"/><path d=\"M18 -6 V-90 Q40 -70 52 -50\" stroke=\"#3a2412\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+   "voiceover": "ഹാള് മുഴുവൻ നിശ്ശബ്ദം. <whispers> അപ്പോഴതാ… ഒരു പരിചയമുള്ള പാട്ട്!",
+   "voiceover_en": "The whole hall went silent. And then… a familiar tune!",
+   "delivery": "drop to a near-whisper, very slow; curious lift on 'പരിചയമുള്ള പാട്ട്!'",
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.6,
+     "frac": true
+    },
+    {
+     "name": "beep",
+     "at": 0.72,
+     "frac": true
+    },
+    {
+     "name": "beep",
+     "at": 0.84,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "camera": "push-in",
+   "transition": "black",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"200\" y=\"560\" width=\"700\" height=\"1172\" fill=\"#eadcbc\" stroke=\"#8a7650\" stroke-width=\"6\"/><rect x=\"376\" y=\"856\" width=\"338\" height=\"856\" fill=\"#5a3a1c\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><rect x=\"400\" y=\"880\" width=\"290\" height=\"832\" fill=\"#8a5530\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><rect x=\"430\" y=\"920\" width=\"230\" height=\"316\" rx=\"8\" fill=\"none\" stroke=\"#5a3a1c\" stroke-width=\"8\"/><rect x=\"430\" y=\"1296\" width=\"230\" height=\"349\" rx=\"8\" fill=\"none\" stroke=\"#5a3a1c\" stroke-width=\"8\"/><circle cx=\"650\" cy=\"1271\" r=\"14\" fill=\"#e6b422\" stroke=\"#2a1a0c\" stroke-width=\"5\"/><rect x=\"406\" y=\"1702\" width=\"278\" height=\"12\" fill=\"#bff5c8\" opacity=\".85\"/><circle cx=\"370\" cy=\"850\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"392\" cy=\"864\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"414\" cy=\"877\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"436\" cy=\"889\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"458\" cy=\"899\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"479\" cy=\"908\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"501\" cy=\"915\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"523\" cy=\"919\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"545\" cy=\"920\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"567\" cy=\"919\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"589\" cy=\"915\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"611\" cy=\"908\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"632\" cy=\"899\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"654\" cy=\"889\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"676\" cy=\"877\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"698\" cy=\"864\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"720\" cy=\"850\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><rect x=\"495\" y=\"970\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#f3e6c0\" stroke=\"#2a1a0c\" stroke-width=\"5\"/><circle cx=\"559\" cy=\"1005\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"549\" cy=\"1018\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"534\" cy=\"1013\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"534\" cy=\"997\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"549\" cy=\"992\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"545\" cy=\"1005\" r=\"7\" fill=\"#c0392b\"/><g transform=\"translate(330 820) scale(1.1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"16\" fill=\"#fff3c4\" stroke=\"#3a2412\" stroke-width=\"5\" transform=\"rotate(-20)\"/><path d=\"M18 -6 V-90 Q40 -70 52 -50\" stroke=\"#3a2412\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(780 760) scale(1.2)\"><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"16\" fill=\"#fff3c4\" stroke=\"#3a2412\" stroke-width=\"5\" transform=\"rotate(-20)\"/><path d=\"M18 -6 V-90 Q40 -70 52 -50\" stroke=\"#3a2412\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(250 1060) scale(0.9)\"><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"16\" fill=\"#fff3c4\" stroke=\"#3a2412\" stroke-width=\"5\" transform=\"rotate(-20)\"/><path d=\"M18 -6 V-90 Q40 -70 52 -50\" stroke=\"#3a2412\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(850 1020) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"16\" fill=\"#fff3c4\" stroke=\"#3a2412\" stroke-width=\"5\" transform=\"rotate(-20)\"/><path d=\"M18 -6 V-90 Q40 -70 52 -50\" stroke=\"#3a2412\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g><g transform=\"translate(560 700) scale(1.0)\"><ellipse cx=\"0\" cy=\"0\" rx=\"22\" ry=\"16\" fill=\"#fff3c4\" stroke=\"#3a2412\" stroke-width=\"5\" transform=\"rotate(-20)\"/><path d=\"M18 -6 V-90 Q40 -70 52 -50\" stroke=\"#3a2412\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g></svg>",
+   "voiceover": "അത് രേവതിയുടെ റിങ്ടോൺ! <short pause> അതും വരുന്നത്… <long pause> കല്യാണപ്പെണ്ണിന്റെ ഗ്രീൻ റൂമിൽ നിന്ന്!",
+   "voiceover_en": "It's Revathi's ringtone! And it's coming from… the bride's green room!",
+   "delivery": "shocked recognition, then slow and dramatic; long pause, 'ഗ്രീൻ റൂമിൽ നിന്ന്!' hits hard",
+   "sfx": [
+    {
+     "name": "beep",
+     "at": 0.1,
+     "frac": true
+    },
+    {
+     "name": "beep",
+     "at": 0.25,
+     "frac": true
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.45,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.82,
+     "frac": true
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "ഒപ്പിൽ ഒരു **പച്ച പൂവ്!**",
+  "scene": 2,
+  "at": 0.8
+ },
+ "caption": "പപ്പന്റെ ഒപ്പ് നീല മഷിയിൽ ഒരൊറ്റ വര… പക്ഷേ ഈ രസീതിൽ പച്ച മഷിയും ഒരു കുഞ്ഞു പൂവും! 😮\nരേവതിയുടെ ഫോൺ ഗ്രീൻ റൂമിൽ എന്തിനാ? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 7 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ഗ്രീൻ റൂമിലെ ആ കല്യാണപ്പെണ്ണ് ആരായിരിക്കും? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamcomedy",
+  "#randushibu",
+  "#keralawedding",
+  "#keralastories",
+  "#malayalamreels",
+  "#comedystory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original light comedy, labelled as fiction on screen and in the caption. No real people, companies, brands or places; the hall, office and families are fictional. The 'mystery' is a harmless family mix-up about who signed a hall receipt; no crime method, nothing dangerous to copy, no violence, weapons, alcohol, religion, caste or community details. Nobody is mocked; the humour is Pappan's pride and denial."
+ }
+}
