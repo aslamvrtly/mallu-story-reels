@@ -1,0 +1,353 @@
+{
+ "series": "randu-shibu",
+ "episode": 7,
+ "title": "രണ്ട് ഷിബു | ഭാഗം 7: ചുവന്ന ഫയൽ",
+ "title_en": "The Red File",
+ "summary_en": "Pappan rushes to the bride's green room, where Revathi's ringtone was heard, but the door is locked. Uncle Vasu plants himself in front of it: the bride is getting ready and nobody may go in. When Pappan demands to know how his daughter's phone got inside, Vasu suddenly plays innocent and says Pappan must have imagined it. Pappan looks hard at Gulf Shibu, feels he has heard that name before, and runs back to his own office. There he digs out an old red file of 'rejected proposals' in his own handwriting: the first horoscope in it is Shibu's, a Dubai job, the proposal Pappan turned down over the phone a year ago because the horoscopes did not match, without ever meeting him. Then he finds another horoscope stapled to it, a girl's, and the name on it is Revathi, his own daughter.",
+ "publish_at": "2026-12-23T16:00:00+05:30",
+ "voice_style": "a playful Malayalam comedy storyteller in mock-detective mode: hurried and comic at the locked door, a booming stubborn Uncle Vasu who suddenly turns too innocent, a flustered Pappan, then slow, quiet suspense in the office building to a soft, stunned final reveal",
+ "explain_en": "1) Close-up of Pappan in the hall on his phone, shocked (recap: Revathi's phone rang inside the green room - why is she there?). 2) Hard cut, wide: the garlanded green-room door on the right with a glow under it; Pappan hurries in from the left and tries the handle - locked (rattle sounds). 3) Wide: Uncle Vasu strides in from the right and plants himself in front of the door, hands on hips, booming that nobody goes in; Pappan steps back, startled. 4) Hard cut, close-up of Pappan, angry: how did my daughter's phone get in there? Open the door! 5) Hard cut, close-up of Uncle Vasu, shrugging with a sly look: it must have been some song, you imagined it. 6) Medium in the hall: Pappan studies Gulf Shibu, who shrugs with an innocent smile - Pappan has heard that name somewhere. 7) Hard cut, wide at the town junction: Pappan runs across from left to right toward his office. 8) Wide in Pappan's verandah office: he searches the desk; diaries and papers everywhere, and on the right a stack of files with an old red file at the bottom, circled in yellow. 9) Hard cut, the file's label fills the frame: 'തള്ളിയ ആലോചനകൾ' (rejected proposals), name ഷിബു, job ദുബായ്, each circled in red. 10) White flash to a memory: Pappan a year ago, smug, on the phone at his desk, a horoscope chart on the desk crossed out in red. 11) Hard cut: two horoscope charts (Kerala square charts) stapled together at the corner, the staple circled in red. 12) Dip to black, then the second horoscope's card fills the frame: 'ജാതകം', name 'രേവതി', circled in red - Revathi, his own daughter. End card: 'To be continued… Part 8 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "phone",
+     "face": "shock",
+     "prop": "phone"
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… രേവതിയുടെ ഫോൺ ഗ്രീൻ റൂമിനുള്ളിൽ! <short pause> അവൾ അവിടെ എന്തിന്?",
+   "voiceover_en": "Last time… Revathi's phone was ringing inside the green room! Why is she in there?",
+   "delivery": "quick hushed recap, comic suspense; let 'എന്തിന്?' hang as a real question"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"600\" y=\"760\" width=\"480\" height=\"972\" fill=\"#eadcbc\" stroke=\"#8a7650\" stroke-width=\"6\"/><rect x=\"696\" y=\"1006\" width=\"288\" height=\"706\" fill=\"#5a3a1c\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><rect x=\"720\" y=\"1030\" width=\"240\" height=\"682\" fill=\"#8a5530\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><rect x=\"750\" y=\"1070\" width=\"180\" height=\"259\" rx=\"8\" fill=\"none\" stroke=\"#5a3a1c\" stroke-width=\"8\"/><rect x=\"750\" y=\"1371\" width=\"180\" height=\"286\" rx=\"8\" fill=\"none\" stroke=\"#5a3a1c\" stroke-width=\"8\"/><circle cx=\"920\" cy=\"1350\" r=\"14\" fill=\"#e6b422\" stroke=\"#2a1a0c\" stroke-width=\"5\"/><rect x=\"726\" y=\"1702\" width=\"228\" height=\"12\" fill=\"#bff5c8\" opacity=\".85\"/><circle cx=\"690\" cy=\"1000\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"709\" cy=\"1014\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"728\" cy=\"1027\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"746\" cy=\"1039\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"765\" cy=\"1049\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"784\" cy=\"1058\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"802\" cy=\"1065\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"821\" cy=\"1069\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"840\" cy=\"1070\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"859\" cy=\"1069\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"878\" cy=\"1065\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"896\" cy=\"1058\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"915\" cy=\"1049\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"934\" cy=\"1039\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"952\" cy=\"1027\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"971\" cy=\"1014\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"990\" cy=\"1000\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><rect x=\"790\" y=\"1120\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#f3e6c0\" stroke=\"#2a1a0c\" stroke-width=\"5\"/><circle cx=\"854\" cy=\"1155\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"844\" cy=\"1168\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"829\" cy=\"1163\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"829\" cy=\"1147\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"844\" cy=\"1142\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"840\" cy=\"1155\" r=\"7\" fill=\"#c0392b\"/></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 640,
+     "s": 0.9,
+     "pose": "search",
+     "face": "angry",
+     "enter": "left"
+    }
+   ],
+   "voiceover": "പപ്പൻ ഗ്രീൻ റൂമിന്റെ വാതിലിലേക്ക് ഓടി. പിടി തിരിച്ചു… <short pause> വാതിൽ പൂട്ടിയിരിക്കുന്നു!",
+   "voiceover_en": "Pappan ran straight to the green room door. He turned the handle… the door is locked!",
+   "delivery": "fast and urgent, then a sudden stop; flat, frustrated 'പൂട്ടിയിരിക്കുന്നു!'",
+   "sfx": [
+    "steps",
+    {
+     "name": "scrape",
+     "at": 0.6,
+     "frac": true
+    },
+    {
+     "name": "scrape",
+     "at": 0.72,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "slow-push",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"600\" y=\"760\" width=\"480\" height=\"972\" fill=\"#eadcbc\" stroke=\"#8a7650\" stroke-width=\"6\"/><rect x=\"696\" y=\"1006\" width=\"288\" height=\"706\" fill=\"#5a3a1c\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><rect x=\"720\" y=\"1030\" width=\"240\" height=\"682\" fill=\"#8a5530\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><rect x=\"750\" y=\"1070\" width=\"180\" height=\"259\" rx=\"8\" fill=\"none\" stroke=\"#5a3a1c\" stroke-width=\"8\"/><rect x=\"750\" y=\"1371\" width=\"180\" height=\"286\" rx=\"8\" fill=\"none\" stroke=\"#5a3a1c\" stroke-width=\"8\"/><circle cx=\"920\" cy=\"1350\" r=\"14\" fill=\"#e6b422\" stroke=\"#2a1a0c\" stroke-width=\"5\"/><rect x=\"726\" y=\"1702\" width=\"228\" height=\"12\" fill=\"#bff5c8\" opacity=\".85\"/><circle cx=\"690\" cy=\"1000\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"709\" cy=\"1014\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"728\" cy=\"1027\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"746\" cy=\"1039\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"765\" cy=\"1049\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"784\" cy=\"1058\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"802\" cy=\"1065\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"821\" cy=\"1069\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"840\" cy=\"1070\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"859\" cy=\"1069\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"878\" cy=\"1065\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"896\" cy=\"1058\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"915\" cy=\"1049\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"934\" cy=\"1039\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"952\" cy=\"1027\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"971\" cy=\"1014\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"990\" cy=\"1000\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><rect x=\"790\" y=\"1120\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#f3e6c0\" stroke=\"#2a1a0c\" stroke-width=\"5\"/><circle cx=\"854\" cy=\"1155\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"844\" cy=\"1168\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"829\" cy=\"1163\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"829\" cy=\"1147\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"844\" cy=\"1142\" r=\"12\" fill=\"#bfe8c8\" stroke=\"#c0392b\" stroke-width=\"6\"/><circle cx=\"840\" cy=\"1155\" r=\"7\" fill=\"#c0392b\"/></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 330,
+     "s": 0.9,
+     "pose": "scared",
+     "face": "shock"
+    },
+    {
+     "id": "vasu",
+     "x": 840,
+     "s": 0.95,
+     "pose": "hips",
+     "face": "angry",
+     "talk": true,
+     "flip": true,
+     "enter": "right"
+    }
+   ],
+   "voiceover": "അപ്പോഴതാ വാസു അമ്മാവൻ! മാറി നിൽക്ക്! പെണ്ണ് ഒരുങ്ങുകയാ. ആരും അകത്ത് കേറില്ല!",
+   "voiceover_en": "Suddenly Uncle Vasu is right in front of him! 'Step aside! The bride is getting ready. Nobody goes in!'",
+   "delivery": "narrator surprised, then Uncle Vasu's booming, stubborn voice, slow and heavy on 'ആരും'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "angry",
+     "talk": true
+    }
+   ],
+   "voiceover": "എന്റെ മോളുടെ ഫോൺ ആ മുറിക്കകത്ത് എങ്ങനെ എത്തി? വാതിൽ തുറക്ക്!",
+   "voiceover_en": "'How did my daughter's phone get inside that room? Open the door!'",
+   "delivery": "Pappan's voice: loud, flustered and demanding; the last two words hammered out",
+   "sfx": [
+    "hit"
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "slow-push",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "vasu",
+     "x": 540,
+     "s": 1.0,
+     "pose": "shrug",
+     "face": "sly",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഫോണോ? <short pause> അത്… ഏതോ പാട്ട് കേട്ടതാവും! പപ്പന് തോന്നിയതാ!",
+   "voiceover_en": "'A phone? That… must have been some song! You're just imagining it, Pappan!'",
+   "delivery": "Uncle Vasu's voice: suddenly too innocent, a sly fake laugh, quick and dodgy"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "slow-push",
+   "focus": "shibu_gulf",
+   "focus_xy": [
+    560,
+    1260
+   ],
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 380,
+     "s": 0.95,
+     "pose": "think",
+     "face": "serious",
+     "look_at": "right"
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 720,
+     "s": 0.95,
+     "pose": "shrug",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "പപ്പൻ ഗൾഫ് ഷിബുവിനെ ചുഴിഞ്ഞു നോക്കി. ഈ പേര്… എവിടെയോ കേട്ടിട്ടുണ്ടല്ലോ!",
+   "voiceover_en": "Pappan gave Gulf Shibu a long, searching look. This name… he has heard it somewhere!",
+   "delivery": "slow and suspicious, squinting; puzzled rise on 'എവിടെയോ കേട്ടിട്ടുണ്ടല്ലോ!'"
+  },
+  {
+   "loc": "junction",
+   "shot": "wide",
+   "camera": "pan-right",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 0.9,
+     "pose": "run",
+     "face": "serious",
+     "enter": "left",
+     "exit": "right"
+    }
+   ],
+   "voiceover": "പിന്നെ ഒരൊറ്റ ഓട്ടം! നേരെ സ്വന്തം ഓഫീസിലേക്ക്!",
+   "voiceover_en": "Then he took off running! Straight to his own office!",
+   "delivery": "quick, breathless and comic; fast like a chase",
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "loc": "pappan_office",
+   "shot": "wide",
+   "camera": "push-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 1520 H1080 V1920 H0 Z\" fill=\"#7a4a26\" stroke=\"#3a2412\" stroke-width=\"8\"/><path d=\"M0 1520 H1080\" stroke=\"#a8703f\" stroke-width=\"14\"/><g transform=\"translate(-110 0)\"><rect x=\"560\" y=\"1420\" width=\"170\" height=\"40\" rx=\"6\" fill=\"#2a4fb0\" stroke=\"#15141a\" stroke-width=\"6\"/><rect x=\"580\" y=\"1380\" width=\"150\" height=\"40\" rx=\"6\" fill=\"#222\" stroke=\"#15141a\" stroke-width=\"6\"/><rect x=\"570\" y=\"1460\" width=\"180\" height=\"60\" rx=\"6\" fill=\"#6b4a2a\" stroke=\"#15141a\" stroke-width=\"6\"/></g><g transform=\"rotate(14 860 1560)\"><rect x=\"770\" y=\"1540\" width=\"180\" height=\"46\" rx=\"6\" fill=\"#d9c27a\" stroke=\"#15141a\" stroke-width=\"6\"/></g><g transform=\"translate(-190 0)\"><rect x=\"790\" y=\"1300\" width=\"230\" height=\"44\" rx=\"6\" fill=\"#e8d9a8\" stroke=\"#15141a\" stroke-width=\"6\"/><rect x=\"780\" y=\"1344\" width=\"240\" height=\"44\" rx=\"6\" fill=\"#9fb6c9\" stroke=\"#15141a\" stroke-width=\"6\"/><rect x=\"770\" y=\"1388\" width=\"250\" height=\"132\" rx=\"8\" fill=\"#c8202f\" stroke=\"#15141a\" stroke-width=\"7\"/><rect x=\"840\" y=\"1428\" width=\"110\" height=\"50\" rx=\"4\" fill=\"#f3e6c0\" stroke=\"#15141a\" stroke-width=\"4\"/><path d=\"M770 1408 H1020\" stroke=\"#8a1520\" stroke-width=\"5\"/><ellipse cx=\"895\" cy=\"1454\" rx=\"170\" ry=\"110\" fill=\"none\" stroke=\"#f2c94c\" stroke-width=\"9\" stroke-dasharray=\"18 10\"/></g><g transform=\"rotate(-20 660 1640)\"><rect x=\"600\" y=\"1620\" width=\"130\" height=\"90\" fill=\"#fbf6e6\" stroke=\"#5a4a2a\" stroke-width=\"5\"/></g><g transform=\"rotate(25 420 1700)\"><rect x=\"360\" y=\"1680\" width=\"130\" height=\"90\" fill=\"#fbf6e6\" stroke=\"#5a4a2a\" stroke-width=\"5\"/></g></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 330,
+     "s": 0.92,
+     "pose": "search",
+     "face": "serious",
+     "look_at": "right"
+    }
+   ],
+   "voiceover": "മേശ മുഴുവൻ വലിച്ചുവാരി. ഡയറികൾ… ഫയലുകൾ… ഒടുവിൽ ഒരു പഴയ ചുവന്ന ഫയൽ!",
+   "voiceover_en": "He turned the whole desk upside down. Diaries… files… and finally, an old red file!",
+   "delivery": "busy and rushed, then slowing down; a small lift of discovery on 'ചുവന്ന ഫയൽ!'",
+   "sfx": [
+    "paper",
+    {
+     "name": "paper",
+     "at": 0.5,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "pappan_office",
+   "camera": "push-in",
+   "transition": "cut",
+   "insert": {
+    "type": "ticket",
+    "title": "തള്ളിയ ആലോചനകൾ",
+    "rows": [
+     [
+      "പേര്",
+      "ഷിബു"
+     ],
+     [
+      "ജോലി",
+      "ദുബായ്"
+     ]
+    ]
+   },
+   "voiceover": "പുറത്ത് പപ്പന്റെ കൈപ്പട… തള്ളിയ ആലോചനകൾ. ആദ്യ ജാതകം… ഷിബു. ജോലി, ദുബായിൽ!",
+   "voiceover_en": "On the cover, Pappan's own handwriting… 'Rejected proposals'. The first horoscope… Shibu. Job: in Dubai!",
+   "delivery": "reading slowly like a detective; a beat before 'ഷിബു', amazed on 'ദുബായിൽ!'",
+   "sfx": [
+    "paper",
+    {
+     "name": "heartbeat",
+     "at": 0.55,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "pappan_office",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "flash",
+   "focus_xy": [
+    520,
+    1300
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#f4d9a0\" opacity=\".16\"/><path d=\"M0 1520 H1080 V1920 H0 Z\" fill=\"#7a4a26\" stroke=\"#3a2412\" stroke-width=\"8\"/><path d=\"M0 1520 H1080\" stroke=\"#a8703f\" stroke-width=\"14\"/><g transform=\"translate(-170 0)\"><g transform=\"rotate(-8 800 1620)\"><rect x=\"680\" y=\"1460\" width=\"240\" height=\"324\" rx=\"8\" fill=\"#fbf3dc\" stroke=\"#5a4a2a\" stroke-width=\"7\"/><rect x=\"700\" y=\"1532.0\" width=\"200\" height=\"200\" fill=\"none\" stroke=\"#7a2a1a\" stroke-width=\"6\"/><path d=\"M750 1532.0 v200\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><path d=\"M700 1582 h200\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><path d=\"M800 1532.0 v200\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><path d=\"M700 1632 h200\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><path d=\"M850 1532.0 v200\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><path d=\"M700 1682 h200\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><rect x=\"753\" y=\"1585\" width=\"94\" height=\"94\" fill=\"#fbf3dc\"/><rect x=\"720\" y=\"1500\" width=\"120\" height=\"18\" rx=\"9\" fill=\"#b9a678\"/><rect x=\"720\" y=\"1540\" width=\"84\" height=\"14\" rx=\"7\" fill=\"#d4c79c\"/><path d=\"M690 1480 L910 1770 M910 1480 L690 1770\" stroke=\"#d41f2a\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 380,
+     "s": 0.95,
+     "pose": "phone",
+     "face": "smirk",
+     "prop": "phone",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഓർമ്മ വന്നു. ഒരു കൊല്ലം മുമ്പ്… ജാതകം ചേരില്ല എന്ന് ഫോണിലൂടെ പറഞ്ഞ് തള്ളിയ ആലോചന. ആളെ ഒന്ന് കണ്ടതുപോലുമില്ല!",
+   "voiceover_en": "He remembered. A year ago… a proposal he rejected over the phone, saying the horoscopes don't match. He never even met the man!",
+   "delivery": "soft memory tone, then a smug past-Pappan voice on 'ജാതകം ചേരില്ല'; regretful and low on the last line",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.03,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "pappan_office",
+   "camera": "push-in",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#000\" opacity=\".5\"/><g transform=\"translate(80 0)\"><g transform=\"rotate(5 600 1000)\"><rect x=\"300\" y=\"560\" width=\"560\" height=\"756\" rx=\"8\" fill=\"#f6ecd2\" stroke=\"#5a4a2a\" stroke-width=\"7\"/><rect x=\"320\" y=\"728.0\" width=\"520\" height=\"520\" fill=\"none\" stroke=\"#1f6f4a\" stroke-width=\"6\"/><path d=\"M450 728.0 v520\" stroke=\"#1f6f4a\" stroke-width=\"5\"/><path d=\"M320 858 h520\" stroke=\"#1f6f4a\" stroke-width=\"5\"/><path d=\"M580 728.0 v520\" stroke=\"#1f6f4a\" stroke-width=\"5\"/><path d=\"M320 988 h520\" stroke=\"#1f6f4a\" stroke-width=\"5\"/><path d=\"M710 728.0 v520\" stroke=\"#1f6f4a\" stroke-width=\"5\"/><path d=\"M320 1118 h520\" stroke=\"#1f6f4a\" stroke-width=\"5\"/><rect x=\"453\" y=\"861\" width=\"254\" height=\"254\" fill=\"#f6ecd2\"/><rect x=\"340\" y=\"600\" width=\"280\" height=\"18\" rx=\"9\" fill=\"#b9a678\"/><rect x=\"340\" y=\"640\" width=\"196\" height=\"14\" rx=\"7\" fill=\"#d4c79c\"/></g><g transform=\"rotate(-4 480 980)\"><rect x=\"160\" y=\"600\" width=\"560\" height=\"756\" rx=\"8\" fill=\"#fbf3dc\" stroke=\"#5a4a2a\" stroke-width=\"7\"/><rect x=\"180\" y=\"768.0\" width=\"520\" height=\"520\" fill=\"none\" stroke=\"#7a2a1a\" stroke-width=\"6\"/><path d=\"M310 768.0 v520\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><path d=\"M180 898 h520\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><path d=\"M440 768.0 v520\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><path d=\"M180 1028 h520\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><path d=\"M570 768.0 v520\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><path d=\"M180 1158 h520\" stroke=\"#7a2a1a\" stroke-width=\"5\"/><rect x=\"313\" y=\"901\" width=\"254\" height=\"254\" fill=\"#fbf3dc\"/><rect x=\"200\" y=\"640\" width=\"280\" height=\"18\" rx=\"9\" fill=\"#b9a678\"/><rect x=\"200\" y=\"680\" width=\"196\" height=\"14\" rx=\"7\" fill=\"#d4c79c\"/></g><g transform=\"rotate(-30 250 640)\"><rect x=\"200\" y=\"630\" width=\"110\" height=\"16\" rx=\"5\" fill=\"#c9ccd2\" stroke=\"#3a3d44\" stroke-width=\"5\"/></g><ellipse cx=\"255\" cy=\"640\" rx=\"110\" ry=\"85\" fill=\"none\" stroke=\"#d41f2a\" stroke-width=\"10\"/></g></svg>",
+   "voiceover": "ആ ജാതകത്തിന്റെ മൂലയിൽ ഒരു പിൻ. അതിൽ കുത്തി മറ്റൊരു ജാതകം. <short pause> ഒരു പെണ്ണിന്റേത്!",
+   "voiceover_en": "In the corner of that horoscope, a pin. Stapled to it, another horoscope. A girl's!",
+   "delivery": "slow, low suspense; each phrase a step closer; near-whisper on 'ഒരു പെണ്ണിന്റേത്!'",
+   "sfx": [
+    {
+     "name": "tick",
+     "at": 0.25,
+     "frac": true
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.6,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "pappan_office",
+   "camera": "push-in",
+   "transition": "black",
+   "insert": {
+    "type": "ticket",
+    "title": "ജാതകം",
+    "rows": [
+     [
+      "പേര്",
+      "രേവതി"
+     ]
+    ]
+   },
+   "voiceover": "പേര് വായിച്ചതും പപ്പന്റെ കൈ വിറച്ചു… <long pause> രേവതി! സ്വന്തം മകൾ!",
+   "voiceover_en": "As he read the name, Pappan's hand started shaking… Revathi! His own daughter!",
+   "delivery": "trembling and slow, a long pause, then 'രേവതി!' hits hard; stunned whisper on 'സ്വന്തം മകൾ!'",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.62,
+     "frac": true
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "ജാതകത്തിൽ **മകളുടെ പേര്!**",
+  "scene": 11,
+  "at": 0.85
+ },
+ "caption": "പപ്പൻ ഫോണിലൂടെ തള്ളിയ ആ ആലോചന… ഗൾഫ് ഷിബുവിന്റേത്! 😮 അതിനോട് കുത്തിവെച്ച ജാതകത്തിൽ രേവതിയുടെ പേരും!\nഗ്രീൻ റൂമിൽ ആരായിരിക്കും? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 8 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ജാതകം ചേരില്ല എന്ന് പറഞ്ഞ് പപ്പൻ തള്ളിയത് ശരിയായോ? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamcomedy",
+  "#randushibu",
+  "#keralawedding",
+  "#keralastories",
+  "#malayalamreels",
+  "#comedystory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original light comedy, labelled as fiction on screen and in the caption. No real people, companies, brands or places; the hall, office and families are fictional. The mystery is a harmless family mix-up (a hall booking and an old rejected marriage proposal); no crime, violence, weapons, alcohol or anything dangerous to copy. Horoscopes appear only as a neutral, everyday part of arranging a marriage, with no religious or caste content, and nobody is mocked: the humour is Pappan's pride and Uncle Vasu's bad acting."
+ },
+ "pace": {
+  "trim": true,
+  "max_pause": 0.45,
+  "last_max_pause": 0.8,
+  "tempo": 1.1,
+  "gap": 0.15
+ }
+}
