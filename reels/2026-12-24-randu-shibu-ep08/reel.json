@@ -1,0 +1,382 @@
+{
+ "series": "randu-shibu",
+ "episode": 8,
+ "title": "രണ്ട് ഷിബു | ഭാഗം 8: ഗൾഫ് ഷിബുവിന്റെ മനസ്സ്",
+ "title_en": "A Good Heart",
+ "summary_en": "Pappan storms back into the hall with the red file, ready to shout at somebody. But the moment he walks in, the power goes out, and the generator only coughs smoke however hard Kuttan pulls. Then Software Shibu's payasam pot runs dry, and Ammini declares she will not have such a wedding and the family is leaving; Anju is close to tears. Without telling anyone, Gulf Shibu fixes the generator, the lights come back on, and he quietly pushes his own side's payasam over to Ammini. Pappan watches all of this and his anger melts away. Then the green room door slowly opens…",
+ "publish_at": "2026-12-24T16:00:00+05:30",
+ "voice_style": "a playful Malayalam comedy storyteller: huffy comic anger at first, mock-tragic disasters, a loud bossy Ammini, a secretive whisper for Gulf Shibu's good deed, a burst of joy when the lights return, then a soft, quiet turn and a slow, whispered final door",
+ "explain_en": "1) Close-up of Pappan in the hall holding the red file, shocked (recap: Revathi's horoscope was stapled to the rejected one - what will he do?). 2) Hard cut, wide at the decorated hall entrance: Pappan marches in from the left, angry, file in hand. 3) Hard cut, inside the hall, everything goes dark (power cut, clunk sound): Software Shibu and Anju startled in the gloom. 4) Wide in the kitchen shed: a yellow generator puffs grey smoke, its light red; Kuttan kneels beside it, failing to start it. 5) Medium in the kitchen: Ammini points in shock at Software Shibu's brass payasam pot, empty down to the bottom. 6) Hard cut, close-up of Ammini in the dark hall: no payasam, no power, we're leaving! 7) Medium in the dark hall: Software Shibu, hand to head, and a teary Anju. 8) Hard cut, wide in the kitchen: Gulf Shibu kneels quietly at the generator, alone, fixing it. 9) White flash: the hall bright again; Software Shibu waves, Kuttan and Anju beam - the hall claps. 10) Medium in the kitchen: a full, steaming payasam pot between Gulf Shibu (smiling, gesturing 'take it') and a surprised Ammini. 11) Close-up of Pappan, file in hand, his anger gone, quiet and thoughtful. 12) Dip to black, wide in the hall: the garlanded green room door stands ajar with warm light pouring out; Pappan stares at it, stunned. End card: 'To be continued… Part 9 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "hold",
+     "face": "shock",
+     "prop": "file"
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… തള്ളിയ ജാതകത്തിനൊപ്പം രേവതിയുടെ ജാതകം! <short pause> ഇനി പപ്പൻ എന്ത് ചെയ്യും?",
+   "voiceover_en": "Last time… stapled to the rejected horoscope was Revathi's own! What will Pappan do now?",
+   "delivery": "quick hushed recap, comic suspense; let 'എന്ത് ചെയ്യും?' hang as a real question"
+  },
+  {
+   "loc": "hall_front",
+   "shot": "wide",
+   "camera": "slow-push",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 560,
+     "s": 0.92,
+     "pose": "walk",
+     "face": "angry",
+     "prop": "file",
+     "enter": "left"
+    }
+   ],
+   "voiceover": "ഫയലും പിടിച്ച് പപ്പൻ ഹാളിലേക്ക് പാഞ്ഞുകയറി. ഇന്ന് ആരോടെങ്കിലും രണ്ട് പറഞ്ഞിട്ടേയുള്ളൂ!",
+   "voiceover_en": "File in hand, Pappan stormed back into the hall. Today somebody is going to get an earful!",
+   "delivery": "fast and huffy, comic anger; punch 'രണ്ട് പറഞ്ഞിട്ടേയുള്ളൂ!' like a threat",
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "static",
+   "transition": "cut",
+   "mood": "dark",
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 380,
+     "s": 0.9,
+     "pose": "scared",
+     "face": "shock"
+    },
+    {
+     "id": "anju",
+     "x": 700,
+     "s": 0.88,
+     "pose": "scared",
+     "face": "scared",
+     "flip": true
+    }
+   ],
+   "voiceover": "പക്ഷേ അകത്ത് കയറിയതും… <gasp> ഠപ്പ്! കറന്റ് പോയി! ഫാനില്ല, ലൈറ്റില്ല!",
+   "voiceover_en": "But the moment he walked in… thup! The power went out! No fans, no lights!",
+   "delivery": "building, then a sudden gasp; 'ഠപ്പ്!' sharp, then quick comic list",
+   "sfx": [
+    {
+     "name": "clunk",
+     "at": 0.3,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "kitchen",
+   "shot": "wide",
+   "camera": "slow-push",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(700 1700)\"><circle cx=\"-95\" cy=\"0\" r=\"26\" fill=\"#222\" stroke=\"#111\" stroke-width=\"6\"/><circle cx=\"95\" cy=\"0\" r=\"26\" fill=\"#222\" stroke=\"#111\" stroke-width=\"6\"/><rect x=\"-150\" y=\"-210\" width=\"300\" height=\"190\" rx=\"14\" fill=\"#e0a21c\" stroke=\"#3a2a08\" stroke-width=\"8\"/><rect x=\"-120\" y=\"-250\" width=\"200\" height=\"44\" rx=\"10\" fill=\"#c0392b\" stroke=\"#3a2a08\" stroke-width=\"7\"/><rect x=\"-30\" y=\"-268\" width=\"40\" height=\"22\" rx=\"5\" fill=\"#444\" stroke=\"#111\" stroke-width=\"5\"/><path d=\"M-120 -180 v120\" stroke=\"#5a3e08\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-94 -180 v120\" stroke=\"#5a3e08\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-68 -180 v120\" stroke=\"#5a3e08\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-42 -180 v120\" stroke=\"#5a3e08\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-16 -180 v120\" stroke=\"#5a3e08\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"-115\" r=\"34\" fill=\"#3a3a3a\" stroke=\"#111\" stroke-width=\"6\"/><path d=\"M110 -150 L150 -175\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"146\" y=\"-186\" width=\"16\" height=\"26\" rx=\"5\" fill=\"#111\"/><path d=\"M150 -60 h40 v-120\" stroke=\"#555\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"190\" cy=\"-215\" r=\"26\" fill=\"#555\" opacity=\".7\"/><circle cx=\"215\" cy=\"-262\" r=\"34\" fill=\"#666\" opacity=\".55\"/><circle cx=\"235\" cy=\"-320\" r=\"40\" fill=\"#777\" opacity=\".4\"/><circle cx=\"-70\" cy=\"-232\" r=\"9\" fill=\"#5a1010\" stroke=\"#111\" stroke-width=\"3\"/></g><path d=\"M580 1530 Q578 1480 565 1440\" stroke=\"#222\" stroke-width=\"5\" fill=\"none\"/><rect x=\"546\" y=\"1424\" width=\"34\" height=\"16\" rx=\"6\" fill=\"#111\"/></svg>",
+   "chars": [
+    {
+     "id": "kuttan",
+     "x": 380,
+     "s": 0.9,
+     "pose": "kneel",
+     "face": "scared"
+    }
+   ],
+   "voiceover": "ജനറേറ്ററും ചതിച്ചു! കുട്ടൻ എത്ര വലിച്ചിട്ടും… ഒരു പുക മാത്രം. അനങ്ങുന്നില്ല!",
+   "voiceover_en": "The generator let them down too! However hard Kuttan pulled… just a puff of smoke. It won't start!",
+   "delivery": "comic despair; mimic the struggle with short breaths; flat and sad on 'അനങ്ങുന്നില്ല!'",
+   "sfx": [
+    {
+     "name": "scrape",
+     "at": 0.25,
+     "frac": true
+    },
+    {
+     "name": "scrape",
+     "at": 0.5,
+     "frac": true
+    },
+    {
+     "name": "buzz",
+     "at": 0.7,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "kitchen",
+   "shot": "medium",
+   "camera": "push-in",
+   "focus_xy": [
+    600,
+    1400
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(720 1480) scale(1.0)\"><rect x=\"-110\" y=\"0\" width=\"220\" height=\"200\" fill=\"#6b4a32\" stroke=\"#2a1a0c\" stroke-width=\"8\"/><path d=\"M-80 200 l30 -60 l30 60 M30 200 l30 -60 l30 60\" fill=\"#f2a33a\"/><path d=\"M-150 -70 Q0 70 150 -70 Z\" fill=\"#c9952e\" stroke=\"#5a3a10\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"150\" ry=\"26\" fill=\"#2e1c0c\" stroke=\"#5a3a10\" stroke-width=\"8\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"40\" ry=\"8\" fill=\"#b8743a\"/><path d=\"M40 -80 L150 -300\" stroke=\"#8a6a3a\" stroke-width=\"14\" stroke-linecap=\"round\"/></g></svg>",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 380,
+     "s": 0.92,
+     "pose": "point",
+     "face": "shock"
+    }
+   ],
+   "voiceover": "അതിനിടെ അടുത്ത ദുരന്തം. സോഫ്റ്റ്‌വെയർ ഷിബുവിന്റെ ചെമ്പിൽ പായസം… <short pause> അടി കണ്ടു!",
+   "voiceover_en": "Meanwhile, the next disaster. In Software Shibu's pot, the payasam… you can see the bottom!",
+   "delivery": "mock-tragic newsreader tone, slow; a beat, then 'അടി കണ്ടു!' with comic horror",
+   "sfx": [
+    {
+     "name": "scrape",
+     "at": 0.6,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "dark",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "angry",
+     "talk": true
+    }
+   ],
+   "voiceover": "പായസമില്ല, കറന്റില്ല! ഇങ്ങനെയൊരു കല്യാണം വേണ്ട! ഞങ്ങൾ ഇറങ്ങുവാ!",
+   "voiceover_en": "'No payasam, no power! We don't want a wedding like this! We're leaving!'",
+   "delivery": "Ammini's voice: loud, bossy, furious, each phrase a slap; hard stop on 'ഇറങ്ങുവാ!'",
+   "sfx": [
+    "hit"
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "slow-push",
+   "mood": "dark",
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 380,
+     "s": 0.95,
+     "pose": "think",
+     "face": "sad"
+    },
+    {
+     "id": "anju",
+     "x": 680,
+     "s": 0.92,
+     "pose": "idle",
+     "face": "sad",
+     "flip": true
+    }
+   ],
+   "voiceover": "അഞ്ജുവിന്റെ കണ്ണ് നിറഞ്ഞു. പാവം സോഫ്റ്റ്‌വെയർ ഷിബു തലയിൽ കൈ വെച്ചു.",
+   "voiceover_en": "Anju's eyes filled with tears. Poor Software Shibu put his hand on his head.",
+   "delivery": "soft and sad, slower; gentle sympathy on 'പാവം'",
+   "focus_xy": [
+    530,
+    1300
+   ]
+  },
+  {
+   "loc": "kitchen",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(700 1700)\"><circle cx=\"-95\" cy=\"0\" r=\"26\" fill=\"#222\" stroke=\"#111\" stroke-width=\"6\"/><circle cx=\"95\" cy=\"0\" r=\"26\" fill=\"#222\" stroke=\"#111\" stroke-width=\"6\"/><rect x=\"-150\" y=\"-210\" width=\"300\" height=\"190\" rx=\"14\" fill=\"#e0a21c\" stroke=\"#3a2a08\" stroke-width=\"8\"/><rect x=\"-120\" y=\"-250\" width=\"200\" height=\"44\" rx=\"10\" fill=\"#c0392b\" stroke=\"#3a2a08\" stroke-width=\"7\"/><rect x=\"-30\" y=\"-268\" width=\"40\" height=\"22\" rx=\"5\" fill=\"#444\" stroke=\"#111\" stroke-width=\"5\"/><path d=\"M-120 -180 v120\" stroke=\"#5a3e08\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-94 -180 v120\" stroke=\"#5a3e08\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-68 -180 v120\" stroke=\"#5a3e08\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-42 -180 v120\" stroke=\"#5a3e08\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M-16 -180 v120\" stroke=\"#5a3e08\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"80\" cy=\"-115\" r=\"34\" fill=\"#3a3a3a\" stroke=\"#111\" stroke-width=\"6\"/><path d=\"M110 -150 L150 -175\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"146\" y=\"-186\" width=\"16\" height=\"26\" rx=\"5\" fill=\"#111\"/><path d=\"M150 -60 h40 v-120\" stroke=\"#555\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"-70\" cy=\"-232\" r=\"9\" fill=\"#5a1010\" stroke=\"#111\" stroke-width=\"3\"/></g></svg>",
+   "chars": [
+    {
+     "id": "shibu_gulf",
+     "x": 400,
+     "s": 0.92,
+     "pose": "kneel",
+     "face": "serious"
+    }
+   ],
+   "voiceover": "അപ്പോൾ ആരും കാണാതെ ഒരാൾ ജനറേറ്ററിനടുത്തെത്തി. <whispers> ഗൾഫ് ഷിബു! ഒരു സ്ക്രൂ മുറുക്കി… ഒറ്റ വലി!",
+   "voiceover_en": "Then, without anyone noticing, someone reached the generator. Gulf Shibu! He tightened a screw… one pull!",
+   "delivery": "quiet, secretive, near-whisper on 'ഗൾഫ് ഷിബു!'; then a quick lift on 'ഒറ്റ വലി!'",
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.55,
+     "frac": true
+    },
+    {
+     "name": "scrape",
+     "at": 0.85,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "pull-out",
+   "transition": "flash",
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 300,
+     "s": 0.88,
+     "pose": "wave",
+     "face": "happy"
+    },
+    {
+     "id": "kuttan",
+     "x": 540,
+     "s": 0.88,
+     "pose": "gesture",
+     "face": "happy"
+    },
+    {
+     "id": "anju",
+     "x": 780,
+     "s": 0.86,
+     "pose": "idle",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "ഡ്ർർർ! ലൈറ്റ് തെളിഞ്ഞു, ഫാൻ കറങ്ങി! ഹാള് മുഴുവൻ കയ്യടി!",
+   "voiceover_en": "Brrrrm! The lights came on, the fans started spinning! The whole hall clapped!",
+   "delivery": "burst of joy, bright and fast; rumble on 'ഡ്ർർർ!', cheerful rise on 'കയ്യടി!'",
+   "sfx": [
+    "buzz"
+   ]
+  },
+  {
+   "loc": "kitchen",
+   "shot": "medium",
+   "camera": "slow-push",
+   "focus_xy": [
+    540,
+    1400
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(560 1480) scale(0.95)\"><rect x=\"-110\" y=\"0\" width=\"220\" height=\"200\" fill=\"#6b4a32\" stroke=\"#2a1a0c\" stroke-width=\"8\"/><path d=\"M-80 200 l30 -60 l30 60 M30 200 l30 -60 l30 60\" fill=\"#f2a33a\"/><path d=\"M-150 -70 Q0 70 150 -70 Z\" fill=\"#c9952e\" stroke=\"#5a3a10\" stroke-width=\"10\"/><ellipse cx=\"0\" cy=\"-70\" rx=\"150\" ry=\"26\" fill=\"#b8743a\" stroke=\"#5a3a10\" stroke-width=\"8\"/><path d=\"M40 -80 L150 -300\" stroke=\"#8a6a3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-40 -110 q-20 -50 10 -100 M30 -110 q20 -60 -10 -120\" stroke=\"#ffffff\" stroke-width=\"10\" fill=\"none\" opacity=\".5\"/></g></svg>",
+   "chars": [
+    {
+     "id": "ammini",
+     "x": 250,
+     "s": 0.9,
+     "pose": "idle",
+     "face": "shock"
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 820,
+     "s": 0.92,
+     "pose": "gesture",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "പിന്നെ സ്വന്തം ചെമ്പിലെ പായസം അപ്പുറത്തേക്ക് നീക്കി. അമ്മിണിക്ക്. ഒരു വാക്കും പറയാതെ!",
+   "voiceover_en": "Then he pushed his own side's pot of payasam over. To Ammini. Without saying a single word!",
+   "delivery": "warm and gentle, slower; soft admiration on 'ഒരു വാക്കും പറയാതെ!'",
+   "sfx": [
+    {
+     "name": "scrape",
+     "at": 0.2,
+     "frac": true
+    }
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "hold",
+     "face": "sad",
+     "prop": "file"
+    }
+   ],
+   "voiceover": "ഇതെല്ലാം ദൂരെനിന്ന് പപ്പൻ കണ്ടു. ദേഷ്യം എവിടെയോ പോയി. <short pause> പപ്പൻ ഒരക്ഷരം മിണ്ടിയില്ല.",
+   "voiceover_en": "Pappan saw all of it from a distance. His anger vanished somewhere. Pappan didn't say a word.",
+   "delivery": "slow, quiet, thoughtful; the comedy drops away; soft pause before the last line"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "black",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"600\" y=\"760\" width=\"480\" height=\"972\" fill=\"#eadcbc\" stroke=\"#8a7650\" stroke-width=\"6\"/><rect x=\"696\" y=\"1006\" width=\"288\" height=\"706\" fill=\"#5a3a1c\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><rect x=\"720\" y=\"1030\" width=\"240\" height=\"682\" fill=\"#fff1c0\"/><path d=\"M720 1712 L960 1712 L1080 1920 L560 1920 Z\" fill=\"#fff1c0\" opacity=\".45\"/><path d=\"M720 1030 L800 1056 L800 1690 L720 1712 Z\" fill=\"#8a5530\" stroke=\"#2a1a0c\" stroke-width=\"7\"/><circle cx=\"788\" cy=\"1360\" r=\"10\" fill=\"#e6b422\" stroke=\"#2a1a0c\" stroke-width=\"4\"/><circle cx=\"690\" cy=\"1000\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"709\" cy=\"1014\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"728\" cy=\"1027\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"746\" cy=\"1039\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"765\" cy=\"1049\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"784\" cy=\"1058\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"802\" cy=\"1065\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"821\" cy=\"1069\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"840\" cy=\"1070\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"859\" cy=\"1069\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"878\" cy=\"1065\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"896\" cy=\"1058\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"915\" cy=\"1049\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"934\" cy=\"1039\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"952\" cy=\"1027\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"971\" cy=\"1014\" r=\"15\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"990\" cy=\"1000\" r=\"15\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 330,
+     "s": 0.9,
+     "pose": "scared",
+     "face": "shock",
+     "prop": "file",
+     "look_at": "right"
+    }
+   ],
+   "voiceover": "അപ്പോഴതാ… <long pause> ഗ്രീൻ റൂമിന്റെ വാതിൽ… പതുക്കെ… തുറന്നു…",
+   "voiceover_en": "And just then… the green room door… slowly… opened…",
+   "delivery": "near-whisper, very slow, long pauses; dread and wonder on 'പതുക്കെ… തുറന്നു…'",
+   "sfx": [
+    "door",
+    {
+     "name": "heartbeat",
+     "at": 0.5,
+     "frac": true
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "ഗ്രീൻ റൂമിന്റെ **വാതിൽ തുറന്നു!**",
+  "scene": 11,
+  "at": 0.85
+ },
+ "caption": "കറന്റ് പോയി, പായസം തീർന്നു… രക്ഷിച്ചത് ഗൾഫ് ഷിബു! 😮 പപ്പന്റെ ദേഷ്യം എവിടെപ്പോയി?\nഗ്രീൻ റൂമിൽ നിന്ന് ആരാണ് പുറത്തുവരുന്നത്? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 9 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ഗൾഫ് ഷിബുവിനെ കണ്ടപ്പോൾ പപ്പന്റെ മനസ്സ് മാറിയോ? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamcomedy",
+  "#randushibu",
+  "#keralawedding",
+  "#keralastories",
+  "#malayalamreels",
+  "#comedystory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original light comedy, labelled as fiction on screen and in the caption. No real people, companies, brands or places; the hall and families are fictional. The episode is a harmless wedding-day mishap (a power cut, a broken generator, a pot of payasam running out) solved by a kind act; no crime, violence, weapons, alcohol or anything dangerous to copy (the generator fix is just 'tightened a screw, one pull', no electrical steps). Nobody is mocked: the humour is Pappan's temper and Ammini's bossiness."
+ },
+ "pace": {
+  "trim": true,
+  "max_pause": 0.45,
+  "last_max_pause": 0.8,
+  "tempo": 1.1,
+  "gap": 0.15
+ }
+}
