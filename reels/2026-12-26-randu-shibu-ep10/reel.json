@@ -1,0 +1,338 @@
+{
+ "series": "randu-shibu",
+ "episode": 10,
+ "title": "രണ്ട് ഷിബു | ഭാഗം 10: മുന്നൂറ്റി ഒന്നാം കല്യാണം",
+ "title_en": "The 301st Wedding",
+ "summary_en": "Pappan comes back into the hall carrying two wedding garlands and asks Revathi to tell him everything. She explains that a year ago he rejected Gulf Shibu over the phone because of a horoscope, without ever meeting him, so she booked the same hall on the same day in his name: her father would have to be there all day and see the real Shibu. Hall manager Kuttan heard 'Shibu wedding, Pappan's office' twice and thought it was one booking, which is why the register had only one line. Revathi apologises to everyone and pays Kuttan the second hall fee from her own savings. Pappan admits he should have looked at the heart, not the horoscope: Software Shibu and Anju marry at 11:00, and at 11:45 on the same stage Pappan gives Revathi's hand to Gulf Shibu himself. The story ends with Pappan saying his 301st wedding is his best, and a teaser for tomorrow's new story: a cradle that rocks by itself at 2 AM in an old tharavadu.",
+ "publish_at": "2026-12-26T16:00:00+05:30",
+ "voice_style": "a warm Malayalam storyteller for a happy ending: soft recap, a bright lift when Pappan returns, honest emotional confessions, light comedy for Kuttan, festive joy for the weddings, then a sudden eerie whisper for the next-story teaser",
+ "scenes": [
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "revathi",
+     "x": 540,
+     "s": 1.0,
+     "pose": "idle",
+     "face": "sad"
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… പപ്പൻ ഇറങ്ങിപ്പോയി! <short pause> ഇനി തിരിച്ചുവരുമോ?",
+   "voiceover_en": "Last time… Pappan walked out! Will he come back?",
+   "delivery": "soft, worried recap; hopeful, hanging question on 'തിരിച്ചുവരുമോ?'"
+  },
+  {
+   "loc": "hall_front",
+   "shot": "medium",
+   "camera": "push-in",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"585\" cy=\"1480\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"588\" cy=\"1515\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"590\" cy=\"1546\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"593\" cy=\"1574\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"596\" cy=\"1599\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"599\" cy=\"1620\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"601\" cy=\"1639\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"604\" cy=\"1654\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"607\" cy=\"1665\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"610\" cy=\"1673\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"612\" cy=\"1678\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"615\" cy=\"1680\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"618\" cy=\"1678\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"620\" cy=\"1673\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"623\" cy=\"1665\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"626\" cy=\"1654\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"629\" cy=\"1639\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"631\" cy=\"1620\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"634\" cy=\"1599\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"637\" cy=\"1574\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"640\" cy=\"1546\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"642\" cy=\"1515\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"645\" cy=\"1480\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"611\" cy=\"1488\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"614\" cy=\"1528\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"617\" cy=\"1564\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"620\" cy=\"1596\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"623\" cy=\"1625\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"626\" cy=\"1650\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"628\" cy=\"1670\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"631\" cy=\"1688\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"634\" cy=\"1701\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"637\" cy=\"1710\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"640\" cy=\"1716\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"643\" cy=\"1718\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"646\" cy=\"1716\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"649\" cy=\"1710\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"652\" cy=\"1701\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"655\" cy=\"1688\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"658\" cy=\"1670\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"660\" cy=\"1650\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"663\" cy=\"1625\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"666\" cy=\"1596\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"669\" cy=\"1564\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"672\" cy=\"1528\" r=\"12\" fill=\"#fff6d6\" stroke=\"#7a3a08\" stroke-width=\"3\"/><circle cx=\"675\" cy=\"1488\" r=\"12\" fill=\"#f28c28\" stroke=\"#7a3a08\" stroke-width=\"3\"/></svg>",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 0.95,
+     "pose": "hold",
+     "face": "serious"
+    }
+   ],
+   "voiceover": "വാതിൽക്കൽ… പപ്പൻ! <short pause> കയ്യിൽ… രണ്ട് കല്യാണമാല!",
+   "voiceover_en": "At the door… Pappan! In his hand… two wedding garlands!",
+   "delivery": "building suspense, then a bright, warm lift on 'രണ്ട് കല്യാണമാല!'",
+   "sfx": [
+    "steps"
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "slow-push",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "serious",
+     "talk": true
+    }
+   ],
+   "voiceover": "എല്ലാം പറ മോളേ. <short pause> ഒന്നും ഒളിക്കണ്ട.",
+   "voiceover_en": "'Tell me everything, molé. Hide nothing.'",
+   "delivery": "Pappan's voice: quiet, firm, fatherly; gentle on 'മോളേ'"
+  },
+  {
+   "loc": "pappan_office",
+   "shot": "medium",
+   "camera": "pan-right",
+   "transition": "flash",
+   "mood": "dusk",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 420,
+     "s": 0.92,
+     "pose": "phone",
+     "face": "serious",
+     "prop": "phone",
+     "talk": true
+    },
+    {
+     "id": "revathi",
+     "x": 680,
+     "s": 0.88,
+     "pose": "idle",
+     "face": "sad",
+     "flip": true
+    }
+   ],
+   "focus_xy": [
+    550,
+    1300
+   ],
+   "voiceover": "ഒരു കൊല്ലം മുമ്പ്… ജാതകം ചേരില്ലെന്ന് പറഞ്ഞ് അച്ഛൻ ഷിബുവിനെ ഫോണിൽ തള്ളി. ഒന്ന് കാണാതെ!",
+   "voiceover_en": "'A year ago… you rejected Shibu over the phone, saying the horoscopes didn't match. Without even seeing him!'",
+   "delivery": "Revathi's voice: memory tone, soft and hurt; stress 'ഒന്ന് കാണാതെ'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "revathi",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "serious",
+     "talk": true
+    }
+   ],
+   "voiceover": "അതാ അതേ ദിവസം, അതേ ഹാൾ ഞാൻ ബുക്ക് ചെയ്തത്. അച്ഛൻ ഇവിടെ നിന്ന്… ഷിബുവിനെ നേരിട്ട് കാണാൻ!",
+   "voiceover_en": "'That's why I booked the same hall on the same day. So you would be here… and see Shibu with your own eyes!'",
+   "delivery": "Revathi's voice: honest, a little faster, clever plan revealed; firm on 'നേരിട്ട് കാണാൻ!'"
+  },
+  {
+   "loc": "hall_office",
+   "shot": "medium",
+   "camera": "slow-push",
+   "chars": [
+    {
+     "id": "kuttan",
+     "x": 540,
+     "s": 0.95,
+     "pose": "read",
+     "face": "shock",
+     "prop": "file"
+    }
+   ],
+   "voiceover": "രജിസ്റ്ററിലെ ഒറ്റ വരിയോ? ഷിബു കല്യാണം, പപ്പന്റെ ഓഫീസ്… രണ്ടുതവണ കേട്ട കുട്ടൻ കരുതി… ഒരേ ബുക്കിംഗ്!",
+   "voiceover_en": "And the single line in the register? 'Shibu wedding, Pappan's office'… Kuttan heard it twice and thought… same booking!",
+   "delivery": "light comic explanation, playful; sheepish drop on 'ഒരേ ബുക്കിംഗ്!'",
+   "sfx": [
+    "paper"
+   ]
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "pan-left",
+   "focus_xy": [
+    540,
+    1300
+   ],
+   "chars": [
+    {
+     "id": "kuttan",
+     "x": 370,
+     "s": 0.9,
+     "pose": "idle",
+     "face": "happy"
+    },
+    {
+     "id": "revathi",
+     "x": 700,
+     "s": 0.9,
+     "pose": "hold",
+     "face": "sad",
+     "prop": "letter",
+     "flip": true
+    }
+   ],
+   "voiceover": "രേവതി എല്ലാവരോടും മാപ്പ് പറഞ്ഞു. ഹാൾ വാടക സ്വന്തം സമ്പാദ്യത്തിൽ നിന്ന് കൊടുത്തു.",
+   "voiceover_en": "Revathi said sorry to everyone. She paid the hall fee from her own savings.",
+   "delivery": "warm and sincere, slower; gentle respect on 'സ്വന്തം സമ്പാദ്യത്തിൽ'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "medium",
+   "camera": "slow-push",
+   "focus_xy": [
+    540,
+    1300
+   ],
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 420,
+     "s": 0.92,
+     "pose": "gesture",
+     "face": "happy",
+     "talk": true
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 680,
+     "s": 0.93,
+     "pose": "idle",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "നോക്കേണ്ടത് ജാതകമല്ല… മനസ്സാ. ഇന്ന് ഞാനത് പഠിച്ചു.",
+   "voiceover_en": "'It's not the horoscope you should look at… it's the heart. Today I learned that.'",
+   "delivery": "Pappan's voice: humble, moved; slow pause before 'മനസ്സാ'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "pull-out",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "shibu_soft",
+     "x": 330,
+     "s": 0.9,
+     "pose": "idle",
+     "face": "happy"
+    },
+    {
+     "id": "anju",
+     "x": 560,
+     "s": 0.88,
+     "pose": "idle",
+     "face": "happy"
+    },
+    {
+     "id": "ammini",
+     "x": 820,
+     "s": 0.88,
+     "pose": "wave",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "പതിനൊന്ന് മണിക്ക് സോഫ്റ്റ്‌വെയർ ഷിബുവും അഞ്ജുവും. അമ്മിണിക്ക് സന്തോഷം!",
+   "voiceover_en": "At eleven o'clock: Software Shibu and Anju. Ammini is overjoyed!",
+   "delivery": "festive and bright, quicker; cheerful bounce on 'സന്തോഷം!'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "wide",
+   "camera": "slow-push",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 400,
+     "s": 0.9,
+     "pose": "gesture",
+     "face": "happy"
+    },
+    {
+     "id": "revathi",
+     "x": 640,
+     "s": 0.9,
+     "pose": "idle",
+     "face": "happy"
+    },
+    {
+     "id": "shibu_gulf",
+     "x": 860,
+     "s": 0.92,
+     "pose": "idle",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "പതിനൊന്നേമുക്കാലിന്, അതേ സ്റ്റേജിൽ… പപ്പൻ തന്നെ മകളെ ഷിബുവിന് കൈപിടിച്ചുകൊടുത്തു.",
+   "voiceover_en": "At a quarter to twelve, on the same stage… Pappan himself gave his daughter's hand to Shibu.",
+   "delivery": "tender and emotional, slow; a catch in the voice on 'പപ്പൻ തന്നെ'"
+  },
+  {
+   "loc": "hall_inside",
+   "shot": "close",
+   "camera": "push-in",
+   "chars": [
+    {
+     "id": "pappan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "hips",
+     "face": "happy",
+     "talk": true
+    }
+   ],
+   "voiceover": "മുന്നൂറ് കല്യാണം നടത്തി… <short pause> പക്ഷേ മുന്നൂറ്റി ഒന്നാമത്തേതാ… ഏറ്റവും നല്ലത്!",
+   "voiceover_en": "'I've arranged three hundred weddings… but the three hundred and first… is the best!'",
+   "delivery": "Pappan's voice: proud, laughing, warm; big happy finish on 'ഏറ്റവും നല്ലത്!'"
+  },
+  {
+   "loc": "hall_office",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "black",
+   "mood": "dark",
+   "fx": [
+    "fog",
+    "norays"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"1920\" fill=\"#05060a\" opacity=\".86\"/><path d=\"M420 640 L500 1180 M660 640 L580 1180\" stroke=\"#6b5236\" stroke-width=\"7\"/><rect x=\"380\" y=\"600\" width=\"320\" height=\"40\" rx=\"8\" fill=\"#3b2a1a\" stroke=\"#120a04\" stroke-width=\"6\"/><path d=\"M400 1170 Q540 1330 680 1170 L660 1210 Q540 1360 420 1210 Z\" fill=\"#4a3220\" stroke=\"#120a04\" stroke-width=\"7\"/><path d=\"M410 1180 L670 1180\" stroke=\"#7a5a38\" stroke-width=\"10\"/><ellipse cx=\"540\" cy=\"1420\" rx=\"190\" ry=\"26\" fill=\"#000\" opacity=\".6\"/><circle cx=\"840\" cy=\"520\" r=\"46\" fill=\"#cfd8e8\" opacity=\".35\"/></svg>",
+   "voiceover": "നാളെ പുതിയ കഥ. ഒരു പഴയ തറവാട്… രാത്രി രണ്ടുമണി… <long pause> ആരും തൊടാതെ ഒരു തൊട്ടിൽ ആടുന്നു…",
+   "voiceover_en": "Tomorrow, a new story. An old tharavadu house… two o'clock at night… with no one touching it… a cradle rocks…",
+   "delivery": "tone drops to a slow eerie near-whisper; long pause, then a chilling 'ആടുന്നു…'",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.4,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.85,
+     "frac": true
+    }
+   ]
+  }
+ ],
+ "thumbnail": {
+  "text": "പപ്പൻ **തിരിച്ചുവന്നു!**",
+  "scene": 1,
+  "at": 0.6
+ },
+ "caption": "പപ്പൻ തിരിച്ചുവന്നു… കയ്യിൽ രണ്ട് കല്യാണമാല! 💐 രണ്ട് ഷിബു, രണ്ട് കല്യാണം, ഒരു സ്റ്റേജ്. കഥ അവസാനിച്ചു!\nരേവതിയുടെ പ്ലാൻ നിങ്ങൾക്ക് ഇഷ്ടപ്പെട്ടോ? കമന്റ് ചെയ്യൂ 👇\nപുതിയ കഥ ഭാഗം 1 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "രണ്ട് ഷിബുവിൽ നിങ്ങളുടെ ഫേവറിറ്റ് ആര്? സോഫ്റ്റ്‌വെയർ ഷിബുവോ ഗൾഫ് ഷിബുവോ? 😄",
+ "hashtags": [
+  "#malayalamstory",
+  "#malayalamcomedy",
+  "#randushibu",
+  "#keralawedding",
+  "#keralastories",
+  "#malayalamreels",
+  "#comedystory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original light family comedy, labelled as fiction on screen and in the caption. No real people, companies, brands, religions, castes or places. The secret booking is resolved responsibly: Revathi explains, apologises to everyone and pays the hall fee from her own savings; nobody is harmed or mocked. The horoscope is shown only as a father's old habit he grows past, not as a comment on any faith. The next-story teaser is a mild, non-graphic mood shot (an empty cradle) with no violence or gore."
+ },
+ "pace": {
+  "trim": true,
+  "max_pause": 0.45,
+  "last_max_pause": 0.8,
+  "tempo": 1.1,
+  "gap": 0.15
+ },
+ "explain_en": "1) Close-up of Revathi in the hall, sad (recap: Pappan walked out - will he come back?). 2) Hard cut, medium at the hall entrance: Pappan is back, two orange-and-white wedding garlands hanging from his hand. 3) Close-up of Pappan, calm and firm: 'Tell me everything, molé. Hide nothing.' 4) White flash into a memory at Pappan's office: a year ago Pappan on the phone rejecting Shibu over the horoscope while Revathi stands sadly beside him. 5) Close-up of Revathi explaining her plan: same hall, same day, so her father would be here and see Shibu with his own eyes. 6) Medium in the hall office: Kuttan, shocked, reading the register - he heard 'Shibu wedding, Pappan's office' twice and thought it was one booking. 7) Medium in the hall: Revathi, apologetic, hands Kuttan an envelope (the hall fee from her own savings); Kuttan smiles. 8) Medium: Pappan reaches out to a smiling Gulf Shibu: 'Look at the heart, not the horoscope. Today I learned that.' 9) Hard cut, wide in front of the stage: Software Shibu and Anju at 11:00, Ammini waving happily. 10) Wide: at 11:45 on the same stage Pappan gives Revathi's hand to Gulf Shibu. 11) Close-up of Pappan, hands on hips, beaming: 'Three hundred weddings… but the 301st is the best!' 12) Dip to black: teaser for the next story - a dark, foggy room with an empty wooden cradle hanging from ropes (heartbeat, boom). End card: 'അവസാനിച്ചു'."
+}
