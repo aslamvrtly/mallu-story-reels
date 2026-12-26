@@ -1,0 +1,231 @@
+{
+ "slug": "aadunna-thottil",
+ "status": "active",
+ "title": "ആടുന്ന തൊട്ടിൽ",
+ "title_en": "The Rocking Cradle",
+ "genre": "horror-lite mystery",
+ "episodes_total": 10,
+ "started": "2026-12-27",
+ "logline_en": "Meera, a practical young architect from Bangalore, comes home to her family's hundred-year-old tharavadu, which her uncle wants to sell fast. Every night at exactly 2:12, in the locked south room, an empty wooden cradle starts rocking by itself. Her grandmother says the cradle will never let the house be sold. Meera decides to find out who, or what, is rocking it.",
+ "look": "Old Kerala tharavadu at night: dark teak wood, tiled roofs, a central open courtyard (nadumuttam) with rain-dark stone, oil lamps, long shadows, mist over paddy fields, a lonely village railway crossing; moody blue night light with warm lamp glow.",
+ "solution_en": "SECRET (never reveal before episode 10). There is no ghost. Shaji, the smooth local land broker who brought the 'buyer' for the tharavadu, is rocking the cradle. Months ago, at the village tea shop, Uncle Prabhakaran laughed about a line in Grandfather's old diary: 'my treasure sleeps where the baby sleeps' (എന്റെ നിധി കുഞ്ഞുറങ്ങുന്നിടത്ത്). Shaji believed there was hidden gold under the south room (the old nursery). His plan: scare the family so nobody goes near the south room at night and so they sell the house cheap to his buyer, then search it freely. Every night he climbs onto the low granary (pathayappura) roof, slips into the attic (machu) above the south room, and pulls a thin transparent fishing line he tied to the cradle's top rope through a gap in the ceiling planks. He starts at 2:12 because the 2:10 goods train passes the railway crossing and its rumble covers his steps on the attic planks. Clues: the train horn just before every rocking; a fresh rub mark on the cradle hook; Shaji knowing the exact time '2:12' though nobody told him; a fishing rod in his car and his talk of night fishing at the canal; a strand of fishing line in the ceiling gap; rubber-chappal prints with a broken-strap mark in the attic dust; his limp from a slip on the granary roof. Red herrings: Uncle Prabhakaran (wants to sell, walks in the courtyard at night, but he is only on late calls to his son abroad) and caretaker Kunjikannan (wanders at night, but he is secretly keeping watch because he also suspects a person). Ending: Meera, Kunjikannan and SI Lakshmi set a trap; Shaji is caught in the attic, admits everything and is taken away by SI Lakshmi. Meera solves the diary line: 'where the baby sleeps' is the cradle itself; its thick wooden base has a hidden drawer with Grandfather's old coins and letters to Grandmother. Grandmother smiles: the cradle really did not let the house be sold. The family decides to keep and restore the tharavadu.",
+ "clues_en": [
+  "Ep1: a far train horn at 2:10, the cradle rocks at 2:12; when Meera stops it with her hand, it pulls against her (something is pulling it)",
+  "Ep2: a fresh, shiny rub mark on the old cradle hook and fine dust on the floor under a gap in the ceiling planks",
+  "Ep3: broker Shaji says '2:12' although nobody told him the time; a fishing rod lies in his car",
+  "Ep4: Uncle Prabhakaran is seen in the courtyard at night (red herring: phone calls to his son abroad)",
+  "Ep5: a thin transparent fishing line is caught in the gap between the ceiling planks",
+  "Ep6: chappal prints in the attic dust with a broken-strap mark, leading to the granary roof",
+  "Ep7: Grandfather's diary: 'my treasure sleeps where the baby sleeps'; Uncle once read it aloud at the tea shop",
+  "Ep8: on trap night the cradle does not rock; Shaji limps the next morning after 'slipping while fishing'",
+  "Ep9: a hooded figure in the south room tries to lift the floor under the cradle and runs, leaving a chappal with a broken strap",
+  "Ep10: the chappal fits Shaji; he admits it; the treasure is in the cradle's base"
+ ],
+ "cast": {
+  "meera": {
+   "name": "മീര",
+   "name_en": "Meera",
+   "role_en": "granddaughter, 27, architect from Bangalore, calm, logical and brave",
+   "look": {
+    "skin": 1,
+    "hair": "long",
+    "hair_color": "#140d09",
+    "shirt": "#1f8a8a",
+    "pants": "#2a2a33",
+    "bag": true
+   }
+  },
+  "muthassi": {
+   "name": "മുത്തശ്ശി",
+   "name_en": "Grandmother (Kalyani Amma)",
+   "role_en": "Meera's grandmother, 82, gentle, believes the cradle protects the house",
+   "look": {
+    "skin": 2,
+    "hair": "white",
+    "glasses": true,
+    "outfit": "saree",
+    "saree": "#f3efe4",
+    "blouse": "#e9e2cf",
+    "border": "#c9a227"
+   }
+  },
+  "prabhakaran": {
+   "name": "പ്രഭാകരൻ മാമൻ",
+   "name_en": "Uncle Prabhakaran",
+   "role_en": "Meera's uncle, 58, impatient, wants to sell the house quickly",
+   "look": {
+    "skin": 2,
+    "hair": "side",
+    "hair_color": "#5a5a5a",
+    "mustache": true,
+    "shirt": "#6a4c93",
+    "lower": "lungi",
+    "lungi": "#f2f2f2"
+   }
+  },
+  "kunjikannan": {
+   "name": "കുഞ്ഞിക്കണ്ണൻ",
+   "name_en": "Kunjikannan",
+   "role_en": "old caretaker of the tharavadu, 66, quiet, always with a lantern",
+   "look": {
+    "skin": 3,
+    "hair": "white",
+    "beard": true,
+    "shirt": "#8b6d4a",
+    "lower": "lungi",
+    "lungi": "#3e6b48",
+    "cap": "towel"
+   }
+  },
+  "shaji": {
+   "name": "ഷാജി",
+   "name_en": "Shaji",
+   "role_en": "local land broker, 42, smooth talker, brought the buyer",
+   "look": {
+    "skin": 1,
+    "hair": "short",
+    "hair_color": "#1a120c",
+    "mustache": true,
+    "glasses": true,
+    "shirt": "#d4a017",
+    "pants": "#1c1c22"
+   }
+  },
+  "lakshmi": {
+   "name": "എസ്ഐ ലക്ഷ്മി",
+   "name_en": "SI Lakshmi",
+   "role_en": "village sub-inspector, 35, sharp and fair",
+   "look": {
+    "skin": 1,
+    "hair": "bun",
+    "outfit": "police",
+    "cap": "police"
+   }
+  },
+  "nizhal": {
+   "name": "നിഴൽ",
+   "name_en": "The hooded figure",
+   "role_en": "unknown hooded person seen at night (only in later episodes)",
+   "look": {
+    "skin": 2,
+    "hair": "short",
+    "shirt": "#1b1b21",
+    "pants": "#111116",
+    "cap": "hood",
+    "hood_color": "#15151a"
+   }
+  }
+ },
+ "locations": {
+  "junction": {
+   "set": "bus_stop",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "note": "code-drawn: village junction with closed tea shop and bus shelter; the last bus stops here"
+  },
+  "padippura": {
+   "prompt": "the front yard of a hundred-year-old Kerala tharavadu house at night, a traditional wooden gatehouse with a tiled roof, a long laterite path, coconut palms, a big old house with sloping tiled roofs and a wooden verandah in the back, an oil lamp on the verandah, mist, empty open yard in the lower third",
+   "mood": "night",
+   "fx": [
+    "fog",
+    "fireflies"
+   ],
+   "ground_y": 1700
+  },
+  "nadumuttam": {
+   "prompt": "inside an old Kerala tharavadu at night, a square open central courtyard with dark wet stone floor open to the night sky, carved dark teak pillars and low wooden verandahs around it, tiled roof edges, a brass oil lamp glowing, long shadows, empty",
+   "mood": "night",
+   "fx": [
+    "dust"
+   ],
+   "ground_y": 1700
+  },
+  "south_room": {
+   "prompt": "an empty old bedroom inside a Kerala tharavadu at night, dark teak wooden plank ceiling with narrow gaps between the planks, old wooden walls, one small barred window with blue moonlight, a heavy wooden door, bare red oxide floor, completely empty room, no furniture",
+   "mood": "night",
+   "fx": [
+    "dust",
+    "norays"
+   ],
+   "ground_y": 1720
+  },
+  "attic": {
+   "prompt": "an old dusty wooden attic under a sloping tiled roof of a Kerala tharavadu at night, wooden rafters, a dusty wooden plank floor, cobwebs, thin moonlight through gaps in the roof tiles, a small opening at the far end to the outside roof, empty",
+   "mood": "dark",
+   "fx": [
+    "dust"
+   ],
+   "ground_y": 1700
+  },
+  "kitchen": {
+   "prompt": "an old Kerala tharavadu kitchen in the morning, a traditional firewood clay stove, brass and clay pots, a wooden shelf, smoke-darkened walls, sunlight through a wooden window, empty floor",
+   "mood": "day",
+   "fx": [
+    "dust"
+   ],
+   "ground_y": 1700
+  },
+  "railway_crossing": {
+   "prompt": "a lonely village railway level crossing at night in Kerala, closed red and white barrier gates, a small gatekeeper's hut with one bulb, railway tracks curving away into mist between paddy fields, a signal light, empty",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "ground_y": 1700
+  }
+ },
+ "episodes": [
+  {
+   "n": 1,
+   "outline_en": "Hook: every night at exactly 2:12 an empty cradle in an old tharavadu rocks by itself. Meera arrives by the last bus to help sell the house. Uncle Prabhakaran wants a quick sale; Grandmother says the cradle will never allow it; caretaker Kunjikannan warns her never to go to the south room at night. Meera keeps watch. 2:10: a far train horn. A creak of rope. She opens the south room with her torch: the cradle is rocking, the room is empty. She grabs it to stop it.",
+   "cliffhanger_en": "The cradle pulls against Meera's hand, as if someone on the other side is still rocking it."
+  },
+  {
+   "n": 2,
+   "outline_en": "Meera lets go; the cradle slowly stops. Nobody believes her video (it shows only darkness and a moving shape). In daylight she studies the cradle: an ordinary old wooden cradle on ropes from a ceiling hook. But the old hook has a fresh, shiny rub mark, and there is fine dust on the floor right under a gap in the ceiling planks. Grandmother tells the story: the cradle has been in the family for a hundred years; Grandfather made its base himself.",
+   "cliffhanger_en": "A car stops at the gate: the buyer's broker, Shaji, has come to see the house, today."
+  },
+  {
+   "n": 3,
+   "outline_en": "Shaji, smooth and smiling, walks through the house, very interested in the south room. He offers a price far below the value: 'who will pay more for a house where a cradle rocks every night at two-twelve?' Meera notices: nobody told him the time. As he leaves she sees a fishing rod in his car; he jokes that he goes night fishing at the canal.",
+   "cliffhanger_en": "That night Meera sees a shadow crossing the courtyard at 2 o'clock: it is Uncle Prabhakaran."
+  },
+  {
+   "n": 4,
+   "outline_en": "Meera follows Uncle; he goes to the back verandah and talks quietly on the phone. Next morning he snaps when asked and says he wants the sale done this week. Meera suspects him. Kunjikannan also walks at night with his lantern and avoids her questions. 2:12: the cradle rocks again while Uncle is right in front of Meera in the courtyard, so it cannot be him.",
+   "cliffhanger_en": "In her torch beam, something thin and shiny flashes above the cradle, then vanishes into the ceiling."
+  },
+  {
+   "n": 5,
+   "outline_en": "Morning: Meera climbs a ladder in the south room and finds a strand of thin, transparent fishing line caught in the gap between the ceiling planks. Someone has been pulling the cradle from above. Uncle admits his late calls are to his son abroad (time difference). Kunjikannan says the only way into the attic is from the granary roof outside.",
+   "cliffhanger_en": "Kunjikannan whispers: 'The attic has been locked for twenty years… but last week I heard footsteps up there.'"
+  },
+  {
+   "n": 6,
+   "outline_en": "Meera and Kunjikannan climb into the attic by day with a torch. Dust everywhere, but a clear trail of rubber-chappal prints, one with a strange broken-strap mark, leads from the granary roof opening to a gap above the cradle. Kunjikannan confesses he has been keeping watch at night because he never believed in ghosts either. They realise the 2:10 goods train covers the sound of steps.",
+   "cliffhanger_en": "Next to the gap, someone has cut a square in the attic floor… straight above the cradle."
+  },
+  {
+   "n": 7,
+   "outline_en": "Why the south room? Grandmother brings Grandfather's old diary. One line: 'my treasure sleeps where the baby sleeps.' Uncle remembers reading it aloud and laughing at the tea shop months ago, with many people around, Shaji too. Someone thinks there is gold under the south room. Meera plans a trap with Kunjikannan and calls SI Lakshmi, who agrees to wait quietly nearby.",
+   "cliffhanger_en": "2:12 on trap night… the train passes… and for the first time, the cradle does not move."
+  },
+  {
+   "n": 8,
+   "outline_en": "Nothing happens all night; the trap failed. Did someone warn him? Next morning Shaji arrives limping, says he slipped while fishing, and pushes harder for a signature today. Uncle almost signs. Meera stops him: 'one more night'. Grandmother quietly agrees with Meera.",
+   "cliffhanger_en": "That night, at 2:12, the sound comes not from the attic but from inside the south room: someone is in there."
+  },
+  {
+   "n": 9,
+   "outline_en": "Meera opens the door with her torch: a hooded figure kneels under the cradle, trying to pry up the floor tiles. The figure runs, Kunjikannan's lantern blocks the door, the figure escapes through the window. In the yard SI Lakshmi's jeep lights come on. On the floor: one rubber chappal with a broken strap.",
+   "cliffhanger_en": "SI Lakshmi says: 'We caught someone at the gate… and he says he only came to fish.'"
+  },
+  {
+   "n": 10,
+   "outline_en": "In the courtyard SI Lakshmi brings Shaji. The broken-strap chappal fits his foot; the line in his car matches the line from the ceiling. He admits everything: the tea-shop diary story, the fishing line through the ceiling, the 2:10 train, the plan to scare the family into selling cheap. SI Lakshmi takes him away. Then Meera solves the diary: 'where the baby sleeps' is the cradle itself. Its thick base has a hidden drawer: Grandfather's old coins and letters to Grandmother. Grandmother smiles: 'I told you, the cradle won't let the house be sold.' The family keeps the tharavadu. Tease the next story.",
+   "cliffhanger_en": "The End. Tease the next story."
+  }
+ ]
+}

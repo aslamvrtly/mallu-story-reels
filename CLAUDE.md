@@ -112,6 +112,8 @@ Each scene: `loc`, `camera`, `voiceover`, `voiceover_en`, `delivery`, optional `
 - `ground_y` (optional): where feet stand (default from the location, ~1680). Close-up: `ground_y` 1880 + character `s` 1.25.
 - `art` (optional): small story objects as `<svg viewBox="0 0 1080 1920" …>` (an umbrella on the floor, a ticket, a car's headlights).
   Flat, dark, simple; no `<text>`, `<image>`, scripts or links.
+  To make an object swing (a hanging cradle, a lamp), wrap it in `<g data-rock="cx,cy,amp,speed,phase,jerk">`: it rotates
+  ±`amp` degrees around the pivot `cx,cy` (e.g. the ceiling hook); optional `jerk` = fraction of the scene where it gets a sudden tug.
 
 **Characters** — only from the series `cast` (their look is fixed there so they look the same in every episode):
 `{"id": "babu", "x": 540, "s": 0.95, "pose": "point", "face": "scared", "talk": true, "flip": false, "prop": "ticket", "enter": "left", "exit": "right", "look_at": "right"}`

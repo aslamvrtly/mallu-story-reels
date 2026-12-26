@@ -409,6 +409,9 @@ window.renderAt=function(t){
     if(sc.insert){const q=easeOut(lt/0.7); sc.insert.setAttribute('transform',`translate(540 ${900+(1-q)*900}) rotate(${-4+ (1-q)*-10}) scale(${1.02+0.05*clamp(lt/sc.dur)})`); sc.insdim.setAttribute('opacity',0.55*q);
       const rows=[...sc.insert.querySelectorAll('.ring')], hl=sc.s.insert.circle||rows.map((_,k)=>k);
       rows.forEach((rg,k)=>{const idx=hl.indexOf(k); if(idx<0) return; const tk=sc.dur*(0.3+0.45*(hl.length>1?idx/(hl.length-1):0)); rg.setAttribute('stroke-dashoffset',1400*(1-clamp((lt-tk)/0.6)));});}
+    sc.el.querySelectorAll('.layer [data-rock]').forEach(g=>{const [cx,cy,amp,spd,ph,jerk]=(g.dataset.rock||'').split(',').map(Number);
+      let a=Math.sin(lt*(spd||2.2)+(ph||0))*(amp||6); if(jerk){const j=jerk*sc.dur; a+=lt>j?Math.sin((lt-j)*9)*Math.exp(-(lt-j)*1.6)*(amp||6)*1.4:0;}
+      g.setAttribute('transform',`rotate(${a.toFixed(2)} ${cx||540} ${cy||0})`);});
     const P=sc.parts;
     if(P.fog) P.fog.forEach((f,k)=>{f.style.left=(-500+((lt*(22+k*9)+k*300)%700))+'px';f.style.opacity=.55+0.2*Math.sin(lt*.6+k);});
     if(P.rain){let d1='',d2='';for(let k=0;k<150;k++){const big=k%3===0;const x0=rnd(k)*1300-110, y=((rnd(k,3)*2100+lt*(big?2600:2000))%2100)-100, x=x0-(y*0.12);
