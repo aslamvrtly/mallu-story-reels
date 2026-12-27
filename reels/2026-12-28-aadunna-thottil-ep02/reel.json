@@ -1,0 +1,305 @@
+{
+ "series": "aadunna-thottil",
+ "episode": 2,
+ "title": "ആടുന്ന തൊട്ടിൽ | ഭാഗം 2: കൊളുത്തിലെ പാട്",
+ "title_en": "The Mark on the Hook",
+ "summary_en": "Meera lets go of the cradle and it slowly stops; the room is still empty. In the morning she shows everyone her video, but it shows only darkness and a blurry swinging shadow, and Uncle Prabhakaran laughs that she was half asleep and says the house will be sold this week. In daylight Meera studies the cradle: an ordinary wooden cradle on two ropes from a ceiling hook, but the hundred-year-old iron hook has a fresh, shiny rub mark, and there is fine dust on the floor right below a gap in the ceiling planks. Grandmother tells her the cradle has been in the house for a hundred years and that Grandfather made its thick base himself. Then a white car stops at the gate: Shaji, the buyer's broker, has come to see the house, today.",
+ "publish_at": "2026-12-28T16:00:00+05:30",
+ "voice_style": "a gripping Malayalam storyteller: hushed and eerie for the night recap, plainer and warmer in daylight, curious and sharp when Meera investigates, nostalgic for Grandmother, then an ominous slow reveal for the broker",
+ "explain_en": "1) Recap: the dark south room, Meera with her torch, the empty cradle swinging. 2) Medium: Meera steps back scared; the cradle's swing dies down to nothing. 3) Morning in the courtyard: Meera shows her phone; a big phone screen shows only darkness and a blurry swinging shadow; Uncle watches, arms crossed. 4) Hard cut: close-up of Uncle laughing at her. 5) The south room in daylight: Meera studies the still cradle; camera tilts up to the hook and ropes. 6) Hard cut to a close-up of the old iron hook: a fresh shiny rub mark, ringed in red. 7) Camera tilts down from a dark gap in the ceiling planks, dust specks falling, to a small pile of fine dust on the floor (ringed); Meera kneels beside it. 8) Kitchen: Grandmother tells Meera the cradle is a hundred years old and Grandfather made its base himself. 9) Hard cut: close-up of Meera thinking 'can a ghost leave a mark on an iron hook?'. 10) Hard cut to the gatehouse: a white car with its headlights on pulls up; Meera turns to look. 11) Dip to black, then a close-up of broker Shaji (yellow shirt, glasses, mustache) waving with a sly smile. End card: 'To be continued… Part 3 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "push-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g data-rock=\"620,150,6,2.0\"><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g></g></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 230,
+     "s": 0.9,
+     "pose": "scared",
+     "face": "shock",
+     "prop": "torch",
+     "aim_at": [
+      620,
+      1320
+     ]
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… ആരും തൊടാതെ ആടിയ തൊട്ടിൽ മീരയുടെ കയ്യിൽ നിന്ന് വലിഞ്ഞു! <short pause> ആരാണത്?",
+   "voiceover_en": "Last time… the cradle that rocked with no one touching it pulled out of Meera's hand! Who is it?",
+   "delivery": "quick, low recap, tension rising; a sharp lift on 'വലിഞ്ഞു!', then a hushed, open 'ആരാണത്?'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "medium",
+   "camera": "pull-out",
+   "focus_xy": [
+    520,
+    1200
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g data-rock=\"620,150,2,1.0\"><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g></g></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 300,
+     "s": 0.95,
+     "pose": "scared",
+     "face": "scared",
+     "look_at": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "scrape",
+     "at": 0.3,
+     "frac": true
+    }
+   ],
+   "voiceover": "പേടിച്ച് മീര കൈ വിട്ടു. <breath> തൊട്ടിൽ പതുക്കെ… പതുക്കെ… നിന്നു. പിന്നെ ഒരനക്കവുമില്ല.",
+   "voiceover_en": "Frightened, Meera let go. The cradle slowly… slowly… stopped. Then not a single movement.",
+   "delivery": "breathless, slowing down with the cradle; stretch 'പതുക്കെ… പതുക്കെ…', dead quiet on 'ഒരനക്കവുമില്ല'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "day",
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><defs><filter id=\"bl\"><feGaussianBlur stdDeviation=\"14\"/></filter></defs><rect x=\"370\" y=\"430\" width=\"340\" height=\"620\" rx=\"40\" fill=\"#15151b\" stroke=\"#050507\" stroke-width=\"10\"/><rect x=\"392\" y=\"480\" width=\"296\" height=\"520\" rx=\"10\" fill=\"#07080c\"/><g data-rock=\"540,500,9,2.2\"><path d=\"M540 500 L500 760 M540 500 L580 760\" stroke=\"#3a3a44\" stroke-width=\"5\" filter=\"url(#bl)\"/><ellipse cx=\"540\" cy=\"790\" rx=\"70\" ry=\"34\" fill=\"#4a4652\" filter=\"url(#bl)\"/></g><circle cx=\"540\" cy=\"1024\" r=\"11\" fill=\"#2a2a33\"/><circle cx=\"660\" cy=\"510\" r=\"8\" fill=\"#d33\"/></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 230,
+     "s": 0.9,
+     "pose": "point",
+     "face": "serious",
+     "prop": "phone"
+    },
+    {
+     "id": "prabhakaran",
+     "x": 850,
+     "s": 0.9,
+     "pose": "cross",
+     "face": "neutral",
+     "flip": true
+    }
+   ],
+   "voiceover": "രാവിലെ മീര വീഡിയോ കാണിച്ചു. പക്ഷേ അതിൽ കട്ട ഇരുട്ട്. ആടുന്ന ഒരു നിഴൽ മാത്രം.",
+   "voiceover_en": "In the morning Meera showed her video. But it was pitch dark. Only a swinging shadow.",
+   "delivery": "daylight, plainer storyteller tone; disappointed drop on 'കട്ട ഇരുട്ട്', slight mystery on 'മങ്ങിയ നിഴൽ'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "prabhakaran",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "happy",
+     "talk": true
+    }
+   ],
+   "voiceover": "മാമൻ പൊട്ടിച്ചിരിച്ചു. ഉറക്കപ്പിച്ചാ മോളേ! ഈ ആഴ്ച തന്നെ വീട് വിൽക്കും.",
+   "voiceover_en": "Uncle burst out laughing. 'You were half asleep, child! The house gets sold this very week.'",
+   "delivery": "Uncle's voice: loud mocking laugh, dismissive and quick; firm, impatient on 'ഈ ആഴ്ച തന്നെ'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "tilt-up",
+   "mood": "day",
+   "transition": "fade",
+   "fx": [
+    "dust"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 280,
+     "s": 0.92,
+     "pose": "think",
+     "face": "serious",
+     "look_at": "right"
+    }
+   ],
+   "voiceover": "പകൽ മീര തൊട്ടിൽ സൂക്ഷിച്ചു നോക്കി. ഒരു സാധാരണ മരത്തൊട്ടിൽ. മച്ചിലെ കൊളുത്തിൽ രണ്ട് കയറുകൾ.",
+   "voiceover_en": "In daylight Meera looked closely at the cradle. An ordinary wooden cradle. Two ropes from a hook in the ceiling.",
+   "delivery": "calm, curious, investigative; measured pace, light stress on 'സാധാരണ'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "push-in",
+   "transition": "cut",
+   "mood": "day",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"sh\"><stop offset=\"0\" stop-color=\"#fff8dc\"/><stop offset=\".4\" stop-color=\"#e8e2c8\" stop-opacity=\".6\"/><stop offset=\"1\" stop-color=\"#e8e2c8\" stop-opacity=\"0\"/></radialGradient></defs><rect width=\"1080\" height=\"1920\" fill=\"#0a0806\" opacity=\".78\"/><rect x=\"0\" y=\"470\" width=\"1080\" height=\"150\" fill=\"#3a2414\" stroke=\"#1a0f07\" stroke-width=\"8\"/><path d=\"M0 520 H1080 M0 575 H1080\" stroke=\"#2a190d\" stroke-width=\"4\"/><rect x=\"470\" y=\"600\" width=\"140\" height=\"40\" rx=\"6\" fill=\"#2b2b2e\" stroke=\"#0e0e10\" stroke-width=\"7\"/><path d=\"M540 640 V900 a90 90 0 1 1 -150 66\" fill=\"none\" stroke=\"#3b3b40\" stroke-width=\"40\" stroke-linecap=\"round\"/><path d=\"M540 640 V900 a90 90 0 1 1 -150 66\" fill=\"none\" stroke=\"#111114\" stroke-width=\"40\" stroke-linecap=\"round\" opacity=\".35\"/><path d=\"M470 1050 q50 20 110 -10 M480 1000 L430 1500 M560 1010 L640 1500\" stroke=\"#9a8360\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"606\" cy=\"1030\" r=\"70\" fill=\"url(#sh)\"/><path d=\"M572 1006 q30 18 66 8 M576 1032 q28 14 58 4\" stroke=\"#fffbe6\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"602\" cy=\"1024\" r=\"110\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"10\"/></svg>",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.45,
+     "frac": true
+    }
+   ],
+   "voiceover": "പക്ഷേ… നൂറ് കൊല്ലം പഴക്കമുള്ള ആ ഇരുമ്പ് കൊളുത്തിൽ ഒരു പുതിയ ഉരഞ്ഞ പാട്. വെട്ടിത്തിളങ്ങുന്നു!",
+   "voiceover_en": "But… on that hundred-year-old iron hook, a fresh rub mark. Shining bright!",
+   "delivery": "slow suspicious build, near-whisper; sharp lift and stress on 'പുതിയ', wonder on 'വെട്ടിത്തിളങ്ങുന്നു!'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "tilt-down",
+   "mood": "day",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"560\" y=\"236\" width=\"180\" height=\"16\" fill=\"#050302\"/><g fill=\"#efe6d0\" opacity=\".95\"><circle cx=\"612\" cy=\"330\" r=\"8\"/><circle cx=\"650\" cy=\"470\" r=\"6\"/><circle cx=\"630\" cy=\"640\" r=\"8\"/><circle cx=\"668\" cy=\"820\" r=\"6\"/><circle cx=\"640\" cy=\"1010\" r=\"8\"/><circle cx=\"660\" cy=\"1200\" r=\"6\"/><circle cx=\"626\" cy=\"1400\" r=\"8\"/><circle cx=\"652\" cy=\"1560\" r=\"6\"/></g><ellipse cx=\"650\" cy=\"1708\" rx=\"110\" ry=\"22\" fill=\"#c9bea6\" opacity=\".85\"/><ellipse cx=\"650\" cy=\"1704\" rx=\"60\" ry=\"10\" fill=\"#e6dcc4\" opacity=\".9\"/><ellipse cx=\"650\" cy=\"1708\" rx=\"150\" ry=\"44\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"7\"/></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 380,
+     "s": 0.92,
+     "pose": "kneel",
+     "face": "shock",
+     "look_at": "right"
+    }
+   ],
+   "voiceover": "നിലത്ത്, മച്ചിലെ ഒരു വിടവിന് നേരെ താഴെ… നേർത്ത പൊടി. <short pause> മുകളിൽ നിന്ന് വീണതുപോലെ.",
+   "voiceover_en": "On the floor, right below a gap in the ceiling planks… fine dust. As if it fell from above.",
+   "delivery": "quiet and tense, slowing on 'വിടവിന്'; pause, then eerie, low 'മുകളിൽ നിന്ന് വീണതുപോലെ'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "medium",
+   "camera": "slow-push",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "muthassi",
+     "x": 420,
+     "s": 0.92,
+     "pose": "gesture",
+     "face": "sad",
+     "talk": true
+    },
+    {
+     "id": "meera",
+     "x": 650,
+     "s": 0.9,
+     "pose": "idle",
+     "face": "serious",
+     "flip": true
+    }
+   ],
+   "voiceover": "മുത്തശ്ശി പറഞ്ഞു: നൂറ് കൊല്ലം പഴക്കമുള്ള തൊട്ടിലാ. അതിന്റെ അടിഭാഗം മുത്തച്ഛൻ സ്വന്തം കൈ കൊണ്ട് ഉണ്ടാക്കിയതാ.",
+   "voiceover_en": "Grandmother said: 'That cradle is a hundred years old. Your grandfather made its base with his own hands.'",
+   "delivery": "Grandmother's voice: warm, slow, nostalgic, a little proud on 'സ്വന്തം കൈ കൊണ്ട്'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "close",
+   "camera": "push-in",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 1.0,
+     "pose": "think",
+     "face": "serious",
+     "talk": true
+    }
+   ],
+   "voiceover": "മീര ആലോചിച്ചു. <short pause> ഒരു പ്രേതത്തിന് ഇരുമ്പ് കൊളുത്തിൽ പാടുണ്ടാക്കാൻ പറ്റുമോ?",
+   "voiceover_en": "Meera thought. Can a ghost leave a mark on an iron hook?",
+   "delivery": "Meera's inner voice: quiet, sharp, logical; a knowing stress on 'പാടുണ്ടാക്കാൻ'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "day",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"hl\"><stop offset=\"0\" stop-color=\"#fff6d0\"/><stop offset=\".3\" stop-color=\"#ffe9a0\" stop-opacity=\".5\"/><stop offset=\"1\" stop-color=\"#ffe9a0\" stop-opacity=\"0\"/></radialGradient></defs><g stroke=\"#0c0c10\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M150 1640 v-110 q0 -30 30 -36 l90 -16 l80 -96 q14 -16 36 -16 h250 q22 0 36 16 l80 96 l60 10 q30 6 30 36 v116 z\" fill=\"#e9e9ec\"/><path d=\"M372 1390 h110 v86 h-176 z M502 1390 h120 l64 86 h-184 z\" fill=\"#2c3a48\"/><circle cx=\"290\" cy=\"1646\" r=\"56\" fill=\"#1a1a1f\"/><circle cx=\"290\" cy=\"1646\" r=\"22\" fill=\"#8a8a92\"/><circle cx=\"740\" cy=\"1646\" r=\"56\" fill=\"#1a1a1f\"/><circle cx=\"740\" cy=\"1646\" r=\"22\" fill=\"#8a8a92\"/></g><circle cx=\"168\" cy=\"1540\" r=\"120\" fill=\"url(#hl)\"/><rect x=\"152\" y=\"1524\" width=\"34\" height=\"22\" rx=\"6\" fill=\"#fffbe6\"/></svg>",
+   "fx": [
+    "norays"
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 900,
+     "s": 0.85,
+     "pose": "idle",
+     "face": "serious",
+     "look_at": "left",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "brake",
+     "at": 0.3,
+     "frac": true
+    },
+    {
+     "name": "door",
+     "at": 0.75,
+     "frac": true
+    }
+   ],
+   "voiceover": "അപ്പോഴാണ് പടിപ്പുരയ്ക്ക് മുന്നിൽ ഒരു വെളുത്ത കാർ വന്നു നിന്നത്.",
+   "voiceover_en": "Just then, a white car pulled up in front of the gatehouse.",
+   "delivery": "sudden shift, brisk; the car arriving like an interruption; light stress on 'വന്നു നിന്നത്'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "black",
+   "chars": [
+    {
+     "id": "shaji",
+     "x": 540,
+     "s": 1.0,
+     "pose": "wave",
+     "face": "sly"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "boom",
+     "at": 0.7,
+     "frac": true
+    }
+   ],
+   "voiceover": "വീട് വാങ്ങുന്നയാളുടെ ബ്രോക്കർ… ഷാജി! <long pause> വീട് കാണാൻ… ഇന്ന് തന്നെ!",
+   "voiceover_en": "The buyer's broker… Shaji! Here to see the house… today itself!",
+   "delivery": "slow, ominous reveal; weight on 'ഷാജി!', long pause, then a punchy, chilling 'ഇന്ന് തന്നെ!'"
+  }
+ ],
+ "thumbnail": {
+  "text": "കൊളുത്തിൽ **പുതിയ പാട്!**",
+  "scene": 5,
+  "at": 0.7
+ },
+ "caption": "നൂറ് കൊല്ലം പഴക്കമുള്ള കൊളുത്തിൽ ഒരു പുതിയ ഉരഞ്ഞ പാട്… മച്ചിൽ നിന്ന് പൊടിയും! 😨\nപ്രേതമോ, അതോ ആരെങ്കിലുമോ? നിങ്ങളുടെ ഊഹം കമന്റ് ചെയ്യൂ 👇\nഭാഗം 3 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ബ്രോക്കർ ഷാജി ഇന്ന് തന്നെ എന്തിനാ വന്നത്? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#aadunnathottil",
+  "#keralastories",
+  "#tharavadu",
+  "#mysterystory",
+  "#malayalamreels",
+  "#horrorstory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original horror-lite mystery, labelled as fiction on screen and in the caption. No real people, cases, companies, brands, religions or castes; the family, house and broker are fictional and no real place is accused of anything. No gore, blood, weapons, violence, suicide or self-harm; the fear is only suggested (a cradle that stops, a mark, some dust). The clues point to a human answer; no ritual or religious practice is shown or mocked. The broker is not accused of anything in this episode. No community, region, gender or disability is mocked."
+ }
+}
