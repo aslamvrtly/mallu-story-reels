@@ -1,0 +1,347 @@
+{
+ "series": "aadunna-thottil",
+ "episode": 3,
+ "title": "ആടുന്ന തൊട്ടിൽ | ഭാഗം 3: രണ്ട് പന്ത്രണ്ട്",
+ "title_en": "Two-Twelve",
+ "summary_en": "Broker Shaji arrives smiling and walks through the whole house while Uncle Prabhakaran happily shows him around. He spends the longest time in the south room, staring at the cradle and the ceiling, and Meera wonders why a buyer cares so much about one room. Then he offers less than half of what the house is worth: 'who will pay more for a house where a cradle rocks every night at two-twelve?' Meera is stunned, because nobody ever told him the exact time. As he leaves she spots a long fishing rod on his back seat, and he jokes that he goes night fishing at the canal. That night Meera keeps watch, and at two o'clock a shadow creeps across the courtyard: it is Uncle Prabhakaran.",
+ "publish_at": "2026-12-29T16:00:00+05:30",
+ "voice_style": "a gripping Malayalam storyteller: light and ironic while the smiling broker tours the house, suspicious and sharp for Meera, oily and smooth for Shaji, a hard hit on 'two-twelve', then hushed night dread and a punchy final reveal",
+ "explain_en": "1) Recap at the gatehouse in daylight: the white car, Shaji waving with a sly smile. 2) Courtyard: Shaji walks in smiling while Uncle cheerfully shows him around. 3) South room by day: Shaji stares up at the still cradle; camera tilts up to the hook and ceiling. 4) Hard cut: close-up of Meera, arms crossed, suspicious. 5) Courtyard: Shaji names his price; Uncle jumps back in shock. 6) Hard cut: close-up of Shaji shrugging slyly: 'a cradle that rocks every night at two-twelve…'. 7) White flash: extreme close-up of Meera's shocked eyes, heartbeat: nobody told him the time. 8) Gatehouse: Meera points at the white car; a long fishing rod in the back window, ringed in red. 9) Hard cut: close-up of Shaji laughing: night fishing at the canal. 10) Night in the courtyard: Meera waits with her torch; two o'clock. 11) Hard cut: a dark figure with a hidden face creeps across the courtyard. 12) Dip to black: Meera's torch beam lands on the figure's face: Uncle Prabhakaran, shocked. End card: 'To be continued… Part 4 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "padippura",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "day",
+   "fx": [
+    "norays"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#0c0c10\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M150 1640 v-110 q0 -30 30 -36 l90 -16 l80 -96 q14 -16 36 -16 h250 q22 0 36 16 l80 96 l60 10 q30 6 30 36 v116 z\" fill=\"#e9e9ec\"/><path d=\"M372 1390 h110 v86 h-176 z M502 1390 h120 l64 86 h-184 z\" fill=\"#2c3a48\"/><circle cx=\"290\" cy=\"1646\" r=\"56\" fill=\"#1a1a1f\"/><circle cx=\"290\" cy=\"1646\" r=\"22\" fill=\"#8a8a92\"/><circle cx=\"740\" cy=\"1646\" r=\"56\" fill=\"#1a1a1f\"/><circle cx=\"740\" cy=\"1646\" r=\"22\" fill=\"#8a8a92\"/></g></svg>",
+   "chars": [
+    {
+     "id": "shaji",
+     "x": 880,
+     "s": 0.9,
+     "pose": "wave",
+     "face": "sly",
+     "flip": true
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… ബ്രോക്കർ ഷാജി വീട് കാണാൻ വന്നു. <short pause> ഇത്ര ധൃതി എന്തിന്?",
+   "voiceover_en": "Last time… the broker Shaji came to see the house. Why such a hurry?",
+   "delivery": "quick low recap; slight suspicion on 'ഷാജി', a hushed, open question on 'ഇത്ര ധൃതി എന്തിന്?'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "pan-right",
+   "mood": "day",
+   "chars": [
+    {
+     "id": "shaji",
+     "x": 430,
+     "s": 0.9,
+     "pose": "walk",
+     "face": "happy",
+     "enter": "left"
+    },
+    {
+     "id": "prabhakaran",
+     "x": 760,
+     "s": 0.9,
+     "pose": "gesture",
+     "face": "happy",
+     "flip": true
+    }
+   ],
+   "voiceover": "ചിരിച്ചുകൊണ്ട് ഷാജി വീട് മുഴുവൻ നടന്നു കണ്ടു. മാമൻ കൂടെ.",
+   "voiceover_en": "Smiling, Shaji walked through the whole house. Uncle beside him.",
+   "delivery": "light, easy storyteller tone, a touch of irony on 'ചിരിച്ചുകൊണ്ട്'; brisk and friendly"
+  },
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "tilt-up",
+   "mood": "day",
+   "fx": [
+    "dust"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g></svg>",
+   "chars": [
+    {
+     "id": "shaji",
+     "x": 260,
+     "s": 0.9,
+     "pose": "think",
+     "face": "sly",
+     "look_at": "right"
+    }
+   ],
+   "voiceover": "പക്ഷേ അയാൾ ഏറെ നേരം നിന്നത് തെക്കേ മുറിയിലാണ്. തൊട്ടിലിലേക്കും… മച്ചിലേക്കും… നോക്കി.",
+   "voiceover_en": "But the room where he stood the longest was the south room. Staring at the cradle… and at the ceiling…",
+   "delivery": "slower, suspicious; stress on 'തെക്കേ മുറിയിലാണ്', drag out 'തൊട്ടിലിലേക്കും… മച്ചിലേക്കും…'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 1.0,
+     "pose": "cross",
+     "face": "serious",
+     "talk": true,
+     "look_at": "left"
+    }
+   ],
+   "voiceover": "ഈ ഒരു മുറിയിൽ മാത്രം എന്താണിത്ര താല്പര്യം? മീര ശ്രദ്ധിച്ചു.",
+   "voiceover_en": "Why so much interest in just this one room? Meera noticed.",
+   "delivery": "Meera's inner voice: quiet, sharp, suspicious; stress on 'ഈ ഒരു മുറിയിൽ മാത്രം'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "day",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "shaji",
+     "x": 330,
+     "s": 0.92,
+     "pose": "gesture",
+     "face": "smirk"
+    },
+    {
+     "id": "prabhakaran",
+     "x": 760,
+     "s": 0.92,
+     "pose": "scared",
+     "face": "shock",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.55,
+     "frac": true
+    }
+   ],
+   "voiceover": "പിന്നെ ഷാജി വില പറഞ്ഞു. <short pause> വീടിന്റെ വിലയുടെ പകുതി പോലുമില്ല! മാമൻ ഞെട്ടി.",
+   "voiceover_en": "Then Shaji named his price. Not even half of what the house is worth! Uncle was shocked.",
+   "delivery": "build slowly, then a sharp lift on 'പകുതി പോലുമില്ല!'; quick, stunned 'മാമൻ ഞെട്ടി'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "shaji",
+     "x": 540,
+     "s": 1.0,
+     "pose": "shrug",
+     "face": "sly",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഷാജി ചിരിച്ചു: എല്ലാ രാത്രിയും രണ്ട് പന്ത്രണ്ടിന് തൊട്ടിലാടുന്ന വീടിന്… ആര് കൂടുതൽ തരും?",
+   "voiceover_en": "Shaji smiled: 'For a house where a cradle rocks every night at two-twelve… who will pay more?'",
+   "delivery": "Shaji's voice: smooth, oily, smiling; casual on 'രണ്ട് പന്ത്രണ്ടിന്', a sly shrug on 'ആര് കൂടുതൽ തരും?'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "extreme",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "flash",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 1.0,
+     "pose": "think",
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.1,
+     "frac": true
+    }
+   ],
+   "voiceover": "രണ്ട് പന്ത്രണ്ട്! <short pause> ആ കൃത്യ സമയം… ആരും അയാളോട് പറഞ്ഞിട്ടില്ലല്ലോ!",
+   "voiceover_en": "Two-twelve! That exact time… nobody ever told him!",
+   "delivery": "a hit on 'രണ്ട് പന്ത്രണ്ട്!', then tense near-whisper, slow; stress on 'ആരും'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "wide",
+   "camera": "static",
+   "mood": "day",
+   "fx": [
+    "norays"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#0c0c10\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M150 1640 v-110 q0 -30 30 -36 l90 -16 l80 -96 q14 -16 36 -16 h250 q22 0 36 16 l80 96 l60 10 q30 6 30 36 v116 z\" fill=\"#e9e9ec\"/><path d=\"M372 1390 h110 v86 h-176 z M502 1390 h120 l64 86 h-184 z\" fill=\"#2c3a48\"/><circle cx=\"290\" cy=\"1646\" r=\"56\" fill=\"#1a1a1f\"/><circle cx=\"290\" cy=\"1646\" r=\"22\" fill=\"#8a8a92\"/><circle cx=\"740\" cy=\"1646\" r=\"56\" fill=\"#1a1a1f\"/><circle cx=\"740\" cy=\"1646\" r=\"22\" fill=\"#8a8a92\"/></g><path d=\"M540 1474 L828 1150\" stroke=\"#0c0c10\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M540 1474 L828 1150\" stroke=\"#c9b27a\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M828 1150 q30 120 10 250\" stroke=\"#f4f4f4\" stroke-width=\"3\" fill=\"none\" opacity=\".9\"/><circle cx=\"586\" cy=\"1440\" r=\"20\" fill=\"#3a3a44\" stroke=\"#0c0c10\" stroke-width=\"6\"/><circle cx=\"700\" cy=\"1310\" r=\"105\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"10\"/></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 930,
+     "s": 0.85,
+     "pose": "point",
+     "face": "serious",
+     "flip": true
+    }
+   ],
+   "voiceover": "പോകാൻ നേരം മീര കാറിലേക്ക് നോക്കി. പിൻസീറ്റിൽ… ഒരു നീളൻ ചൂണ്ട!",
+   "voiceover_en": "As he was leaving, Meera looked into the car. On the back seat… a long fishing rod!",
+   "delivery": "curious, slowing down; small pause, then a sharp, intrigued lift on 'ഒരു നീളൻ ചൂണ്ട!'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "close",
+   "camera": "slow-push",
+   "mood": "day",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "shaji",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "happy",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഷാജി ചിരിച്ചു: രാത്രി കനാലിൽ മീൻ പിടിക്കാൻ പോകും മോളേ!",
+   "voiceover_en": "Shaji laughed: 'I go night fishing at the canal, child!'",
+   "delivery": "Shaji's voice: jolly, joking, a bit too quick; laughing on 'മോളേ!'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "night",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 260,
+     "s": 0.88,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "torch",
+     "aim": -20
+    }
+   ],
+   "sfx": [
+    "thunder_far"
+   ],
+   "voiceover": "അന്ന് രാത്രി മീര ടോർച്ചുമായി കാത്തിരുന്നു. സമയം… രണ്ട് മണി.",
+   "voiceover_en": "That night Meera waited with her torch. The time… two o'clock.",
+   "delivery": "night falls: low, slow, hushed; long stretch before 'രണ്ട് മണി'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "pan-left",
+   "mood": "night",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "prabhakaran",
+     "x": 560,
+     "s": 0.92,
+     "pose": "walk",
+     "face": "hidden",
+     "enter": "left",
+     "exit": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.15,
+     "frac": true
+    }
+   ],
+   "voiceover": "പെട്ടെന്ന്… ഒരു നിഴൽ നടുമുറ്റം കടന്നുപോയി. <whispers> പതുങ്ങി… പതുങ്ങി…",
+   "voiceover_en": "Suddenly… in the dark, a shadow crossed the courtyard. Creeping… creeping…",
+   "delivery": "near-whisper, dread; slow and creeping on 'പതുങ്ങി… പതുങ്ങി…'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "medium",
+   "camera": "push-in",
+   "mood": "night",
+   "transition": "black",
+   "focus": "prabhakaran",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 180,
+     "s": 0.95,
+     "pose": "hold",
+     "face": "shock",
+     "prop": "torch",
+     "aim_at": [
+      720,
+      1080
+     ]
+    },
+    {
+     "id": "prabhakaran",
+     "x": 720,
+     "s": 1.0,
+     "pose": "scared",
+     "face": "shock",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.05,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.6,
+     "frac": true
+    }
+   ],
+   "voiceover": "മീര ടോർച്ച് തെളിച്ചു. ആ മുഖം… <long pause> പ്രഭാകരൻ മാമൻ!",
+   "voiceover_en": "Meera switched on the torch. That face… Uncle Prabhakaran!",
+   "delivery": "tense, quick 'ടോർച്ച് തെളിച്ചു', long pause, then the reveal hits hard on 'പ്രഭാകരൻ മാമൻ!'"
+  }
+ ],
+ "thumbnail": {
+  "text": "ആ സമയം **അയാൾക്കെങ്ങനെ അറിയാം?**",
+  "scene": 5,
+  "at": 0.6
+ },
+ "caption": "രണ്ട് പന്ത്രണ്ട്… ആരും പറയാത്ത ആ കൃത്യ സമയം ബ്രോക്കർ ഷാജിക്ക് എങ്ങനെ അറിയാം? 🤔\nഅർദ്ധരാത്രി നടുമുറ്റത്ത് പ്രഭാകരൻ മാമൻ എന്തിനാ പതുങ്ങി നടക്കുന്നത്? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 4 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ഷാജിയോ മാമനോ? ആരെയാ നിങ്ങൾ സംശയിക്കുന്നത്? 👀",
+ "hashtags": [
+  "#malayalamstory",
+  "#aadunnathottil",
+  "#keralastories",
+  "#tharavadu",
+  "#mysterystory",
+  "#malayalamreels",
+  "#horrorstory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original horror-lite mystery, labelled as fiction on screen and in the caption. No real people, cases, companies, brands, religions or castes; the family, house and broker are fictional, the canal is generic and no real place is accused of anything. No gore, blood, weapons, violence, suicide or self-harm; tension comes only from a low offer, a slip of the tongue, a fishing rod and a shadow. Nobody is accused or shown committing a crime in this episode; the broker profession is not mocked as a group. No community, region, gender or disability is mocked."
+ }
+}
