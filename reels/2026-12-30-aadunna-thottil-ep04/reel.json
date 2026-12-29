@@ -1,0 +1,385 @@
+{
+ "series": "aadunna-thottil",
+ "episode": 4,
+ "title": "ആടുന്ന തൊട്ടിൽ | ഭാഗം 4: രാത്രിയിലെ ഫോൺ",
+ "title_en": "The Midnight Call",
+ "summary_en": "Caught in the courtyard at night, Uncle Prabhakaran snaps at Meera to go to bed and walks off into the dark. She follows him and finds him on the verandah, whispering on the phone: 'I'll sort everything out this week… nobody at home must know.' In the morning he refuses to explain and insists the house will be sold this week, so Meera starts to suspect he is rocking the cradle to scare everyone into selling; caretaker Kunjikannan also wanders every night with his lantern and won't answer questions. The next night, after the 2:10 train horn, Uncle is standing right in front of Meera when the cradle starts creaking, so it cannot be him. They rush to the south room: the cradle is rocking in an empty room, and when Meera points her torch upward, something thin and shiny flashes above the cradle and vanishes into the ceiling.",
+ "publish_at": "2026-12-30T16:00:00+05:30",
+ "voice_style": "a gripping Malayalam storyteller: hushed and stealthy while Meera follows Uncle, gruff and secretive for Uncle, slow suspicion for Meera's doubts, eerie night dread at 2:10, breathless shock when the cradle rocks and a punchy final reveal",
+ "explain_en": "1) Recap in the night courtyard: Meera's torch on a shocked Uncle Prabhakaran. 2) Hard cut: close-up of Uncle pointing angrily: 'Go to bed!' 3) Gatehouse yard at night in fog: Meera creeps in the foreground; Uncle on the verandah with a glowing phone. 4) Hard cut: close-up of Uncle whispering into the phone: 'nobody at home must know'. 5) Kitchen, morning: Meera asks Uncle who he was talking to; he holds his tea cup. 6) Hard cut: close-up of angry Uncle: 'The house will be sold this week. Final!' 7) Extreme close-up of Meera's eyes, thinking: is Uncle rocking the cradle? 8) Night courtyard: Kunjikannan walks past with his lantern while Meera watches. 9) Lonely railway crossing in fog: 2:10, a far train horn. 10) Courtyard: Uncle stands right in front of Meera; creaking sounds start. 11) Hard cut to the south room: the cradle rocks by itself in Meera's torch beam, Uncle shocked at the door side. 12) Dip to black: camera tilts up the cradle ropes; a thin shiny line glints above the cradle up to a gap in the ceiling, ringed in red. End card: 'To be continued… Part 5 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "nadumuttam",
+   "shot": "medium",
+   "camera": "push-in",
+   "mood": "night",
+   "focus": "prabhakaran",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 180,
+     "s": 0.95,
+     "pose": "hold",
+     "face": "shock",
+     "prop": "torch",
+     "aim_at": [
+      720,
+      1080
+     ]
+    },
+    {
+     "id": "prabhakaran",
+     "x": 720,
+     "s": 1.0,
+     "pose": "scared",
+     "face": "shock",
+     "flip": true
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… അർദ്ധരാത്രി നടുമുറ്റത്ത് പ്രഭാകരൻ മാമൻ! <short pause> എന്തിന്?",
+   "voiceover_en": "Last time… at midnight, in the courtyard: Uncle Prabhakaran! Why?",
+   "delivery": "quick low recap, hushed; stress on 'പ്രഭാകരൻ മാമൻ!', an open, suspicious 'എന്തിന്?'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "night",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "prabhakaran",
+     "x": 540,
+     "s": 1.0,
+     "pose": "point",
+     "face": "angry",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "voiceover": "മാമൻ ചൂടായി: നീ പോയി കിടന്നുറങ്ങ്! <short pause> എന്നിട്ട് ഇരുട്ടിലേക്ക് നടന്നുപോയി.",
+   "voiceover_en": "Uncle snapped: 'Go to bed!' Then he walked off into the dark.",
+   "delivery": "Uncle's voice: gruff, irritated, sharp on 'കിടന്നുറങ്ങ്!'; then narrator low and slow"
+  },
+  {
+   "loc": "padippura",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 190,
+     "s": 0.95,
+     "pose": "search",
+     "face": "serious",
+     "look_at": "right"
+    },
+    {
+     "id": "prabhakaran",
+     "x": 760,
+     "s": 0.78,
+     "pose": "phone",
+     "face": "serious",
+     "prop": "phone",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.05,
+     "frac": true
+    }
+   ],
+   "voiceover": "മീര പതുങ്ങി പിന്നാലെ ചെന്നു. വരാന്തയിൽ മാമൻ ആരോടോ ഫോണിൽ പതുക്കെ സംസാരിക്കുന്നു.",
+   "voiceover_en": "Meera crept after him. On the verandah, Uncle was talking softly to someone on the phone.",
+   "delivery": "stealthy, hushed, slow; curious lift on 'ആരോടോ', almost whispering 'പതുക്കെ'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "night",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "prabhakaran",
+     "x": 540,
+     "s": 1.0,
+     "pose": "phone",
+     "face": "serious",
+     "prop": "phone",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "voiceover": "<whispers> ഈ ആഴ്ച തന്നെ എല്ലാം ശരിയാക്കാം… വീട്ടിൽ ആരും അറിയരുത്.",
+   "voiceover_en": "(whispering) 'I'll sort everything out this very week… nobody at home must know.'",
+   "delivery": "Uncle's voice: secretive whisper, tense and worried; stress on 'ആരും അറിയരുത്'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "day",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 300,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "serious",
+     "talk": true
+    },
+    {
+     "id": "prabhakaran",
+     "x": 760,
+     "s": 0.95,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "cup",
+     "flip": true
+    }
+   ],
+   "voiceover": "രാവിലെ മീര നേരെ ചോദിച്ചു: മാമാ, രാത്രി ആരോടാ സംസാരിച്ചത്?",
+   "voiceover_en": "In the morning Meera asked him straight: 'Uncle, who were you talking to last night?'",
+   "delivery": "calm morning tone, then Meera's voice: direct, steady, a little probing on 'ആരോടാ'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.2,
+     "frac": true
+    }
+   ],
+   "chars": [
+    {
+     "id": "prabhakaran",
+     "x": 540,
+     "s": 1.0,
+     "pose": "point",
+     "face": "angry",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "voiceover": "അത് നീ അറിയണ്ട! ഈ ആഴ്ച തന്നെ വീട് വിൽക്കും. തീർന്നു!",
+   "voiceover_en": "'That's none of your business! The house will be sold this very week. That's final!'",
+   "delivery": "Uncle's voice: angry burst, fast; hard stop on 'തീർന്നു!'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "extreme",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 1.0,
+     "pose": "think",
+     "face": "serious"
+    }
+   ],
+   "voiceover": "എല്ലാവരെയും പേടിപ്പിച്ച് വീട് വിൽക്കാൻ… തൊട്ടിൽ ആട്ടുന്നത് മാമനാണോ?",
+   "voiceover_en": "To scare everyone and sell the house… is it Uncle who rocks the cradle?",
+   "delivery": "Meera's inner voice: slow, quiet, suspicious; then a heavy question on 'മാമനാണോ?'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "pan-left",
+   "mood": "night",
+   "chars": [
+    {
+     "id": "kunjikannan",
+     "x": 620,
+     "s": 0.9,
+     "pose": "walk",
+     "face": "serious",
+     "prop": "lantern",
+     "enter": "right",
+     "exit": "left",
+     "flip": true
+    },
+    {
+     "id": "meera",
+     "x": 200,
+     "s": 0.85,
+     "pose": "think",
+     "face": "serious",
+     "look_at": "right"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.1,
+     "frac": true
+    }
+   ],
+   "voiceover": "പിന്നെ കുഞ്ഞിക്കണ്ണൻ. എല്ലാ രാത്രിയും വിളക്കുമായി ചുറ്റി നടക്കും. ചോദിച്ചാൽ… ഒരക്ഷരം മിണ്ടില്ല.",
+   "voiceover_en": "Then there was Kunjikannan. Every night he walks around with his lantern. Ask him why… and he won't say a word.",
+   "delivery": "mysterious, measured; slow drag on 'ചുറ്റി നടക്കും', near-whisper on 'ഒരക്ഷരം മിണ്ടില്ല'"
+  },
+  {
+   "loc": "railway_crossing",
+   "shot": "wide",
+   "camera": "pan-right",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "transition": "fade",
+   "sfx": [
+    {
+     "name": "thunder_far",
+     "at": 0.4,
+     "frac": true
+    }
+   ],
+   "voiceover": "അടുത്ത രാത്രി. രണ്ട് മണി പത്ത്. <short pause> ദൂരെ… ട്രെയിനിന്റെ നീണ്ട ഹോൺ.",
+   "voiceover_en": "The next night. Ten past two. Far away… the long horn of a train.",
+   "delivery": "night dread: low, slow, each phrase hanging; drawn-out 'നീണ്ട ഹോൺ'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "night",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 330,
+     "s": 0.95,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "torch",
+     "aim": 30
+    },
+    {
+     "id": "prabhakaran",
+     "x": 720,
+     "s": 0.95,
+     "pose": "cross",
+     "face": "neutral",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "scrape",
+     "at": 0.6,
+     "frac": true
+    },
+    {
+     "name": "scrape",
+     "at": 0.8,
+     "frac": true
+    }
+   ],
+   "voiceover": "മാമൻ ഇപ്പോൾ നടുമുറ്റത്ത്… മീരയുടെ തൊട്ടുമുന്നിൽ. <short pause> അപ്പോൾ തെക്കേ മുറിയിൽ നിന്ന്… കിർ… കിർ…",
+   "voiceover_en": "Uncle is right there in the courtyard… just in front of Meera. Then, from the south room… creak… creak…",
+   "delivery": "hushed and tense; a careful stress on 'തൊട്ടുമുന്നിൽ', then slow eerie creak sounds 'കിർ… കിർ…'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "night",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g data-rock=\"620,150,7,2.0\"><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g></g></svg>",
+   "sfx": [
+    "door",
+    {
+     "name": "heartbeat",
+     "at": 0.3,
+     "frac": true
+    }
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 200,
+     "s": 0.9,
+     "pose": "hold",
+     "face": "shock",
+     "prop": "torch",
+     "aim_at": [
+      620,
+      1250
+     ]
+    },
+    {
+     "id": "prabhakaran",
+     "x": 930,
+     "s": 0.9,
+     "pose": "scared",
+     "face": "shock",
+     "flip": true
+    }
+   ],
+   "voiceover": "മാമൻ ഇവിടെയുണ്ട്! പിന്നെ ആരാ? <short pause> ഓടിച്ചെന്നപ്പോൾ… തൊട്ടിൽ ആടുന്നു. മുറിയിൽ ആരുമില്ല!",
+   "voiceover_en": "Uncle is right here! Then who? They ran in… the cradle is rocking. And nobody is in the room!",
+   "delivery": "fast, breathless shock on 'പിന്നെ ആരാ?', quick running pace, then slow and stunned 'ആരുമില്ല!'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "medium",
+   "camera": "tilt-up",
+   "mood": "night",
+   "transition": "black",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"636\" y=\"96\" width=\"60\" height=\"16\" fill=\"#050302\"/><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g data-rock=\"620,150,7,2.0\"><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g><path d=\"M640 1270 L664 104\" stroke=\"#bfefff\" stroke-width=\"14\" opacity=\".35\" stroke-linecap=\"round\"/><path d=\"M640 1270 L664 104\" stroke=\"#f4feff\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><path d=\"M654 560 l10 -46 l10 46 l46 10 l-46 10 l-10 46 l-10 -46 l-46 -10 z\" fill=\"#ffffff\" opacity=\".95\"/><circle cx=\"664\" cy=\"570\" r=\"96\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"10\"/></svg>",
+   "focus_xy": [
+    640,
+    700
+   ],
+   "sfx": [
+    {
+     "name": "click",
+     "at": 0.1,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.7,
+     "frac": true
+    }
+   ],
+   "voiceover": "ടോർച്ച് മുകളിലേക്ക്… <long pause> തൊട്ടിലിന് മുകളിൽ നേർത്ത എന്തോ ഒന്ന് മിന്നി… മച്ചിലേക്ക് മാഞ്ഞു!",
+   "voiceover_en": "The torch goes up… Above the cradle, something thin flashed… and vanished into the ceiling!",
+   "delivery": "near-whisper, slow; long pause, then a sharp lift on 'മിന്നി…', final hit on 'മാഞ്ഞു!'"
+  }
+ ],
+ "thumbnail": {
+  "text": "മാമൻ ഇവിടെ… **പിന്നെ ആര്?**",
+  "scene": 10,
+  "at": 0.6
+ },
+ "caption": "അർദ്ധരാത്രി ഫോണിൽ പ്രഭാകരൻ മാമൻ ആരോടാ 'ആരും അറിയരുത്' എന്ന് പറഞ്ഞത്? 🤫\nമാമൻ മുന്നിൽ നിൽക്കുമ്പോൾ തൊട്ടിൽ ആടി… അപ്പോൾ ആട്ടുന്നത് ആര്? തൊട്ടിലിന് മുകളിൽ മിന്നിയത് എന്താ? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 5 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "മച്ചിൽ മിന്നിയത് എന്തായിരിക്കും? നിങ്ങളുടെ ഊഹം പറയൂ 👀",
+ "hashtags": [
+  "#malayalamstory",
+  "#aadunnathottil",
+  "#keralastories",
+  "#tharavadu",
+  "#mysterystory",
+  "#malayalamreels",
+  "#horrorstory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original horror-lite mystery, labelled as fiction on screen and in the caption. No real people, cases, companies, brands, religions or castes; the family and house are fictional and no real place is accused. No gore, blood, weapons, violence, suicide or self-harm; tension comes from a whispered phone call, an argument, a lantern, a train horn, an empty rocking cradle and a glint in the dark. Uncle's anger is ordinary family tension, not abuse; nobody is accused of a crime. No community, region, gender, age group or disability is mocked."
+ }
+}
