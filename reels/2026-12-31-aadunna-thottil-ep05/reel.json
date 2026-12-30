@@ -1,0 +1,367 @@
+{
+ "series": "aadunna-thottil",
+ "episode": 5,
+ "title": "ആടുന്ന തൊട്ടിൽ | ഭാഗം 5: ചൂണ്ടനൂല്",
+ "title_en": "The Fishing Line",
+ "summary_en": "The morning after the cradle rocks again, Meera brings a ladder into the south room and climbs up beside the cradle to the gap in the ceiling planks. Caught in the gap she finds a thin, transparent fishing line: someone has been pulling the cradle from above, so it is no ghost. When she shows the line to Uncle Prabhakaran, he finally confesses that his secret night calls are to his son in America, who has lost his job and needs money; he kept it from Grandmother and that is why he wanted to sell fast. Meera's suspicion melts away. Caretaker Kunjikannan tells her the only way into the attic is over the granary roof outside, and then whispers that the attic has been locked for twenty years… yet last week he heard footsteps up there.",
+ "publish_at": "2026-12-31T16:00:00+05:30",
+ "voice_style": "a gripping Malayalam storyteller: eerie recap, determined and careful on the ladder, a sharp lift on the discovery, tender and sad for Uncle's confession, slow gravelly dread for Kunjikannan and a whispered final reveal",
+ "explain_en": "1) Recap, south room at night: Meera's torch on the rocking cradle; a thin shiny line glints above it up to the ceiling gap, ringed in red. 2) Same room by day: a ladder leans beside the cradle; Meera stands high on it, torch aimed at the ceiling gap. 3) Hard cut: medium shot pushing in on Meera at the top of the ladder and the gap. 4) Hard cut to a close-up: the dark ceiling planks with a transparent line hanging out of the gap, glinting, ringed in red. 5) Close-up of Meera holding the line: 'Fishing line! It's no ghost!' 6) Kitchen: Meera puts the line before Uncle, who stays silent, sad. 7) Close-up of Uncle with his phone: the night calls are to his son in America. 8) Extreme close-up of Uncle: the son lost his job, he hid it from Grandmother. 9) Meera and Uncle together, her suspicion melting. 10) Front yard by day: Kunjikannan with his lantern points at the low granary roof (an opening under its peak ringed in red): the only way into the attic. 11) Hard cut: Kunjikannan close, whispering, dusk light: the attic has been locked for twenty years. 12) Dip to black: the dark, dusty empty attic, slow footsteps on the planks and a boom. End card: 'To be continued… Part 6 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "tilt-up",
+   "mood": "night",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"636\" y=\"96\" width=\"60\" height=\"16\" fill=\"#050302\"/><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g data-rock=\"620,150,5,2.0\"><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g><path d=\"M640 1270 L664 104\" stroke=\"#bfefff\" stroke-width=\"14\" opacity=\".35\" stroke-linecap=\"round\"/><path d=\"M640 1270 L664 104\" stroke=\"#f4feff\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><circle cx=\"664\" cy=\"570\" r=\"96\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"10\"/><path d=\"M654 560 l10 -46 l10 46 l46 10 l-46 10 l-10 46 l-10 -46 l-46 -10 z\" fill=\"#fff\" opacity=\".95\"/></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 220,
+     "s": 0.9,
+     "pose": "hold",
+     "face": "shock",
+     "prop": "torch",
+     "aim_at": [
+      664,
+      560
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.3,
+     "frac": true
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… തൊട്ടിലിന് മുകളിൽ എന്തോ മിന്നി, മച്ചിലേക്ക് മാഞ്ഞു. <short pause> എന്തായിരുന്നു അത്?",
+   "voiceover_en": "Last time… something flashed above the cradle and vanished into the ceiling. What was it?",
+   "delivery": "quick hushed recap, stress on 'മിന്നി', then an open, eerie 'എന്തായിരുന്നു അത്?'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "tilt-up",
+   "mood": "day",
+   "fx": [
+    "dust"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"636\" y=\"96\" width=\"60\" height=\"16\" fill=\"#050302\"/><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g><g stroke=\"#2a1a0e\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M820 1730 L740 150 M920 1730 L840 150\" stroke=\"#7a5532\" stroke-width=\"22\" fill=\"none\"/><path d=\"M814 1604 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M804 1414 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M794 1224 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M785 1035 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M775 845 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M766 656 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M756 466 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M746 276 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/></g></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 800,
+     "y": 880,
+     "s": 0.78,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "torch",
+     "aim_at": [
+      666,
+      104
+     ],
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "scrape",
+     "at": 0.15,
+     "frac": true
+    },
+    {
+     "name": "steps",
+     "at": 0.4,
+     "frac": true
+    }
+   ],
+   "voiceover": "രാവിലെ മീര ഒരു കോണി കൊണ്ടുവന്നു. തൊട്ടിലിനരികിൽ… പതുക്കെ മുകളിലേക്ക് കയറി.",
+   "voiceover_en": "In the morning Meera brought a ladder. Beside the cradle… she slowly climbed up.",
+   "delivery": "determined, steady morning tone; slow and careful on 'പതുക്കെ മുകളിലേക്ക്'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "medium",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"636\" y=\"96\" width=\"60\" height=\"16\" fill=\"#050302\"/><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g><g stroke=\"#2a1a0e\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M820 1730 L740 150 M920 1730 L840 150\" stroke=\"#7a5532\" stroke-width=\"22\" fill=\"none\"/><path d=\"M814 1604 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M804 1414 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M794 1224 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M785 1035 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M775 845 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M766 656 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M756 466 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/><path d=\"M746 276 h100\" stroke=\"#8d6440\" stroke-width=\"16\"/></g></svg>",
+   "focus_xy": [
+    690,
+    260
+   ],
+   "chars": [
+    {
+     "id": "meera",
+     "x": 800,
+     "y": 880,
+     "s": 0.78,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "torch",
+     "aim_at": [
+      666,
+      104
+     ],
+     "flip": true
+    }
+   ],
+   "voiceover": "ടോർച്ച് നേരെ മച്ചിലെ ആ വിടവിലേക്ക്. <short pause> അവിടെ എന്തോ കുടുങ്ങിക്കിടക്കുന്നു…",
+   "voiceover_en": "The torch, straight into that gap in the ceiling. Something is stuck there…",
+   "delivery": "low, slow suspense; near-whisper on 'കുടുങ്ങിക്കിടക്കുന്നു…'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#0a0806\" opacity=\".8\"/><rect x=\"0\" y=\"420\" width=\"1080\" height=\"190\" fill=\"#3a2414\" stroke=\"#1a0f07\" stroke-width=\"8\"/><rect x=\"0\" y=\"600\" width=\"1080\" height=\"190\" fill=\"#36210f\" stroke=\"#1a0f07\" stroke-width=\"8\"/><rect x=\"0\" y=\"588\" width=\"1080\" height=\"26\" fill=\"#020101\"/><path d=\"M0 480 H1080 M0 540 H1080 M0 670 H1080 M0 730 H1080\" stroke=\"#2a190d\" stroke-width=\"4\"/><path d=\"M560 600 Q575 760 548 900 Q520 1100 580 1300 Q610 1420 590 1560\" fill=\"none\" stroke=\"#bfefff\" stroke-width=\"16\" opacity=\".3\" stroke-linecap=\"round\"/><path d=\"M560 600 Q575 760 548 900 Q520 1100 580 1300 Q610 1420 590 1560\" fill=\"none\" stroke=\"#f4feff\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M560 602 Q620 596 700 604\" stroke=\"#f4feff\" stroke-width=\"5\" fill=\"none\"/><path d=\"M540 1000 l12 -54 l12 54 l54 12 l-54 12 l-12 54 l-12 -54 l-54 -12 z\" fill=\"#fff\" opacity=\".95\"/><circle cx=\"560\" cy=\"760\" r=\"190\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"10\"/></svg>",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.25,
+     "frac": true
+    }
+   ],
+   "voiceover": "ഒരു നേർത്ത നൂല്! <short pause> കണ്ണാടി പോലെ. കണ്ണിൽ പെടാത്തത്ര നേർത്തത്.",
+   "voiceover_en": "A thin line! Like glass. So thin the eye can hardly see it.",
+   "delivery": "sharp lift on 'നേർത്ത നൂല്!', then slow and wondering, drawn out 'കണ്ണിൽ പെടാത്തത്ര'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 1.0,
+     "pose": "think",
+     "face": "shock",
+     "talk": true
+    }
+   ],
+   "voiceover": "മീൻ പിടിക്കുന്ന ചൂണ്ടനൂല്! <short pause> അപ്പോൾ ഇത് പ്രേതമല്ല. മുകളിൽ നിന്ന് ആരോ വലിച്ച് ആട്ടുന്നതാ!",
+   "voiceover_en": "Fishing line! So this is no ghost. Someone up there is pulling it to rock the cradle!",
+   "delivery": "Meera's voice: realisation, quick and excited; firm on 'പ്രേതമല്ല', urgent on 'ആരോ വലിച്ച്'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "day",
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#1e120a\" stroke-width=\"6\"><rect x=\"440\" y=\"1440\" width=\"200\" height=\"26\" fill=\"#7a5532\"/><path d=\"M460 1466 v220 M620 1466 v220\" stroke=\"#5a3a20\" stroke-width=\"18\"/></g><ellipse cx=\"540\" cy=\"1430\" rx=\"46\" ry=\"14\" fill=\"none\" stroke=\"#f4feff\" stroke-width=\"4\"/><ellipse cx=\"540\" cy=\"1426\" rx=\"30\" ry=\"9\" fill=\"none\" stroke=\"#bfefff\" stroke-width=\"3\"/><path d=\"M586 1430 q30 -6 44 -40\" stroke=\"#f4feff\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"550\" cy=\"1420\" r=\"90\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"8\"/></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 260,
+     "s": 0.95,
+     "pose": "gesture",
+     "face": "serious"
+    },
+    {
+     "id": "prabhakaran",
+     "x": 820,
+     "s": 0.95,
+     "pose": "idle",
+     "face": "sad",
+     "flip": true
+    }
+   ],
+   "voiceover": "മീര നൂല് മാമന്റെ മുന്നിൽ വെച്ചു. <short pause> മാമൻ കുറേ നേരം ഒന്നും മിണ്ടിയില്ല.",
+   "voiceover_en": "Meera put the line in front of Uncle. For a long while, Uncle said nothing.",
+   "delivery": "quiet and heavy; long hold on 'കുറേ നേരം', soft on 'ഒന്നും മിണ്ടിയില്ല'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "prabhakaran",
+     "x": 540,
+     "s": 1.0,
+     "pose": "phone",
+     "face": "sad",
+     "prop": "phone",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "buzz",
+     "at": 0.1,
+     "frac": true
+    }
+   ],
+   "voiceover": "<sigh> രാത്രി ഞാൻ വിളിക്കുന്നത് അമേരിക്കയിലുള്ള എന്റെ മോനെയാ. അവിടെ അപ്പോൾ പകലാണ്.",
+   "voiceover_en": "(sigh) At night I'm calling my son in America. It's daytime there then.",
+   "delivery": "Uncle's voice: tired, soft, a deep sigh first; gentle and slow, no anger left"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "extreme",
+   "camera": "push-in",
+   "mood": "day",
+   "chars": [
+    {
+     "id": "prabhakaran",
+     "x": 540,
+     "s": 1.0,
+     "pose": "idle",
+     "face": "sad",
+     "talk": true,
+     "flip": true
+    }
+   ],
+   "voiceover": "അവന്റെ ജോലി പോയി. പൈസ വേണം. അമ്മ അറിഞ്ഞാൽ സഹിക്കില്ല… അതാ വീട് വേഗം വിൽക്കുന്നത്.",
+   "voiceover_en": "He lost his job. He needs money. Mother couldn't bear it if she knew… that's why I'm selling the house fast.",
+   "delivery": "Uncle's voice: breaking, quiet, words slowing; a catch in the throat on 'സഹിക്കില്ല…'"
+  },
+  {
+   "loc": "kitchen",
+   "shot": "medium",
+   "camera": "slow-push",
+   "mood": "day",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 420,
+     "s": 0.95,
+     "pose": "idle",
+     "face": "sad"
+    },
+    {
+     "id": "prabhakaran",
+     "x": 700,
+     "s": 0.95,
+     "pose": "idle",
+     "face": "sad",
+     "flip": true
+    }
+   ],
+   "voiceover": "മീരയുടെ സംശയം അലിഞ്ഞു. മാമൻ കള്ളനല്ല… മകനെയോർത്ത് വിഷമിക്കുന്ന ഒരു പാവം അച്ഛൻ.",
+   "voiceover_en": "Meera's suspicion melted. Uncle is no culprit… just a worried father thinking of his son.",
+   "delivery": "warm, tender, slower; soft emphasis on 'ഒരു പാവം അച്ഛൻ'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "wide",
+   "camera": "pan-right",
+   "mood": "day",
+   "fx": [
+    "norays"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#0c0c10\" stroke-width=\"7\" stroke-linejoin=\"round\"><rect x=\"640\" y=\"1300\" width=\"420\" height=\"380\" fill=\"#6e4a2c\"/><path d=\"M600 1310 L760 1120 H1080 V1310 Z\" fill=\"#7a3b24\"/><path d=\"M640 1250 H1080 M690 1190 H1080\" stroke=\"#4e2414\" stroke-width=\"5\"/><rect x=\"800\" y=\"1430\" width=\"130\" height=\"250\" fill=\"#3a2414\"/><path d=\"M780 1120 L800 1030 H900 L920 1120 Z\" fill=\"#050302\"/></g><circle cx=\"850\" cy=\"1080\" r=\"90\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"9\"/></svg>",
+   "chars": [
+    {
+     "id": "kunjikannan",
+     "x": 230,
+     "s": 0.92,
+     "pose": "point",
+     "face": "serious",
+     "prop": "lantern",
+     "talk": true
+    },
+    {
+     "id": "meera",
+     "x": 470,
+     "s": 0.9,
+     "pose": "idle",
+     "face": "serious",
+     "look_at": "right"
+    }
+   ],
+   "voiceover": "കുഞ്ഞിക്കണ്ണൻ പറഞ്ഞു: മച്ചിലേക്ക് കയറാൻ ഒരേയൊരു വഴിയേ ഉള്ളൂ. പുറത്തെ പത്തായപ്പുരയുടെ മേൽക്കൂര.",
+   "voiceover_en": "Kunjikannan said: 'There is only one way into the attic. Over the roof of the granary outside.'",
+   "delivery": "Kunjikannan's voice: old, slow, gravelly and grave; stress on 'ഒരേയൊരു വഴിയേ'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "dusk",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "kunjikannan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "hold",
+     "face": "scared",
+     "prop": "lantern",
+     "talk": true
+    }
+   ],
+   "voiceover": "<whispers> മോളേ… ആ മച്ച് ഇരുപത് കൊല്ലമായി പൂട്ടിക്കിടക്കുകയാ…",
+   "voiceover_en": "(whispering) 'Child… that attic has been locked for twenty years…'",
+   "delivery": "Kunjikannan's voice: near-whisper, slow, dread rising; drawn out 'ഇരുപത് കൊല്ലമായി'"
+  },
+  {
+   "loc": "attic",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "dark",
+   "fx": [
+    "dust"
+   ],
+   "transition": "black",
+   "sfx": [
+    {
+     "name": "step",
+     "at": 0.45,
+     "frac": true
+    },
+    {
+     "name": "step",
+     "at": 0.55,
+     "frac": true
+    },
+    {
+     "name": "step",
+     "at": 0.65,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.85,
+     "frac": true
+    }
+   ],
+   "voiceover": "പക്ഷേ… <long pause> കഴിഞ്ഞ ആഴ്ച… അതിനു മുകളിൽ ഞാൻ കാലൊച്ച കേട്ടു!",
+   "voiceover_en": "But… last week… I heard footsteps up there!",
+   "delivery": "Kunjikannan's voice: whisper, long pause, then slow dread; final hit on 'കാലൊച്ച കേട്ടു!'"
+  }
+ ],
+ "thumbnail": {
+  "text": "പ്രേതമല്ല… **ചൂണ്ടനൂല്!**",
+  "scene": 3,
+  "at": 0.6
+ },
+ "caption": "തൊട്ടിൽ ആട്ടുന്നത് പ്രേതമല്ല… മച്ചിൽ നിന്ന് ഒരു ചൂണ്ടനൂല്! 🎣\nഇരുപത് കൊല്ലമായി പൂട്ടിയ മച്ചിൽ കാലൊച്ച… ആരായിരിക്കും അവിടെ? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 6 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "ചൂണ്ടനൂല് കണ്ടപ്പോൾ നിങ്ങൾക്ക് ആരെയാ ഓർമ്മ വന്നത്? 👀",
+ "hashtags": [
+  "#malayalamstory",
+  "#aadunnathottil",
+  "#keralastories",
+  "#tharavadu",
+  "#mysterystory",
+  "#malayalamreels",
+  "#horrorstory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original horror-lite mystery, labelled as fiction on screen and in the caption. No real people, cases, companies, brands, religions or castes; America is only mentioned neutrally as where the fictional son works. No gore, blood, weapons, violence, suicide or self-harm; tension comes from a ladder, a fishing line in a ceiling gap, a sad family confession and footsteps in an empty attic. Uncle's job worry is treated with sympathy; nobody is accused of a crime and no community, region, gender, age group or disability is mocked."
+ }
+}
