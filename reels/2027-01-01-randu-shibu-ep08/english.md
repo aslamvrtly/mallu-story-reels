@@ -1,7 +1,7 @@
 # Two Shibus — Episode 8: A Good Heart
 
 *Malayalam title:* രണ്ട് ഷിബു | ഭാഗം 8: ഗൾഫ് ഷിബുവിന്റെ മനസ്സ്  
-*Publishes:* 2026-12-24T16:00:00+05:30
+*Publishes:* 2027-01-01T16:00:00+05:30
 
 ## This episode
 

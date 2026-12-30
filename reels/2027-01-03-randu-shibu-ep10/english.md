@@ -1,7 +1,7 @@
 # Two Shibus — Episode 10: The 301st Wedding
 
 *Malayalam title:* രണ്ട് ഷിബു | ഭാഗം 10: മുന്നൂറ്റി ഒന്നാം കല്യാണം  
-*Publishes:* 2026-12-26T16:00:00+05:30
+*Publishes:* 2027-01-03T16:00:00+05:30
 
 ## This episode
 

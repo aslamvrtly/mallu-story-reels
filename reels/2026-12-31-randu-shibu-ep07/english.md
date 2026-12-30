@@ -1,7 +1,7 @@
 # Two Shibus — Episode 7: The Red File
 
 *Malayalam title:* രണ്ട് ഷിബു | ഭാഗം 7: ചുവന്ന ഫയൽ  
-*Publishes:* 2026-12-23T16:00:00+05:30
+*Publishes:* 2026-12-31T16:00:00+05:30
 
 ## This episode
 

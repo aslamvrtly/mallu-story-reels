@@ -1,7 +1,7 @@
 # The Rocking Cradle — Episode 3: Two-Twelve
 
 *Malayalam title:* ആടുന്ന തൊട്ടിൽ | ഭാഗം 3: രണ്ട് പന്ത്രണ്ട്  
-*Publishes:* 2026-12-29T16:00:00+05:30
+*Publishes:* 2027-01-06T16:00:00+05:30
 
 ## This episode
 

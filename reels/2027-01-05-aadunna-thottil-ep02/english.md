@@ -1,7 +1,7 @@
 # The Rocking Cradle — Episode 2: The Mark on the Hook
 
 *Malayalam title:* ആടുന്ന തൊട്ടിൽ | ഭാഗം 2: കൊളുത്തിലെ പാട്  
-*Publishes:* 2026-12-28T16:00:00+05:30
+*Publishes:* 2027-01-05T16:00:00+05:30
 
 ## This episode
 

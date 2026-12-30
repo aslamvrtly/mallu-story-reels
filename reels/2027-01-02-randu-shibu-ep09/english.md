@@ -1,7 +1,7 @@
 # Two Shibus — Episode 9: The Second Bride
 
 *Malayalam title:* രണ്ട് ഷിബു | ഭാഗം 9: രണ്ടാമത്തെ പെണ്ണ്  
-*Publishes:* 2026-12-25T16:00:00+05:30
+*Publishes:* 2027-01-02T16:00:00+05:30
 
 ## This episode
 
