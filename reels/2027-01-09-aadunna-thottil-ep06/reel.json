@@ -1,0 +1,360 @@
+{
+ "series": "aadunna-thottil",
+ "episode": 6,
+ "title": "ആടുന്ന തൊട്ടിൽ | ഭാഗം 6: പൊടിയിലെ കാൽപ്പാട്",
+ "title_en": "Footprints in the Dust",
+ "summary_en": "At noon Meera and caretaker Kunjikannan lean a ladder against the granary roof and climb into the attic that has been locked for twenty years. Under thick dust and cobwebs they find a fresh line of rubber-chappal footprints, and one print carries a strange drag mark, as if a strap were broken. The trail runs from the opening to the outside roof straight to the gap above the cradle. Kunjikannan admits he has been walking at night with his lantern because he never believed in ghosts either and was keeping watch. Meera realises why the rocking always starts at 2:12: the 2:10 goods train's roar hides any footsteps in the attic. Then Kunjikannan lowers his lantern and they see that, right next to the gap, someone has cut a square in the attic floor… exactly above the cradle.",
+ "publish_at": "2027-01-09T16:00:00+05:30",
+ "voice_style": "a gripping Malayalam storyteller: hushed recap, careful and determined on the climb, creepy and slow in the dusty attic, sharp lifts on each discovery, warm and honest for Kunjikannan's confession, a whispered final reveal",
+ "explain_en": "1) Recap: the dark, empty, dusty attic with cobwebs; two footsteps and a heartbeat. 2) Front yard by day: a ladder leans on the low granary roof (its opening ringed in red); Meera climbs it with a torch while Kunjikannan points up with his lantern. 3) Inside the attic: Meera searches with her torch through dust and cobwebs, Kunjikannan steps in with his lantern. 4) Hard cut: Meera's torch hits a trail of chappal prints in the dust on the attic floor. 5) Hard cut to a close-up: one rubber-chappal print in the dust with a broken-strap drag mark, ringed in red. 6) Wide attic: the trail runs from the far opening (ringed) to a dark gap in the floor at the front (ringed); Meera points at it. 7) Close-up of Meera asking Kunjikannan why he walks at night. 8) Close-up of Kunjikannan with his lantern: he never believed in ghosts and kept watch. 9) White flash to the railway crossing at night: a goods train comes round the curve, headlight blazing: its roar hides the footsteps. 10) Attic medium shot: Kunjikannan kneels with his lantern by the floor gap, Meera's torch on it: 'that's why exactly 2:12'. 11) Dip to black: close-up of the attic floor: next to the glowing gap, a freshly cut square in the planks with sawdust, ringed in red. End card: 'To be continued… Part 7 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "attic",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "dark",
+   "fx": [
+    "dust"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 1375 H1080 V1920 H0 Z\" fill=\"#c9ccd8\" opacity=\".22\"/><g stroke=\"#d8dbe6\" stroke-width=\"2\" opacity=\".45\" fill=\"none\"><path d=\"M180 980 L330 1120 M180 1040 L300 1120 M220 980 L250 1120 M200 1060 q60 -20 110 30 M190 1010 q70 -10 130 60\"/><path d=\"M900 980 L760 1120 M900 1040 L790 1120 M860 980 L830 1120 M880 1060 q-60 -20 -110 30\"/></g></svg>",
+   "sfx": [
+    {
+     "name": "step",
+     "at": 0.35,
+     "frac": true
+    },
+    {
+     "name": "step",
+     "at": 0.5,
+     "frac": true
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.7,
+     "frac": true
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… ഇരുപത് കൊല്ലമായി പൂട്ടിയ മച്ചിൽ കാലൊച്ച! <short pause> ആരാണവിടെ?",
+   "voiceover_en": "Last time… footsteps in an attic locked for twenty years! Who is up there?",
+   "delivery": "hushed quick recap, dread on 'കാലൊച്ച!', then a whispered open question 'ആരാണവിടെ?'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "wide",
+   "camera": "tilt-up",
+   "mood": "day",
+   "fx": [
+    "norays"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#0c0c10\" stroke-width=\"7\" stroke-linejoin=\"round\"><rect x=\"640\" y=\"1300\" width=\"420\" height=\"380\" fill=\"#6e4a2c\"/><path d=\"M600 1310 L760 1120 H1080 V1310 Z\" fill=\"#7a3b24\"/><path d=\"M640 1250 H1080 M690 1190 H1080\" stroke=\"#4e2414\" stroke-width=\"5\"/><rect x=\"800\" y=\"1430\" width=\"130\" height=\"250\" fill=\"#3a2414\"/><path d=\"M780 1120 L800 1030 H900 L920 1120 Z\" fill=\"#050302\"/></g><g stroke=\"#2a1a0e\" stroke-width=\"6\"><path d=\"M560 1690 L690 1170 M630 1690 L760 1170\" stroke=\"#7a5532\" stroke-width=\"18\" fill=\"none\"/><path d=\"M563 1639 h80\" stroke=\"#8d6440\" stroke-width=\"14\"/><path d=\"M582 1562 h80\" stroke=\"#8d6440\" stroke-width=\"14\"/><path d=\"M602 1486 h80\" stroke=\"#8d6440\" stroke-width=\"14\"/><path d=\"M622 1410 h80\" stroke=\"#8d6440\" stroke-width=\"14\"/><path d=\"M641 1333 h80\" stroke=\"#8d6440\" stroke-width=\"14\"/><path d=\"M660 1256 h80\" stroke=\"#8d6440\" stroke-width=\"14\"/></g><circle cx=\"850\" cy=\"1080\" r=\"90\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"8\"/></svg>",
+   "chars": [
+    {
+     "id": "kunjikannan",
+     "x": 300,
+     "s": 0.9,
+     "pose": "point",
+     "face": "serious",
+     "prop": "lantern"
+    },
+    {
+     "id": "meera",
+     "x": 640,
+     "y": 1440,
+     "s": 0.78,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "torch",
+     "aim": -60
+    }
+   ],
+   "sfx": [
+    {
+     "name": "scrape",
+     "at": 0.1,
+     "frac": true
+    },
+    {
+     "name": "steps",
+     "at": 0.45,
+     "frac": true
+    }
+   ],
+   "voiceover": "ഉച്ചയ്ക്ക് പത്തായപ്പുരയുടെ മേൽക്കൂരയിൽ കോണി ചാരി. മീരയും കുഞ്ഞിക്കണ്ണനും മുകളിലേക്ക് കയറി.",
+   "voiceover_en": "At noon they leaned a ladder against the granary roof. Meera and Kunjikannan climbed up.",
+   "delivery": "determined daytime tone, steady pace; slow and careful on 'മുകളിലേക്ക് കയറി'"
+  },
+  {
+   "loc": "attic",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "dark",
+   "fx": [
+    "dust"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 1375 H1080 V1920 H0 Z\" fill=\"#c9ccd8\" opacity=\".22\"/><g stroke=\"#d8dbe6\" stroke-width=\"2\" opacity=\".45\" fill=\"none\"><path d=\"M180 980 L330 1120 M180 1040 L300 1120 M220 980 L250 1120 M200 1060 q60 -20 110 30 M190 1010 q70 -10 130 60\"/><path d=\"M900 980 L760 1120 M900 1040 L790 1120 M860 980 L830 1120 M880 1060 q-60 -20 -110 30\"/></g></svg>",
+   "chars": [
+    {
+     "id": "kunjikannan",
+     "x": 300,
+     "s": 0.88,
+     "pose": "hold",
+     "face": "scared",
+     "prop": "lantern",
+     "enter": "left"
+    },
+    {
+     "id": "meera",
+     "x": 760,
+     "s": 0.9,
+     "pose": "search",
+     "face": "serious",
+     "prop": "torch",
+     "aim_at": [
+      240,
+      1060
+     ],
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.2,
+     "frac": true
+    }
+   ],
+   "voiceover": "ചെറിയൊരു വിടവിലൂടെ അവർ മച്ചിനകത്ത് കടന്നു. എങ്ങും കട്ടിപ്പൊടി… മാറാല…",
+   "voiceover_en": "Through a small gap they got into the attic. Thick dust everywhere… cobwebs…",
+   "delivery": "low, slow, creepy; let 'കട്ടിപ്പൊടി…' and 'മാറാല…' hang in the air"
+  },
+  {
+   "loc": "attic",
+   "shot": "wide",
+   "camera": "tilt-down",
+   "mood": "dark",
+   "fx": [
+    "dust"
+   ],
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 1375 H1080 V1920 H0 Z\" fill=\"#c9ccd8\" opacity=\".22\"/><g transform=\"translate(532 1400) rotate(-8) scale(-0.32 0.13)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(547 1446) rotate(-8) scale(0.40 0.16)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(495 1492) rotate(-8) scale(-0.48 0.19)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(523 1538) rotate(-8) scale(0.56 0.22)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(458 1584) rotate(-8) scale(-0.64 0.26)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/><path d=\"M-4 -44 C10 -60 30 -76 40 -104\" stroke=\"#0b0d13\" stroke-width=\"7\" fill=\"none\" opacity=\".8\"/></g><g transform=\"translate(500 1630) rotate(-8) scale(0.72 0.29)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><path d=\"M320 1688 L600 1676 L602 1694 L322 1706 Z\" fill=\"#020203\"/><path d=\"M350 1694 L580 1685\" stroke=\"#ffcf7a\" stroke-width=\"4\" opacity=\".7\"/></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 800,
+     "s": 0.9,
+     "pose": "hold",
+     "face": "shock",
+     "prop": "torch",
+     "aim_at": [
+      510,
+      1520
+     ],
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.2,
+     "frac": true
+    }
+   ],
+   "voiceover": "പക്ഷേ ആ പൊടിയിൽ… <short pause> ഒരു നിര കാൽപ്പാടുകൾ! റബ്ബർ ചെരുപ്പിന്റെ പാടുകൾ.",
+   "voiceover_en": "But in that dust… a line of footprints! Prints of rubber chappals.",
+   "delivery": "whisper, pause, then a sharp lift on 'ഒരു നിര കാൽപ്പാടുകൾ!'; firm on 'റബ്ബർ ചെരുപ്പിന്റെ'"
+  },
+  {
+   "loc": "attic",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "dark",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#0a0b10\" opacity=\".82\"/><rect x=\"0\" y=\"520\" width=\"1080\" height=\"880\" fill=\"#4a4f5e\"/><path d=\"M0 640 H1080 M0 790 H1080 M0 950 H1080 M0 1110 H1080 M0 1260 H1080\" stroke=\"#2c303b\" stroke-width=\"6\"/><rect x=\"0\" y=\"520\" width=\"1080\" height=\"880\" fill=\"#c9ccd8\" opacity=\".22\"/><g transform=\"translate(520 980) rotate(-10) scale(3.6 3.6)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#191c25\"/><path d=\"M-20 -50 h30 M-24 -30 h46 M-28 -10 h52 M-24 10 h46 M-20 30 h40 M-18 50 h36\" stroke=\"#2b2f3b\" stroke-width=\"3\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#5a5f70\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#5a5f70\"/><path d=\"M-4 -44 l-6 -4 l4 -6 l6 3 z\" fill=\"#5a5f70\"/><path d=\"M-2 -46 C12 -62 30 -78 40 -106 M2 -44 C16 -58 34 -72 46 -100\" stroke=\"#191c25\" stroke-width=\"4\" fill=\"none\"/></g><circle cx=\"570\" cy=\"740\" r=\"170\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"11\"/></svg>",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.3,
+     "frac": true
+    }
+   ],
+   "voiceover": "ഒരു പാടിൽ വിചിത്രമായ ഒരു അടയാളം. <short pause> വള്ളി പൊട്ടിയ ചെരുപ്പ് വലിഞ്ഞതുപോലെ.",
+   "voiceover_en": "One print has a strange mark. As if a chappal with a broken strap was dragged along.",
+   "delivery": "slow, curious, close to the mic; stress on 'വിചിത്രമായ', drawn out 'വള്ളി പൊട്ടിയ'"
+  },
+  {
+   "loc": "attic",
+   "shot": "wide",
+   "camera": "tilt-down",
+   "mood": "dark",
+   "fx": [
+    "dust"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 1375 H1080 V1920 H0 Z\" fill=\"#c9ccd8\" opacity=\".22\"/><g transform=\"translate(532 1400) rotate(-8) scale(-0.32 0.13)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(547 1446) rotate(-8) scale(0.40 0.16)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(495 1492) rotate(-8) scale(-0.48 0.19)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(523 1538) rotate(-8) scale(0.56 0.22)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(458 1584) rotate(-8) scale(-0.64 0.26)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/><path d=\"M-4 -44 C10 -60 30 -76 40 -104\" stroke=\"#0b0d13\" stroke-width=\"7\" fill=\"none\" opacity=\".8\"/></g><g transform=\"translate(500 1630) rotate(-8) scale(0.72 0.29)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><path d=\"M320 1688 L600 1676 L602 1694 L322 1706 Z\" fill=\"#020203\"/><path d=\"M350 1694 L580 1685\" stroke=\"#ffcf7a\" stroke-width=\"4\" opacity=\".7\"/><ellipse cx=\"540\" cy=\"1080\" rx=\"120\" ry=\"110\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"8\"/><ellipse cx=\"460\" cy=\"1690\" rx=\"180\" ry=\"60\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"9\"/></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 820,
+     "s": 0.88,
+     "pose": "point",
+     "face": "serious",
+     "flip": true
+    }
+   ],
+   "voiceover": "പാടുകൾ തുടങ്ങുന്നത് പുറത്തേക്കുള്ള ആ വാതിൽക്കൽ… എത്തുന്നത് നേരെ തൊട്ടിലിന് മുകളിലെ വിടവിൽ!",
+   "voiceover_en": "The prints start at that opening to the outside… and lead straight to the gap above the cradle!",
+   "delivery": "tense, building speed; land hard on 'തൊട്ടിലിന് മുകളിലെ വിടവിൽ!'"
+  },
+  {
+   "loc": "attic",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "dark",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "serious",
+     "talk": true,
+     "look_at": "left"
+    }
+   ],
+   "voiceover": "മീര തിരിഞ്ഞു. കുഞ്ഞിക്കണ്ണേട്ടാ… രാത്രി വിളക്കുമായി നിങ്ങൾ എന്തിനാ ചുറ്റി നടക്കുന്നത്?",
+   "voiceover_en": "Meera turned. 'Kunjikannettan… why do you walk around at night with your lantern?'",
+   "delivery": "Meera's voice: calm but firm, a direct question; slight pause after 'കുഞ്ഞിക്കണ്ണേട്ടാ…'"
+  },
+  {
+   "loc": "attic",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "dark",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "kunjikannan",
+     "x": 540,
+     "s": 1.0,
+     "pose": "hold",
+     "face": "sad",
+     "prop": "lantern",
+     "talk": true
+    }
+   ],
+   "voiceover": "<sigh> എനിക്കും പ്രേതത്തിൽ വിശ്വാസമില്ല മോളേ. ആരോ വരുന്നുണ്ടെന്ന് തോന്നി. അതാ രാത്രി കാവലിരുന്നത്.",
+   "voiceover_en": "(sigh) 'I don't believe in ghosts either, child. I felt someone was coming. That's why I kept watch at night.'",
+   "delivery": "Kunjikannan's voice: old, gravelly, a sigh, then honest and slow; warm on 'മോളേ'"
+  },
+  {
+   "loc": "railway_crossing",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "transition": "flash",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"hl\"><stop offset=\"0\" stop-color=\"#fff6d0\"/><stop offset=\".3\" stop-color=\"#ffe9a0\" stop-opacity=\".5\"/><stop offset=\"1\" stop-color=\"#ffe9a0\" stop-opacity=\"0\"/></radialGradient></defs><g stroke=\"#07080b\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M90 820 L250 860 L250 1000 L90 990 Z\" fill=\"#1d2230\"/><path d=\"M-40 790 L90 820 L90 990 L-40 985 Z\" fill=\"#171b26\"/><path d=\"M250 840 L360 850 L372 1010 L250 1000 Z\" fill=\"#2a3142\"/><rect x=\"270\" y=\"868\" width=\"80\" height=\"40\" fill=\"#0d0f15\"/><path d=\"M250 1000 L372 1010 L372 1030 L250 1020 Z\" fill=\"#555c6e\"/></g><circle cx=\"312\" cy=\"940\" r=\"230\" fill=\"url(#hl)\"/><circle cx=\"312\" cy=\"940\" r=\"17\" fill=\"#fffbe8\"/><circle cx=\"268\" cy=\"985\" r=\"7\" fill=\"#ff5040\"/><circle cx=\"356\" cy=\"992\" r=\"7\" fill=\"#ff5040\"/></svg>",
+   "sfx": [
+    {
+     "name": "thunder_far",
+     "at": 0.1,
+     "frac": true
+    },
+    {
+     "name": "thunder_far",
+     "at": 0.55,
+     "frac": true
+    }
+   ],
+   "voiceover": "അപ്പോൾ മീര ഓർത്തു. രണ്ട് പത്തിന്റെ ഗുഡ്സ് ട്രെയിൻ! അതിന്റെ ഇരമ്പലിൽ മച്ചിലെ കാലൊച്ച ആരും കേൾക്കില്ല.",
+   "voiceover_en": "Then Meera remembered. The two-ten goods train! In its roar, nobody would hear footsteps in the attic.",
+   "delivery": "realisation, faster; sharp lift on 'ഗുഡ്സ് ട്രെയിൻ!', then low and knowing on 'ആരും കേൾക്കില്ല'"
+  },
+  {
+   "loc": "attic",
+   "shot": "medium",
+   "camera": "push-in",
+   "mood": "dark",
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M0 1375 H1080 V1920 H0 Z\" fill=\"#c9ccd8\" opacity=\".22\"/><g transform=\"translate(532 1400) rotate(-8) scale(-0.32 0.13)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(547 1446) rotate(-8) scale(0.40 0.16)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(495 1492) rotate(-8) scale(-0.48 0.19)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(523 1538) rotate(-8) scale(0.56 0.22)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><g transform=\"translate(458 1584) rotate(-8) scale(-0.64 0.26)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/><path d=\"M-4 -44 C10 -60 30 -76 40 -104\" stroke=\"#0b0d13\" stroke-width=\"7\" fill=\"none\" opacity=\".8\"/></g><g transform=\"translate(500 1630) rotate(-8) scale(0.72 0.29)\"><path d=\"M0 -70 C26 -70 34 -40 30 -10 C27 20 24 40 26 58 C27 72 14 80 0 80 C-14 80 -24 72 -22 56 C-20 36 -30 16 -32 -12 C-34 -44 -24 -70 0 -70 Z\" fill=\"#07080c\" opacity=\".85\"/><circle cx=\"-4\" cy=\"-44\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"-24\" cy=\"10\" r=\"5\" fill=\"#3a3f4e\"/><circle cx=\"24\" cy=\"12\" r=\"5\" fill=\"#3a3f4e\"/></g><path d=\"M320 1688 L600 1676 L602 1694 L322 1706 Z\" fill=\"#020203\"/><path d=\"M350 1694 L580 1685\" stroke=\"#ffcf7a\" stroke-width=\"4\" opacity=\".7\"/></svg>",
+   "focus_xy": [
+    440,
+    1560
+   ],
+   "chars": [
+    {
+     "id": "kunjikannan",
+     "x": 250,
+     "s": 0.9,
+     "pose": "kneel",
+     "face": "serious",
+     "prop": "lantern"
+    },
+    {
+     "id": "meera",
+     "x": 700,
+     "s": 0.9,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "torch",
+     "aim_at": [
+      460,
+      1690
+     ],
+     "flip": true
+    }
+   ],
+   "voiceover": "അതാണ് കൃത്യം രണ്ട് പന്ത്രണ്ട്! <short pause> അപ്പോഴാണ് കുഞ്ഞിക്കണ്ണൻ വിളക്ക് താഴ്ത്തിയത്…",
+   "voiceover_en": "That's why exactly two-twelve! Just then Kunjikannan lowered his lantern…",
+   "delivery": "firm 'കൃത്യം രണ്ട് പന്ത്രണ്ട്!', then dropping to a slow, suspicious hush"
+  },
+  {
+   "loc": "attic",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "dark",
+   "transition": "black",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#08090d\" opacity=\".82\"/><rect x=\"0\" y=\"560\" width=\"1080\" height=\"820\" fill=\"#3c4150\"/><path d=\"M0 700 H1080 M0 850 H1080 M0 1000 H1080 M0 1150 H1080 M0 1290 H1080\" stroke=\"#23262f\" stroke-width=\"6\"/><rect x=\"0\" y=\"560\" width=\"1080\" height=\"820\" fill=\"#c9ccd8\" opacity=\".16\"/><path d=\"M80 1226 L1000 1212 L1000 1236 L80 1250 Z\" fill=\"#020203\"/><path d=\"M140 1238 L940 1226\" stroke=\"#ffcf7a\" stroke-width=\"4\" opacity=\".6\"/><rect x=\"330\" y=\"700\" width=\"420\" height=\"420\" fill=\"#2f3340\" stroke=\"#e8d7b0\" stroke-width=\"7\"/><path d=\"M330 700 h420 v420 h-420 z\" fill=\"none\" stroke=\"#0a0b0f\" stroke-width=\"3\" stroke-dasharray=\"14 10\" transform=\"translate(6 6)\"/><g fill=\"#e8d7b0\" opacity=\".8\"><circle cx=\"320\" cy=\"760\" r=\"5\"/><circle cx=\"312\" cy=\"830\" r=\"4\"/><circle cx=\"760\" cy=\"900\" r=\"5\"/><circle cx=\"770\" cy=\"1010\" r=\"4\"/><circle cx=\"420\" cy=\"1132\" r=\"5\"/><circle cx=\"600\" cy=\"1130\" r=\"4\"/><circle cx=\"500\" cy=\"690\" r=\"4\"/><circle cx=\"660\" cy=\"688\" r=\"5\"/></g><rect x=\"290\" y=\"660\" width=\"500\" height=\"500\" rx=\"30\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"11\"/></svg>",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.2,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.8,
+     "frac": true
+    }
+   ],
+   "voiceover": "വിടവിന്റെ തൊട്ടടുത്ത്… പലകയിൽ ആരോ ഒരു ചതുരം മുറിച്ചിരിക്കുന്നു… <long pause> കൃത്യം തൊട്ടിലിന് മുകളിൽ!",
+   "voiceover_en": "Right next to the gap… someone has cut a square in the planks… exactly above the cradle!",
+   "delivery": "near-whisper, slow dread, long pause, then the final hit on 'കൃത്യം തൊട്ടിലിന് മുകളിൽ!'"
+  }
+ ],
+ "thumbnail": {
+  "text": "മച്ചിൽ **കാൽപ്പാടുകൾ!**",
+  "scene": 3,
+  "at": 0.6
+ },
+ "caption": "ഇരുപത് കൊല്ലമായി പൂട്ടിയ മച്ചിൽ പുതിയ കാൽപ്പാടുകൾ… തൊട്ടിലിന് മുകളിൽ ആരോ മുറിച്ച ഒരു ചതുരം! 👣\nആരാണ് ഇത് ചെയ്യുന്നത്? എന്തിനാണ്? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 7 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "വള്ളി പൊട്ടിയ ചെരുപ്പ്… ആരുടേതായിരിക്കും? 👀",
+ "hashtags": [
+  "#malayalamstory",
+  "#aadunnathottil",
+  "#keralastories",
+  "#tharavadu",
+  "#mysterystory",
+  "#malayalamreels",
+  "#horrorstory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original horror-lite mystery, labelled as fiction on screen and in the caption. No real people, cases, companies, brands, religions or castes; the railway crossing is a generic fictional setting. No gore, blood, weapons, violence, suicide or self-harm; tension comes from dust, footprints, a gap in the floor, a passing train and a cut square in old planks, with no step-by-step method. The caretaker is shown with respect; no community, region, gender, age group or disability is mocked."
+ }
+}
