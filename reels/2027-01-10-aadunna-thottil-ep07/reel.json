@@ -1,0 +1,353 @@
+{
+ "series": "aadunna-thottil",
+ "episode": 7,
+ "title": "ആടുന്ന തൊട്ടിൽ | ഭാഗം 7: മുത്തച്ഛന്റെ ഡയറി",
+ "title_en": "Grandfather's Diary",
+ "summary_en": "Meera wonders why anyone would care only about the south room, when the house has so many rooms. Grandmother brings out Grandfather's old diary, and on a yellowed page there is one line: 'My treasure sleeps where the baby sleeps.' Long ago the babies of the house slept in the south room, and Uncle Prabhakaran turns pale: months ago he read that line aloud and laughed about it at the village tea shop, where many people heard it, broker Shaji among them. So someone believes there is gold under the south room. Meera sets a trap with Kunjikannan, and SI Lakshmi agrees to wait nearby with her jeep. At 2:10 the goods train roars past… and at 2:12, for the very first time, the cradle does not move.",
+ "publish_at": "2027-01-10T16:00:00+05:30",
+ "voice_style": "a gripping Malayalam storyteller: hushed recap, thoughtful and warm for the diary, a secretive whisper for the old line, guilty haste for Uncle, steady and determined for the trap, a slow whispered final twist",
+ "explain_en": "1) Recap: close-up of the attic floor with the freshly cut square above the cradle (ringed in red); a heartbeat. 2) South room by day: Meera stands thinking beside the still cradle. 3) Courtyard by day: Grandmother holds out Grandfather's old diary to Meera. 4) Hard cut to the open diary: yellowed pages of handwriting; one line ringed in red, with a small ink sketch of a cradle and a pile of gold coins beside it. 5) Extreme close-up of Meera: 'Treasure! Wasn't the babies' room the south room?' 6) Close-up of Uncle Prabhakaran, pale: he read the line out at the tea shop months ago. 7) White flash to the memory: the village junction at dusk, the tea shop open and lit; Uncle laughs with a paper in his hand while broker Shaji stands with folded arms, listening. 8) South room by day: Meera points at the floor under the cradle, ringed with a dashed red line: someone thinks there is gold down there. 9) Courtyard at dusk: Meera plans the trap with Kunjikannan and his lantern. 10) SI Lakshmi at night on the phone, red and blue police lights behind her: she will hide nearby with her jeep. 11) Railway crossing at night: the goods train comes round the curve, headlight blazing (2:10). 12) Dip to black: the south room at night, the wall clock at 2:12, Meera's torch on the cradle… which hangs perfectly still. End card: 'To be continued… Part 8 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "attic",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "dark",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#08090d\" opacity=\".82\"/><rect x=\"0\" y=\"560\" width=\"1080\" height=\"820\" fill=\"#3c4150\"/><path d=\"M0 700 H1080 M0 850 H1080 M0 1000 H1080 M0 1150 H1080 M0 1290 H1080\" stroke=\"#23262f\" stroke-width=\"6\"/><rect x=\"0\" y=\"560\" width=\"1080\" height=\"820\" fill=\"#c9ccd8\" opacity=\".16\"/><path d=\"M80 1226 L1000 1212 L1000 1236 L80 1250 Z\" fill=\"#020203\"/><path d=\"M140 1238 L940 1226\" stroke=\"#ffcf7a\" stroke-width=\"4\" opacity=\".6\"/><rect x=\"330\" y=\"700\" width=\"420\" height=\"420\" fill=\"#2f3340\" stroke=\"#e8d7b0\" stroke-width=\"7\"/><path d=\"M330 700 h420 v420 h-420 z\" fill=\"none\" stroke=\"#0a0b0f\" stroke-width=\"3\" stroke-dasharray=\"14 10\" transform=\"translate(6 6)\"/><g fill=\"#e8d7b0\" opacity=\".8\"><circle cx=\"320\" cy=\"760\" r=\"5\"/><circle cx=\"312\" cy=\"830\" r=\"4\"/><circle cx=\"760\" cy=\"900\" r=\"5\"/><circle cx=\"770\" cy=\"1010\" r=\"4\"/><circle cx=\"420\" cy=\"1132\" r=\"5\"/><circle cx=\"600\" cy=\"1130\" r=\"4\"/><circle cx=\"500\" cy=\"690\" r=\"4\"/><circle cx=\"660\" cy=\"688\" r=\"5\"/></g><rect x=\"290\" y=\"660\" width=\"500\" height=\"500\" rx=\"30\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"11\"/></svg>",
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.3,
+     "frac": true
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… തൊട്ടിലിന് മുകളിൽ ആരോ മുറിച്ച ഒരു ചതുരം! <short pause> പക്ഷേ എന്തിന്?",
+   "voiceover_en": "Last time… a square someone had cut right above the cradle! But why?",
+   "delivery": "hushed quick recap, dread on 'ചതുരം!', then a slow whispered 'പക്ഷേ എന്തിന്?'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "day",
+   "fx": [
+    "dust"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 250,
+     "s": 0.92,
+     "pose": "think",
+     "face": "serious"
+    }
+   ],
+   "voiceover": "മീര ആലോചിച്ചു. ഈ വീട്ടിൽ എത്രയോ മുറികൾ. പിന്നെ എന്തിനാ ഈ തെക്കേ മുറി മാത്രം?",
+   "voiceover_en": "Meera wondered. This house has so many rooms. Then why only this south room?",
+   "delivery": "thoughtful, calm daytime tone; curious rise on 'തെക്കേ മുറി മാത്രം?'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "medium",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "muthassi",
+     "x": 420,
+     "s": 0.92,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "file"
+    },
+    {
+     "id": "meera",
+     "x": 690,
+     "s": 0.9,
+     "pose": "idle",
+     "face": "neutral",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "paper",
+     "at": 0.4,
+     "frac": true
+    }
+   ],
+   "voiceover": "അപ്പോൾ മുത്തശ്ശി പെട്ടിയിൽ നിന്ന് ഒരു പഴയ ഡയറി എടുത്തു. മുത്തച്ഛന്റെ ഡയറി.",
+   "voiceover_en": "Then Grandmother took an old diary out of her box. Grandfather's diary.",
+   "delivery": "warm and slow, a little reverent; soft stress on 'മുത്തച്ഛന്റെ ഡയറി'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#0a0806\" opacity=\".86\"/><rect x=\"96\" y=\"560\" width=\"888\" height=\"846\" rx=\"22\" fill=\"#4a2a16\" stroke=\"#1a0f07\" stroke-width=\"8\"/><path d=\"M126 590 H540 V1380 H126 Z\" fill=\"#e6d7b0\" stroke=\"#8a6f44\" stroke-width=\"4\"/><path d=\"M540 590 H954 V1380 H540 Z\" fill=\"#eadcb8\" stroke=\"#8a6f44\" stroke-width=\"4\"/><path d=\"M540 590 V1380\" stroke=\"#6b5230\" stroke-width=\"8\"/><rect x=\"126\" y=\"590\" width=\"120\" height=\"790\" fill=\"#c9b27e\" opacity=\".25\"/><path d=\"M170 680 q8 12 16 0 q7 -8 15 0 m16 0 q11 -14 23 0 q8 -14 17 0 m16 0 q10 -14 20 0 q11 12 22 0 m16 0 q11 -14 23 0 q12 -8 24 0 q11 -8 23 0 q8 -14 17 0 q8 10 16 0 q11 -14 22 0 q11 -10 22 0 m16 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 758 q12 -10 24 0 q11 -14 22 0 q11 -10 23 0 q11 12 22 0 q10 -8 21 0 q9 10 19 0 q8 -10 16 0 m16 0 q9 -8 18 0 q9 12 19 0 q7 -14 15 0 q8 10 16 0 q10 12 21 0 m16 0 q12 -14 24 0 q11 10 23 0 q9 -8 19 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 836 q7 -14 15 0 q10 -14 21 0 m16 0 q12 10 25 0 q12 12 24 0 q10 10 20 0 m16 0 q10 10 21 0 q7 12 15 0 m16 0 q13 10 26 0 m16 0 q8 12 17 0 q10 -14 21 0 q10 -8 20 0 q8 12 16 0 q9 12 18 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 914 q8 -10 17 0 m16 0 q8 -10 16 0 q7 12 14 0 q8 10 16 0 q8 12 16 0 q11 -8 23 0 q8 -8 16 0 q12 -14 24 0 q13 -8 26 0 q10 12 20 0 m16 0 q12 12 24 0 m16 0 q7 -10 15 0 q7 10 15 0 q7 -14 15 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 992 q7 10 15 0 q7 -10 15 0 q8 10 16 0 q11 10 23 0 q7 12 15 0 q10 12 21 0 q7 -10 15 0 m16 0 q9 10 19 0 q12 -10 25 0 q8 -8 17 0 q12 -8 25 0 q13 -8 26 0 q12 -14 24 0 q9 -8 18 0 q8 10 16 0 q11 -8 22 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 1070 q12 -10 24 0 q13 -10 26 0 q10 -10 20 0 q10 10 21 0 q7 10 14 0 q8 -8 17 0 q10 10 21 0 q9 -14 19 0 q8 12 17 0 q8 12 17 0 q11 -14 23 0 q12 10 24 0 q7 -14 15 0 q13 -10 26 0 q8 12 16 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 1148 q7 12 15 0 q12 -14 25 0 q8 -10 16 0 m16 0 q11 12 23 0 q8 -8 16 0 q10 10 21 0 q11 -10 22 0 m16 0 q13 -14 26 0 q8 12 16 0 q8 -10 17 0 m16 0 q8 10 17 0 q13 -8 26 0 q11 12 22 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 1226 q12 10 25 0 q12 -8 24 0 q11 12 22 0 q11 -10 22 0 q11 -8 22 0 m16 0 q10 -10 21 0 q13 -10 26 0 q10 -8 21 0 q11 -14 22 0 q11 -8 22 0 q13 -14 26 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 1304 q8 -10 17 0 q13 -14 26 0 q11 -14 22 0 q7 12 15 0 q11 -8 22 0 q12 10 25 0 q11 12 22 0 q8 -8 17 0 q9 -8 18 0 q8 12 17 0 m16 0 q7 12 15 0 q7 -10 15 0 q8 10 17 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M600 680 q12 10 25 0 m16 0 q8 12 16 0 q7 12 15 0 q8 -10 16 0 q10 -8 20 0 q10 -10 20 0 q7 10 15 0 m16 0 q11 12 22 0 q7 12 14 0 q11 10 23 0 q7 -14 15 0 q13 -10 26 0 q7 -14 15 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M600 758 q13 -10 26 0 q8 12 16 0 q12 10 24 0 q11 -8 22 0 q12 10 25 0 m16 0 q7 -10 14 0 q7 10 15 0 q12 -14 24 0 q7 -8 15 0 q7 10 15 0 q10 -14 21 0 q11 12 22 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M600 836 q11 -10 23 0 m16 0 q12 -10 25 0 q8 10 16 0 m16 0 q8 10 17 0 q11 -10 22 0 q11 -10 22 0 q13 -14 26 0 q7 -14 14 0 m16 0 q11 -8 22 0 q11 12 22 0 q10 -14 21 0 q12 12 24 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M600 914 q10 -8 20 0 q8 -10 17 0 q12 -10 25 0 q9 -14 19 0 q7 -14 14 0 q9 12 18 0 q7 12 15 0 q12 10 24 0 q12 10 25 0 m16 0 q8 -10 16 0 q7 10 14 0 q9 -8 19 0 q7 10 14 0 q8 -14 16 0 q7 12 15 0 q12 -10 24 0 q13 -14 26 0 m16 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M600 1226 q8 12 16 0 q10 -14 20 0 q12 -10 24 0 m16 0 q11 -10 22 0 q12 -8 25 0 q9 12 19 0 m16 0 q12 -8 25 0 q7 -8 14 0 q12 -8 25 0 m16 0 q11 -8 22 0 q13 -14 26 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M600 1304 q7 -14 15 0 m16 0 q12 10 24 0 q10 12 20 0 q12 -14 24 0 q12 -10 24 0 q7 12 14 0 q12 -8 25 0 q7 -8 15 0 m16 0 q12 12 25 0 q7 10 15 0 q13 -10 26 0 q12 12 24 0\" stroke=\"#3b2a1a\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M600 992 q10 -14 20 0 q12 10 24 0 q11 -10 23 0 m16 0 q8 10 16 0 q12 10 25 0 q8 -14 16 0 q10 10 21 0 q7 -10 15 0 q9 -8 18 0 q10 12 21 0 q11 -10 22 0 q7 12 15 0 m16 0 q10 -14 21 0 q10 10 21 0\" stroke=\"#1a0f06\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><g stroke=\"#1a0f06\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M700 1060 L650 1150 M700 1060 L750 1150\"/><path d=\"M630 1150 h140 l-14 44 q-56 14 -112 0 z\"/><path d=\"M700 1052 v8\"/></g><g fill=\"#c9a227\" stroke=\"#1a0f06\" stroke-width=\"4\"><ellipse cx=\"840\" cy=\"1180\" rx=\"30\" ry=\"12\"/><ellipse cx=\"840\" cy=\"1166\" rx=\"30\" ry=\"12\"/><ellipse cx=\"840\" cy=\"1152\" rx=\"30\" ry=\"12\"/><ellipse cx=\"878\" cy=\"1182\" rx=\"26\" ry=\"10\"/></g><path d=\"M780 1150 q14 -20 30 -6\" stroke=\"#1a0f06\" stroke-width=\"4\" fill=\"none\"/><ellipse cx=\"752\" cy=\"990\" rx=\"200\" ry=\"52\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"10\" transform=\"rotate(-3 752 990)\"/><circle cx=\"700\" cy=\"1130\" r=\"96\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"8\"/></svg>",
+   "sfx": [
+    {
+     "name": "paper",
+     "at": 0.05,
+     "frac": true
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.6,
+     "frac": true
+    }
+   ],
+   "voiceover": "മഞ്ഞച്ച താളിൽ ഒരു വരി. <short pause> എന്റെ നിധി… കുഞ്ഞുറങ്ങുന്നിടത്ത്.",
+   "voiceover_en": "On a yellowed page, one line: 'My treasure… sleeps where the baby sleeps.'",
+   "delivery": "near-whisper, slow and mysterious; read 'എന്റെ നിധി… കുഞ്ഞുറങ്ങുന്നിടത്ത്' like an old secret"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "extreme",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 1.0,
+     "pose": "think",
+     "face": "shock",
+     "talk": true
+    }
+   ],
+   "voiceover": "നിധി! <short pause> പണ്ട് കുഞ്ഞുങ്ങൾ ഉറങ്ങിയിരുന്നത്… ആ തെക്കേ മുറിയിലല്ലേ?",
+   "voiceover_en": "'Treasure! Long ago, where did the babies sleep… wasn't it in that south room?'",
+   "delivery": "Meera's voice: sharp lift on 'നിധി!', then quick, excited realisation"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "prabhakaran",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "shock",
+     "talk": true
+    }
+   ],
+   "voiceover": "മാമന്റെ മുഖം വിളറി. <breath> മാസങ്ങൾക്ക് മുൻപ്… ഈ വരി ഞാൻ ചായക്കടയിൽ വായിച്ച് ചിരിച്ചിട്ടുണ്ട്!",
+   "voiceover_en": "Uncle went pale. 'Months ago… I read this line out at the tea shop and laughed!'",
+   "delivery": "Uncle's voice: shaken, guilty, words tumbling faster; stress 'ചായക്കടയിൽ'"
+  },
+  {
+   "loc": "junction",
+   "shot": "wide",
+   "camera": "pan-right",
+   "mood": "dusk",
+   "fx": [
+    "norays"
+   ],
+   "transition": "flash",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"80\" y=\"1106\" width=\"390\" height=\"400\" fill=\"#ffcf7a\"/><rect x=\"80\" y=\"1106\" width=\"390\" height=\"400\" fill=\"#7a4a22\" opacity=\".35\"/><g stroke=\"#0c0c10\" stroke-width=\"5\"><rect x=\"100\" y=\"1170\" width=\"350\" height=\"16\" fill=\"#6b4226\"/><rect x=\"100\" y=\"1270\" width=\"350\" height=\"16\" fill=\"#6b4226\"/><rect x=\"120\" y=\"1130\" width=\"44\" height=\"40\" rx=\"8\" fill=\"#d9e6ee\" opacity=\".8\"/><rect x=\"180\" y=\"1130\" width=\"44\" height=\"40\" rx=\"8\" fill=\"#d9e6ee\" opacity=\".8\"/><rect x=\"240\" y=\"1130\" width=\"44\" height=\"40\" rx=\"8\" fill=\"#d9e6ee\" opacity=\".8\"/><rect x=\"130\" y=\"1226\" width=\"40\" height=\"44\" rx=\"8\" fill=\"#f2c230\" opacity=\".85\"/><rect x=\"190\" y=\"1226\" width=\"40\" height=\"44\" rx=\"8\" fill=\"#e07a3a\" opacity=\".85\"/><path d=\"M330 1210 h70 v60 h-70 z\" fill=\"#b87333\"/><path d=\"M345 1210 q20 -30 40 0\" fill=\"#b87333\"/><rect x=\"80\" y=\"1400\" width=\"390\" height=\"106\" fill=\"#5a361e\"/><rect x=\"80\" y=\"1392\" width=\"390\" height=\"16\" fill=\"#8d6440\"/><rect x=\"150\" y=\"1360\" width=\"22\" height=\"32\" fill=\"#f3efe4\"/><rect x=\"200\" y=\"1360\" width=\"22\" height=\"32\" fill=\"#f3efe4\"/></g><path d=\"M360 1195 q-10 -30 6 -50 q14 -20 0 -44\" stroke=\"#f3efe4\" stroke-width=\"5\" fill=\"none\" opacity=\".6\"/><ellipse cx=\"275\" cy=\"1560\" rx=\"300\" ry=\"60\" fill=\"#ffcf7a\" opacity=\".16\"/></svg>",
+   "chars": [
+    {
+     "id": "prabhakaran",
+     "x": 330,
+     "s": 0.82,
+     "pose": "gesture",
+     "face": "happy",
+     "prop": "letter"
+    },
+    {
+     "id": "shaji",
+     "x": 780,
+     "s": 0.82,
+     "pose": "cross",
+     "face": "sly",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "steps",
+     "at": 0.3,
+     "frac": true
+    }
+   ],
+   "voiceover": "അന്ന് കടയിൽ ഒരുപാട് ആളുകളുണ്ടായിരുന്നു. <short pause> ബ്രോക്കർ ഷാജിയും.",
+   "voiceover_en": "That day the shop was full of people. Broker Shaji too.",
+   "delivery": "memory tone, softer; pause, then slow and pointed on 'ബ്രോക്കർ ഷാജിയും.'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "day",
+   "fx": [
+    "dust"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g><ellipse cx=\"620\" cy=\"1590\" rx=\"230\" ry=\"60\" fill=\"#f2c230\" opacity=\".12\"/><ellipse cx=\"620\" cy=\"1590\" rx=\"250\" ry=\"70\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"9\" stroke-dasharray=\"26 16\"/></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 230,
+     "s": 0.92,
+     "pose": "point",
+     "face": "serious"
+    }
+   ],
+   "voiceover": "അപ്പോൾ ആരോ ഉറച്ചു വിശ്വസിക്കുന്നു… ഈ മുറിയുടെ അടിയിൽ സ്വർണമുണ്ടെന്ന്!",
+   "voiceover_en": "So someone firmly believes… there is gold under this room!",
+   "delivery": "low and certain, building; land hard on 'സ്വർണമുണ്ടെന്ന്!'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "dusk",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 360,
+     "s": 0.92,
+     "pose": "gesture",
+     "face": "serious",
+     "talk": true
+    },
+    {
+     "id": "kunjikannan",
+     "x": 720,
+     "s": 0.92,
+     "pose": "hold",
+     "face": "serious",
+     "prop": "lantern",
+     "flip": true
+    }
+   ],
+   "voiceover": "മീര ഒരു കെണി ഒരുക്കി. ഇന്ന് രാത്രി കുഞ്ഞിക്കണ്ണനും അവളും ഉറങ്ങാതെ കാത്തിരിക്കും.",
+   "voiceover_en": "Meera set a trap. Tonight she and Kunjikannan will stay awake and wait.",
+   "delivery": "determined, steady pace, conspiratorial; firm on 'ഒരു കെണി'"
+  },
+  {
+   "loc": "junction",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "night",
+   "fx": [
+    "police",
+    "fog"
+   ],
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "lakshmi",
+     "x": 540,
+     "s": 1.0,
+     "pose": "phone",
+     "face": "serious",
+     "prop": "phone",
+     "talk": true
+    }
+   ],
+   "voiceover": "എസ്ഐ ലക്ഷ്മിയും സമ്മതിച്ചു. ഞാൻ ജീപ്പുമായി തൊട്ടടുത്തുതന്നെ ഒളിച്ചുനിൽക്കാം.",
+   "voiceover_en": "SI Lakshmi agreed too: 'I'll hide close by with my jeep.'",
+   "delivery": "SI Lakshmi's voice: calm, confident, low and crisp; reassuring on 'ഒളിച്ചുനിൽക്കാം'"
+  },
+  {
+   "loc": "railway_crossing",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"hl\"><stop offset=\"0\" stop-color=\"#fff6d0\"/><stop offset=\".3\" stop-color=\"#ffe9a0\" stop-opacity=\".5\"/><stop offset=\"1\" stop-color=\"#ffe9a0\" stop-opacity=\"0\"/></radialGradient></defs><g stroke=\"#07080b\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M90 820 L250 860 L250 1000 L90 990 Z\" fill=\"#1d2230\"/><path d=\"M-40 790 L90 820 L90 990 L-40 985 Z\" fill=\"#171b26\"/><path d=\"M250 840 L360 850 L372 1010 L250 1000 Z\" fill=\"#2a3142\"/><rect x=\"270\" y=\"868\" width=\"80\" height=\"40\" fill=\"#0d0f15\"/><path d=\"M250 1000 L372 1010 L372 1030 L250 1020 Z\" fill=\"#555c6e\"/></g><circle cx=\"312\" cy=\"940\" r=\"230\" fill=\"url(#hl)\"/><circle cx=\"312\" cy=\"940\" r=\"17\" fill=\"#fffbe8\"/><circle cx=\"268\" cy=\"985\" r=\"7\" fill=\"#ff5040\"/><circle cx=\"356\" cy=\"992\" r=\"7\" fill=\"#ff5040\"/></svg>",
+   "sfx": [
+    {
+     "name": "thunder_far",
+     "at": 0.1,
+     "frac": true
+    },
+    {
+     "name": "thunder_far",
+     "at": 0.5,
+     "frac": true
+    }
+   ],
+   "voiceover": "രാത്രി രണ്ട് പത്ത്. <short pause> ദൂരെ ഗുഡ്സ് ട്രെയിൻ ഇരമ്പിപ്പാഞ്ഞു…",
+   "voiceover_en": "Two-ten at night. Far away, the goods train roared past…",
+   "delivery": "hushed and slow, then rising with the roar on 'ഇരമ്പിപ്പാഞ്ഞു…'"
+  },
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "night",
+   "fx": [
+    "dust",
+    "norays"
+   ],
+   "transition": "black",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"250\" cy=\"560\" r=\"92\" fill=\"#e8dcc0\" stroke=\"#3a2414\" stroke-width=\"12\"/><path d=\"M250 494 L250 480\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M283 503 L290 491\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M307 527 L319 520\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M316 560 L330 560\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M307 593 L319 600\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M283 617 L290 629\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M250 626 L250 640\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M217 617 L210 629\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M193 593 L181 600\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M184 560 L170 560\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M193 527 L181 520\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M217 503 L210 491\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M250 560 L294 540\" stroke=\"#141414\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M250 560 L318 538\" stroke=\"#141414\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"560\" r=\"9\" fill=\"#141414\"/><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 180,
+     "s": 0.9,
+     "pose": "hold",
+     "face": "shock",
+     "prop": "torch",
+     "aim_at": [
+      620,
+      1330
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.15,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.82,
+     "frac": true
+    }
+   ],
+   "voiceover": "രണ്ട് പന്ത്രണ്ട്… <long pause> പക്ഷേ ഇത്തവണ… ആദ്യമായി… തൊട്ടിൽ അനങ്ങിയില്ല!",
+   "voiceover_en": "Two-twelve… but this time… for the very first time… the cradle did not move!",
+   "delivery": "near-whisper, slow counting dread, long pause, then the final hit on 'തൊട്ടിൽ അനങ്ങിയില്ല!'"
+  }
+ ],
+ "thumbnail": {
+  "text": "മുത്തച്ഛന്റെ **നിധി?**",
+  "scene": 3,
+  "at": 0.7
+ },
+ "caption": "‘എന്റെ നിധി… കുഞ്ഞുറങ്ങുന്നിടത്ത്’ — മുത്തച്ഛന്റെ ഡയറിയിലെ ആ വരി ആരൊക്കെ കേട്ടു? 📖\nകെണി ഒരുക്കിയ രാത്രി തൊട്ടിൽ ആടിയില്ല… എന്തുകൊണ്ട്? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 8 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "തൊട്ടിൽ ആടാതിരുന്നത് എന്തുകൊണ്ടായിരിക്കും? ആരെങ്കിലും മുന്നറിയിപ്പ് കൊടുത്തോ? 🤔",
+ "hashtags": [
+  "#malayalamstory",
+  "#aadunnathottil",
+  "#keralastories",
+  "#tharavadu",
+  "#mysterystory",
+  "#malayalamreels",
+  "#horrorstory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original horror-lite mystery, labelled as fiction on screen and in the caption. No real people, cases, companies, brands, religions or castes; the tea shop and railway crossing are generic fictional settings. No gore, blood, weapons, violence, suicide or self-harm; the tension comes from an old diary line, a memory at a tea shop and a cradle that stays still. No crime method is shown. The police officer is shown as helpful and competent; no community, region, gender, age group or disability is mocked. The solution is not revealed: Shaji is only named as one of many people at the tea shop."
+ }
+}
