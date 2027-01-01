@@ -1,0 +1,21 @@
+{
+ "at": "2027-01-01T17:27:43+00:00",
+ "status": "scheduled",
+ "ref": "2027-01-04-aadunna-thottil-ep01",
+ "posts": [
+  {
+   "id": "fadb96d948",
+   "status": "scheduled",
+   "platform": "Instagram",
+   "username": "oru.katha.parayatte_",
+   "at_iso": "2027-01-04T10:30:00Z"
+  },
+  {
+   "id": "c8131aa0ab",
+   "status": "scheduled",
+   "platform": "YouTube",
+   "username": "Oru Kadha Parayatte",
+   "at_iso": "2027-01-04T10:30:00Z"
+  }
+ ]
+}
