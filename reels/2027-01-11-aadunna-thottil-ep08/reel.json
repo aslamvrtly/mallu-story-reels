@@ -1,0 +1,369 @@
+{
+ "series": "aadunna-thottil",
+ "episode": 8,
+ "title": "ആടുന്ന തൊട്ടിൽ | ഭാഗം 8: മുടന്തുന്ന കാൽ",
+ "title_en": "The Limp",
+ "summary_en": "Meera and Kunjikannan wait all night, but the cradle never moves and the trap fails; Meera wonders if someone warned the culprit. In the morning broker Shaji's white car comes back, and Shaji walks in limping, with a big white bandage on his ankle that was not there the day before. He laughs that he slipped while fishing at the canal at night, then pushes the papers at Uncle Prabhakaran: sign today, or the buyer will back out. Thinking of his son, Uncle starts to sign, but Meera stops him and begs for one more night, and Grandmother quietly backs her. That night, after the 2:10 train, the attic stays silent… until, at 2:12, a sound comes from inside the locked south room itself: someone is in there.",
+ "publish_at": "2027-01-11T16:00:00+05:30",
+ "voice_style": "a gripping Malayalam storyteller: tired disappointment after the failed trap, sharp noticing for the bandage, oily for Shaji, pushy urgency for the papers, a loud stop from Meera, soft firmness for Grandmother, then a slow whispered build to the final shock",
+ "explain_en": "1) Recap: the south room at night, the clock at 2:12, Meera's torch on the still cradle. 2) Courtyard at dawn: tired Meera and Kunjikannan with his lantern; the trap failed. 3) Gatehouse by day: the white car is back; Shaji walks in slowly. 4) Hard cut to a close-up of his leg: a big white bandage on the ankle, ringed in red. 5) Close-up of Shaji shrugging and laughing: he slipped while fishing at the canal. 6) Courtyard: Shaji holds out the sale papers to a worried Uncle: sign today. 7) Close-up of Uncle reading the papers, sad, about to sign. 8) Hard cut: Meera points and shouts 'Uncle, stop!', asks for one more night. 9) Close-up of Grandmother, gently backing Meera. 10) Railway crossing at night: the 2:10 goods train comes round the curve. 11) Courtyard at night: Meera aims her torch up at the roof, Kunjikannan searches with his lantern; silence in the attic. 12) Dip to black: the closed south-room door in the dark, a thin line of light under it, a scraping sound: someone is inside. End card: 'To be continued… Part 9 tomorrow'.",
+ "scenes": [
+  {
+   "loc": "south_room",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "night",
+   "fx": [
+    "dust",
+    "norays"
+   ],
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"250\" cy=\"560\" r=\"92\" fill=\"#e8dcc0\" stroke=\"#3a2414\" stroke-width=\"12\"/><path d=\"M250 494 L250 480\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M283 503 L290 491\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M307 527 L319 520\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M316 560 L330 560\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M307 593 L319 600\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M283 617 L290 629\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M250 626 L250 640\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M217 617 L210 629\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M193 593 L181 600\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M184 560 L170 560\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M193 527 L181 520\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M217 503 L210 491\" stroke=\"#3a2414\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M250 560 L294 540\" stroke=\"#141414\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M250 560 L318 538\" stroke=\"#141414\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"560\" r=\"9\" fill=\"#141414\"/><circle cx=\"620\" cy=\"146\" r=\"14\" fill=\"#2a2a2a\" stroke=\"#111\" stroke-width=\"5\"/><rect x=\"560\" y=\"118\" width=\"120\" height=\"20\" fill=\"#2b1a0f\"/><g stroke=\"#1e120a\" stroke-width=\"6\" stroke-linejoin=\"round\"><path d=\"M620 150 L500 1290 M620 150 L740 1290\" stroke=\"#8a7350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M462 1284 h316 l-34 128 q-124 34 -248 0 z\" fill=\"#6b4226\"/><path d=\"M462 1284 h316\" stroke=\"#a5703f\" stroke-width=\"12\"/><path d=\"M486 1300 l18 96 M540 1300 l6 104 M600 1300 v108 M660 1300 l-6 104 M714 1300 l-18 96\" stroke=\"#3d2414\" stroke-width=\"5\"/><rect x=\"512\" y=\"1412\" width=\"216\" height=\"34\" rx=\"6\" fill=\"#5a361e\"/><ellipse cx=\"620\" cy=\"1282\" rx=\"118\" ry=\"16\" fill=\"#d9cdb4\" stroke=\"#6d5f48\" stroke-width=\"4\"/></g></svg>",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 180,
+     "s": 0.9,
+     "pose": "hold",
+     "face": "scared",
+     "prop": "torch",
+     "aim_at": [
+      620,
+      1330
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "heartbeat",
+     "at": 0.3,
+     "frac": true
+    }
+   ],
+   "voiceover": "കഴിഞ്ഞ ഭാഗത്തിൽ… കെണി ഒരുക്കിയ രാത്രി, തൊട്ടിൽ അനങ്ങിയില്ല! <short pause> എന്തുകൊണ്ട്?",
+   "voiceover_en": "Last time… on the night of the trap, the cradle did not move! Why?",
+   "delivery": "hushed quick recap, stress 'അനങ്ങിയില്ല!', then a slow, puzzled whisper on 'എന്തുകൊണ്ട്?'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "dusk",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 360,
+     "s": 0.92,
+     "pose": "think",
+     "face": "sad"
+    },
+    {
+     "id": "kunjikannan",
+     "x": 720,
+     "s": 0.92,
+     "pose": "hold",
+     "face": "sad",
+     "prop": "lantern",
+     "flip": true
+    }
+   ],
+   "voiceover": "നേരം വെളുക്കുവോളം അവർ കാത്തിരുന്നു. ഒന്നും സംഭവിച്ചില്ല. ആരെങ്കിലും അയാൾക്ക് മുന്നറിയിപ്പ് കൊടുത്തോ?",
+   "voiceover_en": "They waited until dawn. Nothing happened. Did someone warn him?",
+   "delivery": "tired, flat disappointment at first, then a low suspicious question on 'മുന്നറിയിപ്പ് കൊടുത്തോ?'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "wide",
+   "camera": "static",
+   "mood": "day",
+   "fx": [
+    "norays"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g stroke=\"#0c0c10\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M150 1640 v-110 q0 -30 30 -36 l90 -16 l80 -96 q14 -16 36 -16 h250 q22 0 36 16 l80 96 l60 10 q30 6 30 36 v116 z\" fill=\"#e9e9ec\"/><path d=\"M372 1390 h110 v86 h-176 z M502 1390 h120 l64 86 h-184 z\" fill=\"#2c3a48\"/><circle cx=\"290\" cy=\"1646\" r=\"56\" fill=\"#1a1a1f\"/><circle cx=\"290\" cy=\"1646\" r=\"22\" fill=\"#8a8a92\"/><circle cx=\"740\" cy=\"1646\" r=\"56\" fill=\"#1a1a1f\"/><circle cx=\"740\" cy=\"1646\" r=\"22\" fill=\"#8a8a92\"/></g></svg>",
+   "chars": [
+    {
+     "id": "shaji",
+     "x": 900,
+     "s": 0.88,
+     "pose": "walk",
+     "face": "sad",
+     "enter": "right",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "door",
+     "at": 0.1,
+     "frac": true
+    }
+   ],
+   "voiceover": "രാവിലെ ആ വെള്ളക്കാർ വീണ്ടും ഗേറ്റിൽ വന്നു. ഷാജി ഇറങ്ങി… മുടന്തി മുടന്തി നടന്നുവന്നു.",
+   "voiceover_en": "In the morning that white car came to the gate again. Shaji got out… and came in, limping.",
+   "delivery": "brisk morning tone, then slow and heavy, dragging 'മുടന്തി മുടന്തി'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "day",
+   "fx": [
+    "norays"
+   ],
+   "transition": "cut",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#0b0a08\" opacity=\".78\"/><ellipse cx=\"560\" cy=\"1500\" rx=\"330\" ry=\"60\" fill=\"#000\" opacity=\".45\"/><g stroke=\"#08080b\" stroke-width=\"7\" stroke-linejoin=\"round\"><path d=\"M430 380 h240 l-10 840 h-220 z\" fill=\"#1c1c22\"/><path d=\"M450 1220 h200 v150 h-200 z\" fill=\"#efece4\"/><path d=\"M450 1250 l200 -14 M450 1290 l200 -14 M450 1330 l200 -14 M450 1366 l200 -12\" stroke=\"#b9b3a6\" stroke-width=\"5\" fill=\"none\"/><path d=\"M440 1370 h230 q150 10 170 80 q6 40 -40 44 h-360 z\" fill=\"#2a2320\"/></g><path d=\"M430 380 h30 v840 h-26 z\" fill=\"#ffffff\" opacity=\".06\"/><circle cx=\"550\" cy=\"1300\" r=\"150\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"10\"/></svg>",
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.05,
+     "frac": true
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.5,
+     "frac": true
+    }
+   ],
+   "voiceover": "കാലിൽ ഒരു വലിയ വെള്ളക്കെട്ട്. <short pause> ഇന്നലെ വരെ ഇതില്ലായിരുന്നു.",
+   "voiceover_en": "A big white bandage on his ankle. It wasn't there until yesterday.",
+   "delivery": "close and quiet, noticing; pause, then pointed and slow on 'ഇന്നലെ വരെ ഇതില്ലായിരുന്നു'"
+  },
+  {
+   "loc": "padippura",
+   "shot": "close",
+   "camera": "slow-push",
+   "mood": "day",
+   "fx": [
+    "norays"
+   ],
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "shaji",
+     "x": 540,
+     "s": 1.0,
+     "pose": "shrug",
+     "face": "smirk",
+     "talk": true
+    }
+   ],
+   "voiceover": "ഷാജി ചിരിച്ചു: രാത്രി കനാലിൽ മീൻ പിടിക്കുമ്പോൾ ഒന്ന് തെന്നി വീണു മോളേ!",
+   "voiceover_en": "Shaji laughed: 'I slipped last night while fishing at the canal, dear!'",
+   "delivery": "Shaji's voice: oily, laughing it off a bit too fast; light on 'തെന്നി വീണു മോളേ!'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "day",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "shaji",
+     "x": 330,
+     "s": 0.92,
+     "pose": "hold",
+     "face": "sly",
+     "prop": "file",
+     "talk": true
+    },
+    {
+     "id": "prabhakaran",
+     "x": 760,
+     "s": 0.92,
+     "pose": "idle",
+     "face": "sad",
+     "flip": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "paper",
+     "at": 0.15,
+     "frac": true
+    }
+   ],
+   "voiceover": "പിന്നെ അയാൾ പേപ്പറുകൾ നീട്ടി. ഇന്ന് തന്നെ ഒപ്പിടണം. നാളെയായാൽ ബയർ പിന്മാറും!",
+   "voiceover_en": "Then he held out the papers. 'Sign today itself. By tomorrow the buyer will back out!'",
+   "delivery": "Shaji's voice: pushy and urgent, faster; hard stress on 'ഇന്ന് തന്നെ'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "close",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "prabhakaran",
+     "x": 540,
+     "s": 1.0,
+     "pose": "read",
+     "face": "sad",
+     "prop": "file"
+    }
+   ],
+   "voiceover": "മകന്റെ കാര്യം ഓർത്ത് മാമൻ പേനയെടുത്തു… <short pause> ഒപ്പിടാൻ തുടങ്ങി.",
+   "voiceover_en": "Thinking of his son, Uncle picked up the pen… and started to sign.",
+   "delivery": "heavy and sad, slowing down; a tense hush on 'ഒപ്പിടാൻ തുടങ്ങി'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "medium",
+   "camera": "push-in",
+   "mood": "day",
+   "transition": "cut",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 540,
+     "s": 1.0,
+     "pose": "point",
+     "face": "angry",
+     "talk": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "hit",
+     "at": 0.05,
+     "frac": true
+    }
+   ],
+   "voiceover": "മാമാ, നിൽക്ക്! <short pause> ഒരൊറ്റ രാത്രി കൂടി എനിക്ക് തരൂ. എല്ലാം ഞാൻ തെളിയിക്കാം!",
+   "voiceover_en": "'Uncle, stop! Give me just one more night. I'll prove everything!'",
+   "delivery": "Meera's voice: sharp and loud on 'മാമാ, നിൽക്ക്!', then firm, pleading, determined"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "close",
+   "camera": "slow-push",
+   "mood": "day",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "muthassi",
+     "x": 540,
+     "s": 1.0,
+     "pose": "gesture",
+     "face": "serious",
+     "talk": true
+    }
+   ],
+   "voiceover": "മുത്തശ്ശി പതുക്കെ പറഞ്ഞു: അവൾ പറയുന്നത് കേൾക്ക് പ്രഭാകരാ. ഒരു രാത്രി കൂടി.",
+   "voiceover_en": "Grandmother said softly: 'Listen to her, Prabhakaran. One more night.'",
+   "delivery": "Grandmother's voice: old, soft, slow, but firm and final on 'ഒരു രാത്രി കൂടി'"
+  },
+  {
+   "loc": "railway_crossing",
+   "shot": "wide",
+   "camera": "slow-push",
+   "mood": "night",
+   "fx": [
+    "fog"
+   ],
+   "transition": "fade",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><defs><radialGradient id=\"hl\"><stop offset=\"0\" stop-color=\"#fff6d0\"/><stop offset=\".3\" stop-color=\"#ffe9a0\" stop-opacity=\".5\"/><stop offset=\"1\" stop-color=\"#ffe9a0\" stop-opacity=\"0\"/></radialGradient></defs><g stroke=\"#07080b\" stroke-width=\"5\" stroke-linejoin=\"round\"><path d=\"M90 820 L250 860 L250 1000 L90 990 Z\" fill=\"#1d2230\"/><path d=\"M-40 790 L90 820 L90 990 L-40 985 Z\" fill=\"#171b26\"/><path d=\"M250 840 L360 850 L372 1010 L250 1000 Z\" fill=\"#2a3142\"/><rect x=\"270\" y=\"868\" width=\"80\" height=\"40\" fill=\"#0d0f15\"/><path d=\"M250 1000 L372 1010 L372 1030 L250 1020 Z\" fill=\"#555c6e\"/></g><circle cx=\"312\" cy=\"940\" r=\"230\" fill=\"url(#hl)\"/><circle cx=\"312\" cy=\"940\" r=\"17\" fill=\"#fffbe8\"/><circle cx=\"268\" cy=\"985\" r=\"7\" fill=\"#ff5040\"/><circle cx=\"356\" cy=\"992\" r=\"7\" fill=\"#ff5040\"/></svg>",
+   "sfx": [
+    {
+     "name": "thunder_far",
+     "at": 0.1,
+     "frac": true
+    },
+    {
+     "name": "thunder_far",
+     "at": 0.5,
+     "frac": true
+    }
+   ],
+   "voiceover": "അന്ന് രാത്രി… വീണ്ടും രണ്ട് പത്തിന്റെ ട്രെയിൻ ഇരമ്പിപ്പാഞ്ഞു…",
+   "voiceover_en": "That night… once again the two-ten train roared past…",
+   "delivery": "hushed and slow, rising with the roar on 'ഇരമ്പിപ്പാഞ്ഞു…'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "tilt-up",
+   "mood": "night",
+   "transition": "fade",
+   "chars": [
+    {
+     "id": "meera",
+     "x": 330,
+     "s": 0.92,
+     "pose": "hold",
+     "face": "scared",
+     "prop": "torch",
+     "aim_at": [
+      560,
+      420
+     ]
+    },
+    {
+     "id": "kunjikannan",
+     "x": 740,
+     "s": 0.92,
+     "pose": "search",
+     "face": "scared",
+     "prop": "lantern",
+     "flip": true
+    }
+   ],
+   "voiceover": "രണ്ട് പന്ത്രണ്ട്. മീരയും കുഞ്ഞിക്കണ്ണനും മച്ചിലേക്ക് കാതോർത്തു. അവിടെ ഒരനക്കവുമില്ല.",
+   "voiceover_en": "Two-twelve. Meera and Kunjikannan listened up towards the attic. Not a sound up there.",
+   "delivery": "near-whisper, very slow, holding the breath; flat dread on 'ഒരനക്കവുമില്ല'"
+  },
+  {
+   "loc": "nadumuttam",
+   "shot": "wide",
+   "camera": "push-in",
+   "mood": "night",
+   "fx": [
+    "norays"
+   ],
+   "transition": "black",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"1080\" height=\"1920\" fill=\"#05060a\" opacity=\".7\"/><g stroke=\"#070503\" stroke-width=\"8\" stroke-linejoin=\"round\"><rect x=\"380\" y=\"620\" width=\"460\" height=\"940\" fill=\"#2e1c10\"/><rect x=\"420\" y=\"660\" width=\"180\" height=\"420\" fill=\"#3a2414\"/><rect x=\"620\" y=\"660\" width=\"180\" height=\"420\" fill=\"#3a2414\"/><rect x=\"420\" y=\"1110\" width=\"180\" height=\"410\" fill=\"#3a2414\"/><rect x=\"620\" y=\"1110\" width=\"180\" height=\"410\" fill=\"#3a2414\"/><path d=\"M610 620 v940\" stroke-width=\"6\"/><circle cx=\"590\" cy=\"1110\" r=\"14\" fill=\"#b08a3a\"/><circle cx=\"630\" cy=\"1110\" r=\"14\" fill=\"#b08a3a\"/></g><rect x=\"386\" y=\"1560\" width=\"448\" height=\"12\" fill=\"#ffd98a\" opacity=\".9\"/><path d=\"M386 1572 L300 1700 H920 L834 1572 Z\" fill=\"#ffd98a\" opacity=\".16\"/><path d=\"M560 1560 h70 v12 h-70 z\" fill=\"#05060a\"/><rect x=\"350\" y=\"590\" width=\"520\" height=\"1000\" rx=\"30\" fill=\"none\" stroke=\"#e0242b\" stroke-width=\"10\" stroke-dasharray=\"30 18\"/></svg>",
+   "sfx": [
+    {
+     "name": "scrape",
+     "at": 0.25,
+     "frac": true
+    },
+    {
+     "name": "heartbeat",
+     "at": 0.45,
+     "frac": true
+    },
+    {
+     "name": "boom",
+     "at": 0.85,
+     "frac": true
+    }
+   ],
+   "voiceover": "പിന്നെ കേട്ടു… <short pause> മച്ചിൽ നിന്നല്ല… തെക്കേ മുറിക്കകത്തുനിന്ന്! അകത്ത്… ആരോ ഉണ്ട്!",
+   "voiceover_en": "Then they heard it… not from the attic… from inside the south room! Someone… is in there!",
+   "delivery": "whisper building to shock; stress 'തെക്കേ മുറിക്കകത്തുനിന്ന്!', long pause, final hit on 'ആരോ ഉണ്ട്!'"
+  }
+ ],
+ "thumbnail": {
+  "text": "ഷാജിയുടെ കാലിന് **എന്തുപറ്റി?**",
+  "scene": 3,
+  "at": 0.6
+ },
+ "caption": "കെണി ഒരുക്കിയ രാത്രി തൊട്ടിൽ ആടിയില്ല… പിറ്റേന്ന് ഷാജി വന്നത് മുടന്തിക്കൊണ്ട്! 🦶\nശരിക്കും മീൻ പിടിക്കുമ്പോൾ തെന്നി വീണതാണോ? കമന്റ് ചെയ്യൂ 👇\nഭാഗം 9 നാളെ വൈകിട്ട് 4 മണിക്ക്.\n(സാങ്കൽപ്പിക കഥ)",
+ "first_comment": "തെക്കേ മുറിക്കകത്ത് ആരായിരിക്കും? 👀",
+ "hashtags": [
+  "#malayalamstory",
+  "#aadunnathottil",
+  "#keralastories",
+  "#tharavadu",
+  "#mysterystory",
+  "#malayalamreels",
+  "#horrorstory"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Original horror-lite mystery, labelled as fiction on screen and in the caption. No real people, cases, companies, brands, religions or castes; the canal and railway crossing are generic settings. No gore, blood, weapons, violence, suicide or self-harm: the only injury is an offscreen slip shown as a clean bandage; the danger at the end is only implied by a sound behind a closed door. No crime method is shown. The solution is not revealed (Shaji is only suspicious, not named as the culprit). Family members are shown with care; no community, region, gender, age group or disability is mocked (the limp is a plot clue from a slip, not a joke)."
+ }
+}
